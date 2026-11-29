@@ -9,7 +9,7 @@
 | 届いたもの | 行き先 | 同時にやること |
 |---|---|---|
 | 記事ネタのメモ・アウトライン | `.workspace/projects/article-ideas/outlines/` | `article-ideas/README.md` の優先リストに1行（優先1〜3）。アウトラインを作る前に「クエリ設計」（`bouon-writing/references/query-intent-match.md` Step 0）。重複があればリライト（加筆）の行にする |
-| すぐ記事にするメモ | `_draft/` | 通常の執筆フロー（`bouon-draft-publish-pipeline`）。本番記事の生成後に元メモを削除 |
+| すぐ記事にするメモ | `_draft/` | CC が `hb-workflow`（344blog）で記事にする。`> [!forAI]` は筆者の指示として最優先。本番記事の生成後に元メモを削除 |
 | 作業タスクになるもの | `.task-management/task.md`（または気づきなら `inbox.md`） | ルールは `.task-management/CLAUDE.md`。タスクの置き場はここだけ |
 | ナレッジとして残すもの | `.workspace/.data-set/` の該当フォルダ | 同じ編集で `.data-set/CLAUDE.md` の索引に追記（`bouon-dataset-lookup`） |
 | GSC・GA4 のエクスポート | `.workspace/access-data/_inbox/` | 取り込みは `/monthly-ppdca`（`access-data/CLAUDE.md`） |

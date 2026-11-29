@@ -1,6 +1,6 @@
 # 指示書の常設部（防音Lab）
 
-作成: 2026-11-16（CC）。書き手は**指示書の次に、毎回これを開く**。記事の書き手は Codex または CC のサブエージェント（`C:\Users\sasis\344blog\hq\org\writer.md`）。CC のサブエージェントが書くときは、この文書の「Codex」を書き手と読み替える
+作成: 2026-11-16（CC）。書き手は**指示書の次に、毎回これを開く**。記事の書き手は Codex または CC のサブエージェント（`C:/Users/sasis/344blog/hq/.workspace/task/org/writer.md`）。CC のサブエージェントが書くときは、この文書の「Codex」を書き手と読み替える
 
 これまで指示書ごとに書いていた「読むルール」「書き方」「完了条件」「禁止事項」「検収で見る点」のうち、毎回同じ部分をここに集めた。指示書には、その回だけのこと（対象・材料・その回の指定）だけが書いてある。
 
@@ -13,17 +13,17 @@
 
 ### 全種別で読む
 
-- `C:\Users\sasis\344blog\hq\org\codex-worker.md`
-- `AGENTS.md`・`CLAUDE.md`（このサイト）と、この文書
-- `C:\Users\sasis\344blog\CLAUDE.md` の「筆者プロフィール」「サイトごとに出す経歴」（防音Lab の行。専門資格・施工経験はない）
-- `.claude/skills/bouon-writing/SKILL.md`（全部。語り手・さししの言葉・記法・改行）
+- `.workspace/harness/site-pack.md`（全部。語り手・声の見本・言わないこと・記法の要約。2026-11-29 から書き手の入口はここ）
+- `.claude/skills/bouon-writing/SKILL.md`（全部。規約の正本）
+- Codex は加えて `C:/Users/sasis/344blog/hq/.workspace/task/org/codex-worker.md` と `AGENTS.md`。CC のサブエージェントは `hq/.workspace/task/org/writer.md`
+- 筆者の経歴はサイトパック §2（正本はルート `CLAUDE.md`「サイトごとに出す経歴」の防音Lab の行）
 
 ### 種別ごとに足す
 
 | 種別 | 足して読むもの |
 |---|---|
-| 新規記事（完成稿） | `.claude/skills/bouon-writing/references/query-intent-match.md`（Step 1〜6）、`.workspace/projects/daily-post-2026-11/README.md` §4（とくに §4-2・§4-4）と §6、`.workspace/.data-set/knowledge/data/db-familiar-sound-scale.md`、`.workspace/.data-set/interlink-postlist.md`、`.workspace/codex/image-style.md` §5-2、指示書が指す担当のアウトライン（全部。口コミの節があればそれも） |
-| リライト（内容を直す） | `.claude/skills/bouon-rewrite-strategy/SKILL.md`、`query-intent-match.md`（Step 1〜6）、`.workspace/projects/daily-post-2026-11/README.md` §5・§6、`.workspace/.data-set/knowledge/data/db-familiar-sound-scale.md`、`.workspace/.data-set/interlink-postlist.md` |
+| 新規記事（完成稿） | `bouon-writing/references/query-intent-match.md`（Step 1〜6）、`bouon-writing/references/article-elements.md`（§1・§3。商品の記事は §4）、`.workspace/.data-set/interlink-postlist.md`、`.workspace/codex/image-style.md` §5-2、指示書が指す担当のアウトライン（全部） |
+| リライト（内容を直す） | `.claude/skills/bouon-rewrite-strategy/SKILL.md`、`query-intent-match.md`（Step 1〜6）、`article-elements.md` §2・§3、`.workspace/.data-set/interlink-postlist.md` |
 | リライト（語り手の置き換え） | `.workspace/projects/persona-rewrite/plan.md` §4「B4 の書き方」「見本で決まったこと」、指示書が指す見本の記事 |
 | タイトル・description の作り直し | `query-intent-match.md`（Step 1〜6） |
 | 内部リンクの文言 | `.claude/skills/bouon-internal-link-ops/SKILL.md`、`.workspace/.data-set/interlink-postlist.md` |
@@ -31,23 +31,14 @@
 
 ## 2. 共通の書き方（指示書に書いていなくても守る）
 
-- 語り手は「調べて共有する さしし」。「私」は1記事2〜4か所。専門家・資格・施工経験を名乗らない
-- 強調は `<strong>` だけ（`**` は使わない）。H2 に手動の番号を付けない
-- 1段落1文が基本。90字を超えたら分ける。足す文は1文60字以内を目安にする。3項目以上は表か箇条書き
-- メインKW は title・description・導入の最初の2文・最初の H2 に入れる。サブKW は対応する H2 か FAQ に入れる
-- 数字は「値・単位・条件・出典」の4点セット。計算は式を本文に書き、検算する
-- dB の体感を独自に書かない。`knowledge/data/db-familiar-sound-scale.md` にある言い方だけを使う
-- 内部リンクは `[文言](/ja/{category}/{slug}/)`（末尾スラッシュ）。文言にリンク先のメインKWを入れる。リンク先は `interlink-postlist.md` か `src/content/ja/` で実在を確かめる
-- 「本記事では」「徹底解説」「圧倒的」「最強」「完全ガイド」「完全版」を、地の文・タイトル・リンク文言の売り文句に使わない
-- スペースの有無だけが違う語（「ベーストラップ／ベース トラップ」）は同じ語として扱う
-- 法律・健康に触れる記事は「専門家・相談窓口に確認を」の一文を入れ、医学的・法的な断定をしない
+2026-11-29 からサイトパック §4「言わないこと」・§5「記法」と `bouon-writing` に一本化した（ここに写さない）。数字の4点セット・ぼかし語・図解・読者の体験は `article-elements.md` §1-4。
 
 ## 3. 共通の完了条件
 
-- [ ] §2 の書き方を、足した行・直した行で満たした
+- [ ] サイトパック §4・§5 を、足した行・直した行で満たした
 - [ ] 改行コードを変えていない（元が CRLF の記事は CRLF のまま）
 - [ ] `node C:/Users/sasis/344blog/.claude/skills/site-admin/scripts/admin-lint.mjs --site bouon-lab --files <対象のファイル…>` で ERROR が0（直せないものは報告書に行番号を書く）
-- [ ] 新規記事と内容のリライトは、`daily-post-2026-11/README.md` §6 の公開前チェックと `query-intent-match.md` Step 6 を自分で通した（「一次情報で確認した」の項目は、指示書の事実の材料にあるものだけを使ったかで判定する）
+- [ ] 新規記事と内容のリライトは、`article-elements.md` §3 の公開前チェックと `query-intent-match.md` Step 6 を自分で通した（「一次情報で確認した」の項目は、指示書の事実の材料にあるものだけを使ったかで判定する）
 - [ ] 報告書を書いた（置き場とファイル名は指示書。書式は指示書にあればそれ、なければ `codex-worker.md` §4）
 
 **ビルドは実行しない。** `pnpm build`・`pnpm dev` は、Codex のサンドボックスでは Astro 6 と Corepack の権限エラーで動かない（2026-11-07・11-14 確認）。ビルドは CC が検収で行う。報告書には「ビルド未実行」と、代わりに静的に確かめたこと（内部リンクの実在、マーカーの必須項目、段落の長さ、禁止記法）を書く。
@@ -65,17 +56,7 @@
 
 ## 5. 検収で繰り返し直した点
 
-CC が検収のたびに足す。書く前に全部読み、同じ指摘を出さない。
-
-| # | 直した点 | 出どころ |
-|---|---|---|
-| 1 | 導入は、タイトルの問い（「いくら？」「効果は？」）に最初の2文で答える。後の節と同じ説明を導入に置かない | T-50（vocal-mask）、T-43-b3（demolition-guide） |
-| 2 | 読者の声・悩みとして書かれていた文を、事実の主張に書き換えない（「東京に比べて物件が少なすぎて」→「東京より物件が少なく」は不可） | T-43-b3（osaka-soundproof-rental-guide） |
-| 3 | 体験を思わせる語を、地の文とリンク文言に書かない（「正直に言うと」「実測した」「使ってみた」）。調べて比べた記事へのリンクは「比べた」「まとめた」にする | T-58、T-62、T-64 |
-| 4 | 同じ記事へのリンクを1記事の中で繰り返さない（1つのリンク先は原則1回） | T-62 |
-| 5 | H3 の文言と、その下の本文の中身を合わせる | T-61-a |
-| 6 | 公的な資料（ガイドラインなど）の説明は、そのページに書いてあるとおりに書く。言い換えて意味を広げない | T-61-a |
-| 7 | 商品のバッジ・売り文句が、記事の立場（安さを推さない、など）と食い違うカードを置かない | T-62 |
+2026-11-29 にサイトパック §3「直した前後」と §4「言わないこと」へ移した（旧 #1〜#7 はすべて §4 にある）。CC は検収で直した点を、これからはサイトパックに足す。
 
 ## 6. CC が検収で見る点（共通）
 
@@ -84,7 +65,7 @@ CC が検収のたびに足す。書く前に全部読み、同じ指摘を出�
 | 種別 | 見る点 |
 |---|---|
 | 全種別 | 体験の創作がないか（「実際に」「使ってみ」「見学」「内見」「問い合わせ」「施工」を検索する）／材料にない数値・制度・企業名が入っていないか／改行コード（`git diff --shortstat` と `--ignore-cr-at-eol` の一致）／指示書にない title・description・カテゴリの変更がないか |
-| 新規記事 | 事実の材料の表と本文の値が一致しているか／数字の4点セット、ぼかし語の残り、dB の体感の独自表現／文字数の上限／図解マーカーがそのまま描けるか（文言と数値が本文と一致）／読者の体験の型（README §4-4 ④）が2つ以上あるか／商品を紹介する記事は、口コミの良い点と悪い点が両方、出どころと確認日つきで入っているか（README §8） |
+| 新規記事 | 事実の材料の表と本文の値が一致しているか／数字の4点セット、ぼかし語の残り、dB の体感の独自表現／文字数の上限／図解マーカーがそのまま描けるか（文言と数値が本文と一致）／読者の体験の型（`article-elements.md` §1-4 ④）が2つ以上あるか／商品を紹介する記事は、口コミの良い点と悪い点が両方、出どころと確認日つきで入っているか（`article-elements.md` §4） |
 | リライト（語り手） | 「私」の数（2〜4）と、動機・根拠・判断の文の位置と書き分け／「私なら」の判断が記事の結論・比較表と食い違っていないか／情報が減っていないか |
 | タイトルの作り直し | 新しい title の先頭が検索語か、導入が答えているか（タイトルを変えた記事は、CC が旧タイトルを含む内部リンクの文言を直し、`interlink-postlist.md` を作り直す） |
 | 内部リンクの文言 | 文言が前後の文とつながっているか、URL が変わっていないか |

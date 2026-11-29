@@ -1,6 +1,6 @@
 ---
 name: bouon-category
-description: 記事テーマからBouonLabの8トップカテゴリを判定し、配置パス・frontmatter・タグを決めるときに使う。新規記事の配置先を決めるとき、既存記事の再分類、/draft-plan・/write-article・/publish-draft・/power-up-article のカテゴリ判定ステップから必ず参照する。
+description: 記事テーマからBouonLabの8トップカテゴリを判定し、配置パス・frontmatter・タグを決めるときに使う。新規記事の配置先を決めるとき、既存記事の再分類、アウトラインでカテゴリと slug を決めるときに参照する。
 ---
 
 # BouonLab カテゴリ判定
