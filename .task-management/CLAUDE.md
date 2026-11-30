@@ -105,7 +105,7 @@
 
 - `inbox.md` = 問題点・気づき・修正依頼（タスクの手前）
 - `.workspace/_inbox/` = 届いたファイルの一時置き場。**振り分けたら空にする**（分岐ルールは `.workspace/_inbox/CLAUDE.md`）
-- `.workspace/projects/article-ideas/README.md` = 記事ネタ・アウトラインの優先リスト（タスクにする前の候補）。着手するものだけ `task.md` に起票する
+- `.workspace/projects/kw-commit/ledger.md` = KW 台帳（2026-11-30〜）。検索語のまとまり（K-NN）ごとの受け皿・判定。記事の企画は台帳の行から1バッチ＝1行で `task.md` に起票し、関連列に K-NN を書く。運用は同じフォルダの `README.md`（旧 `article-ideas/README.md` の候補は台帳に移した。アウトラインは `article-ideas/outlines/` のまま）
 - `_draft/` = 清書前の下書き
 - KW分析の結果は `.workspace/projects/query-check/`（生データ `data/` はコミットしない）
 
@@ -128,13 +128,14 @@
 | 判定済みの効果測定 | `records/` ＋ `records/index.md` に1行（種別 `効果測定`） |
 
 - 施策を実施したら: 次の月次解析の手順ファイルに節を足す（`### 対象（実施日）`。実施日・対象URLまたはクエリ・基準値・見る指標・判定基準）。手順が長い・単独で判定したいものだけ `task.md` にデータ待ちの行を足し、本文から節にリンクする
-- 月次解析の日（`/monthly-ppdca`）: ①手順ファイルの各節に「結果」を書く ②判定済みの節・行は `records/` へ移し `task.md` から消す ③続く節は翌月の手順ファイルへ送り、翌月の「m{MM}の月次解析」の行を起票する ④着手できる施策は `着手可` で起票する（起票前に `records/index.md` を Grep） ⑤`article-ideas/README.md` の優先2・3の需要を見直す
+- 月次解析の日（`/monthly-ppdca`）: ①手順ファイルの各節に「結果」を書く ②判定済みの節・行は `records/` へ移し `task.md` から消す ③続く節は翌月の手順ファイルへ送り、翌月の「m{MM}の月次解析」の行を起票する ④着手できる施策は `着手可` で起票する（起票前に `records/index.md` を Grep） ⑤KW 台帳（`projects/kw-commit/`）の数字を `build.py` で取り直し、入口の数（README §4）を見て、表示が出始めた行の優先を上げる
 
 #### やりたいこと→読むもの
 
 | やりたいこと | 読むもの |
 |---|---|
 | 今日何をするか決める | `inbox.md` の未処置 → `task.md` 索引 |
+| 次に書く記事・リライトを決める | `.workspace/projects/kw-commit/ledger.md`（判定が新規・リライト・点検の行） |
 | 月次のGSC/GA4取込後の確認 | `task.md` の「m{MM}の月次解析」行 → `.workspace/projects/monthly-analysis/` の手順ファイル |
 | 新規タスク追加・リライト前の重複確認 | `records/index.md` をテーマ・slugで Grep → 必要なら `.workspace/archive/legacy/` をキーワード Grep（全文は読まない） |
 | 2026-10-27以前の経緯（旧W-NN・週次生データ） | `.workspace/archive/legacy/weekly-task-archive-20261017.md` を Grep |

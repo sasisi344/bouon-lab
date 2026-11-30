@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **BouonLab（防音Lab）** は防音・遮音分野の Astro 6 製ブログ。`https://bouon-lab.com/` で公開。**記事は日本語（`ja`）だけ**。語り手は「静かな空間で寝たくて防音を調べてきた一般ユーザーのさしし」（専門家ではない。体験は `.workspace/.data-set/author-experience.md` の記録だけで、筆者に体験を聞かない。2026-11-28 体験チェッカー廃止）。記事は knowledge（調べた事実）から書く。
 
+**届けたい読者（2026-11-30〜）**: 防音・騒音に悩む人と、配信・録音・VR の音質を良くしたい人。柱は 防音・騒音・音質・VR の4つ。記事の企画は KW 台帳（`.workspace/projects/kw-commit/ledger.md`）の行から起こす。
+
 ## Commands
 
 ```bash
@@ -63,7 +65,7 @@ npx astro check       # 型チェック
 - 正本: `.task-management/task.md`（索引だけ読み、必要な ID の本文だけ開く）
 - 問題点・気づき・hq からの修正依頼: `.task-management/inbox.md`（作業の開始時に未処置を処理する）
 - 実行記録: `.task-management/records/index.md`（起票前・解析前に Grep する）
-- 計画書・調査・データは `.workspace/` に置き、タスクからリンクする。記事ネタの優先リストは `.workspace/projects/article-ideas/README.md`
+- 計画書・調査・データは `.workspace/` に置き、タスクからリンクする。記事の企画の正本は KW 台帳 `.workspace/projects/kw-commit/`（2026-11-30〜。旧 `article-ideas/` の候補も台帳に移した）
 - `.task-management/` 以外にタスクの置き場を作らない。サイトをまたぐものは inbox に書けば hq が拾う
 
 ## 主要ファイル参照先
