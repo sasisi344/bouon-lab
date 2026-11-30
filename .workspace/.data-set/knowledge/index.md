@@ -1,16 +1,16 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-11-29）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-11-30）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 8 | 0 |
-| methods | 6 | 1 |
-| products | 8 | 3 |
+| methods | 7 | 2 |
+| products | 9 | 4 |
 | reviews | 5 | 5 |
-| rules | 1 | 1 |
+| rules | 2 | 2 |
 | serp | 12 | 0 |
 
 期限切れの事実: 0件
@@ -38,6 +38,7 @@
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
+| bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
 
 ## products
 
@@ -46,6 +47,7 @@
 | bl-products-analysis-b2b-manufacturer-materials | `products/analysis-b2b-manufacturer-materials.md` | Research Analysis: B2B Soundproofing Materials & Global Manufacturers |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
+| bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
@@ -67,6 +69,7 @@
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
+| bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行） | 2026-11-30 |
 
 ## serp
 

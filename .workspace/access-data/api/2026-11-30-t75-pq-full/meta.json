@@ -1,0 +1,16 @@
+{
+  "fetchedAt": "2026-11-30T03:04:43.656Z",
+  "site": "BL",
+  "command": "gsc",
+  "args": {
+    "site": "BL",
+    "start": "2026-08-27",
+    "end": "2026-11-27",
+    "dims": "page,query",
+    "limit": "25000",
+    "slug": "t75-pq-full",
+    "out": "C:/Users/sasis/344blog/.wt/bl-t75-inner-window/.workspace/access-data/api/2026-11-30-t75-pq-full"
+  },
+  "start": "2026-08-27",
+  "end": "2026-11-27"
+}
