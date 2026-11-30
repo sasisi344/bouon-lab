@@ -7,6 +7,7 @@ import RegionBanner from '../../../components/RegionBanner.astro';
 import ArchiveCarousel from '../../../components/ArchiveCarousel.astro';
 import AffiliateCard from '../../../components/AffiliateCard.astro';
 import CtaBox from '../../../components/CtaBox.astro';
+import LeadOfferBox from '../../../components/LeadOfferBox.astro';
 import AdUnit from '../../../components/AdUnit.astro';
 import AssetValueTable from '../../../components/AssetValueTable.astro';
 import { primaryHubCluster } from '../../../data/hubClusters';
@@ -287,6 +288,7 @@ const components = {
     ArchiveCarousel,
     AffiliateCard,
     CtaBox,
+    LeadOfferBox,
     AssetValueTable
 };
 
@@ -406,7 +408,7 @@ const pageHead = [
         </div>
         <script is:inline>
           // 記事中広告: 2つ目・5つ目・8つ目のH2の直前へ移してから配信する（H2が1つなら1つ目の直前に1枠だけ）。
-          // アフィリエイト枠（CtaBox・AffiliateCard）のすぐ後のH2は避け、次のH2へずらす
+          // アフィリエイト枠（CtaBox・AffiliateCard・LeadOfferBox）のすぐ後のH2は避け、次のH2へずらす
           (function () {
             var holder = document.getElementById('article-mid-ad');
             var body = document.querySelector('.prose-body');
@@ -416,8 +418,8 @@ const pageHead = [
             var nearAffiliate = function (h2) {
               var prev = h2.previousElementSibling;
               for (var i = 0; i < 2 && prev; i++, prev = prev.previousElementSibling) {
-                if (prev.matches('.cta-box-container, .affiliate-wrap') ||
-                    prev.querySelector('.cta-box-container, .affiliate-wrap')) return true;
+                if (prev.matches('.cta-box-container, .affiliate-wrap, .affiliate-card, .lead-offer-box') ||
+                    prev.querySelector('.cta-box-container, .affiliate-wrap, .affiliate-card, .lead-offer-box')) return true;
               }
               return false;
             };

@@ -118,6 +118,7 @@ dBの大きさを「図書館くらい」などと身近な空間で例えると
 <RegionBanner />
 <AffiliateCard />
 <CtaBox slug="yamaha-avitex" />
+<LeadOfferBox offer="reform-estimate" scene="window" />
 <SmartLink href="/ja/{category}/{slug}/" />
 <AssetValueTable />
 <ArchiveCarousel />
@@ -130,6 +131,12 @@ dBの大きさを「図書館くらい」などと身近な空間で例えると
 - `slug` は必須。省略すると記事内にエラーが表示される
 - 使用できる slug は、高額帯の `yamaha-avitex`（アビテックス）・`kawai-nasal`（ナサール）と、10万円台の `danbocchi-standard`・`danbocchi-wide`（だんぼっち、Amazon）。楽天のカードは 2026-11-28 に廃止（物販は Amazon のリンクだけ。ユーザー決定）。OTODASU（島村楽器専売の LIGHT を含む）は商品リンクを作らず、個別に紹介している `otodasu-voice-chat-test` と公式サイトへ案内する
 - 記事本文でその商品名に言及している場合のみ配置する。記事が扱う価格帯に合わせ、10万円台の記事・節に高額帯のCTAを置かない
+
+**`<LeadOfferBox>`（見積もりの送客枠。2026-11-30〜）**:
+- 工事の見積もりを取る場面の文のあとに置く（例:「見積もりの段階で〜を事業者に聞いておきます」）。場面がない記事には置かない
+- `offer` は枠の名前（いまは `reform-estimate` だけ。Astro では `slot` が予約語なので使えない）。記事に案件名（ASP の会社名）を書かない。案件を替えるときは `src/data/leadOffers.ts` の `leadSlots` を1行直すだけで全記事が替わる
+- `scene` は `window`（内窓・窓）・`room`（防音室・防音リフォーム）・`general`。「見積もりで聞くこと」の文は `leadScenes` にあり、場面を足すときもそこに足す
+- 案件の説明（`leadProviders` の `facts`）は公式サイトで確かめた事実だけ。確かめた日を `factsCheckedAt` に書く
 
 ## frontmatter運用
 
@@ -157,7 +164,7 @@ dBの大きさを「図書館くらい」などと身近な空間で例えると
 | 記事の末尾 | 本文の後ろに1つ、関連記事の下に1つ |
 | 画面の下の固定・全画面 | AdSense の自動広告（アンカーと全画面だけ ON。記事の中への自動挿入は OFF） |
 
-- **`CtaBox`・`AffiliateCard` の直後の H2 には広告が入らない**（広告は次の H2 の前へずれる）。カードと広告が続けて並ぶことはない
+- **`CtaBox`・`AffiliateCard`・`LeadOfferBox` の直後の H2 には広告が入らない**（広告は次の H2 の前へずれる）。カードと広告が続けて並ぶことはない
 - H2 が4つ以下の記事は、記事の途中の広告が1つになる。H2 が5〜7個で2つ、8個以上で3つ
 - 広告のために見出しを増やさない。答えを後ろへ回さない。見出しの数は、読者の問いの数で決める（`references/query-intent-match.md`）
 - 2つ目の H2 の直前に広告が入るので、**最初の H2 の節で、タイトルの問いへの答えを言い切る**。答えが2つ目の H2 にまたがると、広告が答えの途中に入る

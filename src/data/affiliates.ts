@@ -21,7 +21,7 @@ export type AffiliateItem =
       price?: string;
       image?: string;
       badge?: string;
-      program: 'moshimo' | 'valuecommerce' | 'direct';
+      program: 'moshimo' | 'valuecommerce' | 'a8' | 'direct';
       url: string;
       pixelTag?: string; // 計測用imgタグ（HTML文字列）
       variant?: 'standard' | 'premium' | 'high-ticket';
@@ -410,6 +410,21 @@ export const affiliates: Record<string, AffiliateItem> = {
     asin: 'B0F1FYBV2G',
     tag: '344bouon-lab-22',
     variant: 'standard',
+  },
+
+  // ================================================
+  // リフォームの見積もり（A8）。記事からは LeadOfferBox の枠 reform-estimate で呼ぶ
+  // 案件を替えるときは src/data/leadOffers.ts の leadSlots を書き換える
+  // ================================================
+  'reform-hikaku-pro': {
+    type: 'link',
+    slug: 'reform-hikaku-pro',
+    name: 'リフォーム比較プロ',
+    description: '地域と条件を入れると、リフォーム会社を3〜4社紹介してもらえる見積もりの比較サービス。',
+    program: 'a8',
+    url: 'https://px.a8.net/svt/ejp?a8mat=4BGXII+SKZZM+46CI+5YJRM',
+    pixelTag: '<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGXII+SKZZM+46CI+5YJRM" alt="">',
+    variant: 'high-ticket',
   },
 };
 

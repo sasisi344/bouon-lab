@@ -1,0 +1,238 @@
+---
+/**
+ * LeadOfferBox.astro
+ * 見積もり・相談の送客枠。案件（ASP）に依存しないデザインで、中身は src/data/leadOffers.ts から引く
+ *
+ * 使用例（MDX内）:
+ *   <LeadOfferBox offer="reform-estimate" scene="window" />
+ *
+ * - offer : 枠の名前（Astro では slot が予約語なので使わない）。いま使う案件は leadOffers.ts の leadSlots で決まる（案件を替えても記事は直さない）
+ * - scene : 記事の場面（window / room / general）。見出しと「見積もりで聞くこと」が変わる
+ */
+import { getAffiliate } from '../data/affiliates';
+import { resolveLeadOffer } from '../data/leadOffers';
+
+interface Props {
+  offer: string;
+  scene?: string;
+}
+
+const { offer, scene = 'general' } = Astro.props;
+const { providerKey, provider, scene: sceneData } = resolveLeadOffer(offer, scene);
+const item = provider ? getAffiliate(provider.affiliateSlug) : undefined;
+
+if (!provider || !item) {
+  console.warn(`[LeadOfferBox] offer "${offer}" の案件が見つかりません（leadOffers.ts / affiliates.ts を確認）`);
+}
+
+const href = item?.type === 'link' ? item.url : '#';
+const pixelTag = item?.type === 'link' ? item.pixelTag : undefined;
+const program = item && 'program' in item ? item.program : item?.type;
+const checkedAt = provider?.factsCheckedAt?.replace(/^(\d{4})-(\d{2})-\d{2}$/, (_, y, m) => `${y}年${Number(m)}月`);
+---
+
+{provider && item ? (
+  <aside class="lead-offer-box" aria-label={sceneData.label}>
+    <div class="lob-head">
+      <span class="lob-label">{sceneData.label}</span>
+      <span class="lob-pr">PR</span>
+    </div>
+
+    <p class="lob-title">{sceneData.title}</p>
+    <p class="lob-lead">{sceneData.lead}</p>
+
+    <div class="lob-checks">
+      <p class="lob-checks-title">{sceneData.checksTitle}</p>
+      <ol>
+        {sceneData.checks.map((c) => <li>{c}</li>)}
+      </ol>
+    </div>
+
+    <div class="lob-provider">
+      <p class="lob-provider-name">{provider.name}</p>
+      <ul>
+        {provider.facts.map((f) => <li>{f}</li>)}
+      </ul>
+    </div>
+
+    <a
+      href={href}
+      target="_blank"
+      rel="nofollow sponsored noopener"
+      class="lob-button"
+      data-track-event="affiliate_click"
+      data-track-slug={provider.affiliateSlug}
+      data-track-variant="lead"
+      data-track-program={program}
+      data-track-offer={offer}
+      data-track-scene={scene}
+    >
+      {provider.buttonLabel} →
+    </a>
+    <p class="lob-note">
+      ※外部サイト（運営: {provider.operator}）へ移動します。サービスの内容は公式サイトの記載（{checkedAt}に確認）です。
+    </p>
+
+    {pixelTag && <div set:html={pixelTag} style="display:none;" />}
+  </aside>
+) : (
+  <div class="affiliate-missing">⚠️ LeadOfferBox: offer="{offer}" not found{providerKey ? ` (${providerKey})` : ''}</div>
+)}
+
+<style>
+  .lead-offer-box {
+    margin: 3rem 0;
+    padding: 2rem 1.75rem;
+    background: #1a1614;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .lead-offer-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #d4af37, #f1e5ac, #d4af37);
+  }
+
+  .lob-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  .lob-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    color: var(--primary-gold, #d4af37);
+    font-weight: bold;
+  }
+
+  .lob-pr {
+    font-size: 0.65rem;
+    color: var(--text-dim, #a89f95);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+
+  .lob-title {
+    font-family: var(--font-ud-mincho);
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #fff;
+    line-height: 1.4;
+    margin: 0 0 0.75rem;
+  }
+
+  .lob-lead {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text-light, #e8e2da);
+    margin: 0 0 1.25rem;
+  }
+
+  .lob-checks {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .lob-checks-title {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--primary-gold, #d4af37);
+    margin: 0 0 0.5rem;
+  }
+
+  .lob-checks ol {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  .lob-checks li {
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: var(--text-light, #e8e2da);
+    margin-bottom: 0.35rem;
+  }
+
+  .lob-provider {
+    border-top: 1px dotted rgba(255, 255, 255, 0.12);
+    padding-top: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .lob-provider-name {
+    font-weight: bold;
+    color: #fff;
+    margin: 0 0 0.4rem;
+  }
+
+  .lob-provider ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .lob-provider li {
+    font-size: 0.88rem;
+    color: var(--text-dim, #a89f95);
+    margin-bottom: 0.3rem;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .lob-provider li::before {
+    content: '✓';
+    color: var(--primary-gold, #d4af37);
+    font-weight: bold;
+  }
+
+  .lob-button {
+    display: block;
+    text-align: center;
+    padding: 1.1rem;
+    background: var(--primary-gold, #d4af37);
+    color: #000 !important;
+    font-weight: bold;
+    font-size: 1.05rem;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .lob-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+  }
+
+  .lob-note {
+    font-size: 0.72rem;
+    color: var(--text-dim, #a89f95);
+    text-align: center;
+    margin: 0.6rem 0 0;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 480px) {
+    .lead-offer-box {
+      padding: 1.5rem 1.1rem;
+    }
+    .lob-title {
+      font-size: 1.15rem;
+    }
+    .lob-button {
+      font-size: 0.95rem;
+      padding: 1rem;
+    }
+  }
+</style>
