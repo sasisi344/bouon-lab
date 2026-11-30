@@ -311,6 +311,6 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - T-73（N5・N6）: 実施日＝N4 の公開日。基準値＝公開前14日の spec-chart の Bing 表示・クリック。見る指標＝公開後14日の同じ値。判定: クリックが2割以上減ったら出さずに spec-chart への節の追加へ変える
 - T-74（N11〜N13）: N11・N12 は T-69・T-65 の判定後、N13 は T-39 で ground-loop の判定後
 - T-75（K3）: 窓の補助金の期限（12/31 とされる）は公式で確かめてから書く
-  - 11/30 完了: 期限は公式と一致（交付申請は遅くとも 2026-12-31、予算上限で終了。予約は 11/16 で終了）。元の記事の「入居者は申請できない」は誤りだった（賃借人も対象、事業者が申請）。事実は knowledge 3ファイル（window-sound-insulation・inner-window-makers・window-renovation-2026）。残り: remote-work-family-harmony-soundproof の説明画像（fig）に「既製の内窓 約25〜30dB減・3〜8万円」の文字が残る（作り直しは Codex。未起票）
+  - 11/30 完了: 期限は公式と一致（交付申請は遅くとも 2026-12-31、予算上限で終了。予約は 11/16 で終了）。元の記事の「入居者は申請できない」は誤りだった（賃借人も対象、事業者が申請）。事実は knowledge 3ファイル（window-sound-insulation・inner-window-makers・window-renovation-2026）。remote-work-family-harmony-soundproof のメモ画像（memo-numbers）の内窓の行も 11/30 に公表値へ描き直した（Sonnet の係、ユーザー指示）。騒音計カード `sound-level-meter-pro` の説明文の「必須ツール」とバッジ OWNER-TOOL も直した。内窓の見積もり案件の有無はユーザーが ASP で確認（Notion）
 - T-76（K2）: T-59（12/02）の登録の判定前に触らない。騒音規制法の改正の有無は環境省の一次情報で確かめる。公開後に URL 検査で申請（ユーザー）
 
