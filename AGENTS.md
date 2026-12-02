@@ -29,6 +29,9 @@
 | 文体・語り手・記法（正本） | `.claude/skills/bouon-writing/SKILL.md` |
 | タイトル・description・導入・H2 | `.claude/skills/bouon-writing/references/query-intent-match.md` |
 | 新規記事・リライトの中身（入れる要素・数字と図解・公開前チェック・口コミ） | `.claude/skills/bouon-writing/references/article-elements.md` |
+| 防音製品・対策の効果や評判を公式資料に基づいて書く | `.claude/skills/official-source-query-writing/SKILL.md` |
+| 迷っている読者に比較材料と決め手を示す | `.claude/skills/decision-support-query-writing/SKILL.md` |
+| 用語の意味を説明し、種類・価格帯・用途から詳細記事へつなぐ | `.claude/skills/knowledge-hub-query-writing/SKILL.md` |
 | ほかの作業（カテゴリ・内部リンク・データ・画像など） | サイトパック §6「規約の地図」 |
 
 - 語り手は「調べて共有する人」。専門資格・施工経験は書かない（ない）
