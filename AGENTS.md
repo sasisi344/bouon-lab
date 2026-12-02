@@ -28,6 +28,9 @@
 |---|---|
 | 文体・語り手・筆者の経緯（正本） | `.claude/skills/bouon-writing/SKILL.md`（「検索語を置く場所」「冒頭の型」「さししの言葉」は 2026-11-08 改定） |
 | タイトル・description・導入・H2 | `.claude/skills/bouon-writing/references/query-intent-match.md` |
+| 防音製品・対策の効果や評判を公式資料に基づいて書く | `.claude/skills/official-source-query-writing/SKILL.md` |
+| 迷っている読者に比較材料と決め手を示す | `.claude/skills/decision-support-query-writing/SKILL.md` |
+| 用語の意味を説明し、種類・価格帯・用途から詳細記事へつなぐ | `.claude/skills/knowledge-hub-query-writing/SKILL.md` |
 | 新規記事（下書きから清書） | `.claude/skills/bouon-draft-publish-pipeline/SKILL.md`、`CLAUDE.md`「コンテンツ作業フロー」 |
 | リライト | `.claude/skills/bouon-rewrite-strategy/SKILL.md` |
 | データの参照 | `.claude/skills/bouon-dataset-lookup/SKILL.md` |

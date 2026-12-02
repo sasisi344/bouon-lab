@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>防音室の有線LANと無線ブリッジ</title>
+  <link rel="stylesheet" href="../memo-common.css">
+  <style>
+    .wrap { padding: 0; }
+    svg { display: block; width: 1080px; height: 660px; }
+    .title { fill: var(--text); font-size: 46px; font-weight: 700; }
+    .label { fill: var(--text); font-size: 32px; font-weight: 700; }
+    .room-label { fill: var(--dim); font-size: 28px; }
+    .wire-label { fill: var(--gold-soft); font-size: 30px; font-weight: 700; }
+    .wifi-label { fill: var(--ok); font-size: 30px; font-weight: 700; }
+    .card-bg { fill: var(--card); stroke: var(--line); stroke-width: 2; }
+    .room { fill: var(--card2); stroke: var(--dim); stroke-width: 3; }
+    .device { fill: var(--bg); stroke: var(--dim); stroke-width: 2; }
+    .wire { stroke: var(--gold-soft); stroke-width: 6; }
+    .wifi { stroke: var(--ok); stroke-width: 6; stroke-dasharray: 13 11; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <svg viewBox="0 0 1080 660" role="img" aria-labelledby="diagram-title">
+      <title id="diagram-title">防音室の有線LANと無線ブリッジの接続経路</title>
+      <text class="title" x="46" y="74">防音室まで、どうつなぐ？</text>
+
+      <rect class="card-bg" x="44" y="108" width="992" height="242" rx="26"/>
+      <text class="label" x="78" y="163">有線LAN</text>
+      <rect class="room" x="530" y="174" width="470" height="144" rx="14"/>
+      <text class="room-label" x="970" y="211" text-anchor="end">防音室の中</text>
+      <path class="wire" d="M263 258H835"/>
+      <circle cx="530" cy="258" r="10" fill="var(--gold-soft)" stroke="var(--bg)" stroke-width="4"/>
+      <rect class="device" x="78" y="229" width="185" height="58" rx="10"/>
+      <rect class="device" x="835" y="229" width="128" height="58" rx="10"/>
+      <text class="label" x="170" y="269" text-anchor="middle">ルーター</text>
+      <text class="label" x="899" y="269" text-anchor="middle">PC</text>
+      <text class="wire-label" x="389" y="239" text-anchor="middle">LANケーブル</text>
+      <text class="room-label" x="557" y="302">配線口</text>
+
+      <rect class="card-bg" x="44" y="373" width="992" height="242" rx="26"/>
+      <text class="label" x="78" y="428">無線ブリッジ</text>
+      <rect class="room" x="530" y="439" width="470" height="150" rx="14"/>
+      <text class="room-label" x="970" y="476" text-anchor="end">防音室の中</text>
+      <path class="wifi" d="M263 515H554"/>
+      <path class="wire" d="M708 515H835"/>
+      <rect class="device" x="78" y="486" width="185" height="58" rx="10"/>
+      <rect class="device" x="554" y="486" width="154" height="58" rx="10"/>
+      <rect class="device" x="835" y="486" width="128" height="58" rx="10"/>
+      <text class="label" x="170" y="526" text-anchor="middle">ルーター</text>
+      <text class="label" x="631" y="526" text-anchor="middle">無線子機</text>
+      <text class="label" x="899" y="526" text-anchor="middle">PC</text>
+      <text class="wifi-label" x="389" y="496" text-anchor="middle">Wi-Fi</text>
+      <text class="wire-label" x="771" y="576" text-anchor="middle">LANケーブル</text>
+    </svg>
+  </main>
+</body>
+</html>
