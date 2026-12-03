@@ -406,21 +406,37 @@ const pageHead = [
           <AdUnit placement="inArticleMid" deferPush />
           <AdUnit placement="inArticleMid" deferPush />
           <AdUnit placement="inArticleEnd" deferPush />
+          <AdUnit placement="multiplexArticleEnd" deferPush />
         </div>
         <script is:inline>
-          // 記事の広告（釣！浜名湖の配置に合わせる。hq:H-41、2026-12-03）:
+          // 記事の広告（2026-12-03 に配置を文字数で決める形に改めた）:
           //  - 最初の H2 の直後にディスプレイ（articleTop）
-          //  - 3つ目ごとの H2 の前に記事内広告（inArticleMid、最大2枠）
-          //  - 最後の H2 の前に記事内広告（inArticleEnd）
+          //  - 記事内広告（inArticleMid・inArticleEnd）は、ディスプレイから「まとめ」の H2 までの文字数で数を決め、
+          //    その区間を等分した位置に最も近い H2 の前（＝前の節の末尾）に置く
+          //    2,000字未満: 0枠／6,000字未満: 1枠（中間）／それ以上: 2枠（1/3・2/3）
+          //    前の広告から 1,200字・「まとめ」まで 1,000字あかない H2 には置かない
+          //  - 「まとめ」の節の直後に Multiplex（multiplexArticleEnd）。まとめが見つからなければ本文の最後
           // アフィリエイト枠（CtaBox・AffiliateCard）のすぐ後の H2 には置かない
           (function () {
             var holder = document.getElementById('article-mid-ad');
             var body = document.querySelector('.prose-body');
             if (!holder || !body) return;
-            var h2s = Array.prototype.slice.call(body.querySelectorAll(':scope > h2'));
-            var mids = Array.prototype.slice.call(holder.querySelectorAll('[data-ad-placement="inArticleMid"]'));
+            var len = function (el) { return (el.textContent || '').replace(/\s+/g, '').length; };
+            var children = Array.prototype.slice.call(body.children);
+            var offsets = [];
+            var total = 0;
+            children.forEach(function (el) { offsets.push(total); total += len(el); });
+            var pos = function (el) { return offsets[children.indexOf(el)]; };
+            var h2s = children.filter(function (el) { return el.tagName === 'H2'; });
+            var summaryIndex = -1;
+            h2s.forEach(function (h, i) { if (i > 0 && /まとめ|summary|conclusion/i.test(h.textContent || '')) summaryIndex = i; });
+            var summary = summaryIndex > 0 ? h2s[summaryIndex] : null;
             var top = holder.querySelector('[data-ad-placement="articleTop"]');
-            var endAd = holder.querySelector('[data-ad-placement="inArticleEnd"]');
+            var inArticle = [
+              holder.querySelector('[data-ad-placement="inArticleMid"]'),
+              holder.querySelector('[data-ad-placement="inArticleEnd"]')
+            ];
+            var multiplex = holder.querySelector('[data-ad-placement="multiplexArticleEnd"]');
             var nearAffiliate = function (h2) {
               var prev = h2.previousElementSibling;
               for (var i = 0; i < 2 && prev; i++, prev = prev.previousElementSibling) {
@@ -433,23 +449,35 @@ const pageHead = [
             if (h2s.length > 0 && top) {
               h2s[0].insertAdjacentElement('afterend', top);
               pushed++;
+
+              var MIN_GAP = 1200;
+              var MIN_TO_END = 1000;
+              var start = pos(h2s[0]) + len(h2s[0]);
+              var end = summary ? pos(summary) : total;
+              var span = end - start;
+              var count = span < 2000 ? 0 : span < 6000 ? 1 : 2;
+              var candidates = h2s.slice(1, summary ? summaryIndex : h2s.length);
+              var lastPos = start;
+              for (var k = 1; k <= count; k++) {
+                var target = start + (span * k) / (count + 1);
+                var best = null;
+                candidates.forEach(function (h) {
+                  var p = pos(h);
+                  if (p - lastPos < MIN_GAP || end - p < MIN_TO_END || nearAffiliate(h)) return;
+                  if (!best || Math.abs(p - target) < Math.abs(pos(best) - target)) best = h;
+                });
+                if (!best || !inArticle[k - 1]) break;
+                lastPos = pos(best);
+                best.parentNode.insertBefore(inArticle[k - 1], best);
+                pushed++;
+              }
             }
-            var targets = [];
-            for (var i = 3; i < h2s.length - 1 && targets.length < 2; i++) {
-              var last = targets[targets.length - 1];
-              if ((last === undefined || i - last >= 3) && !nearAffiliate(h2s[i])) targets.push(i);
-            }
-            var lastIndex = h2s.length - 1;
-            var prevTarget = targets[targets.length - 1];
-            if (lastIndex >= 2 && (prevTarget === undefined || lastIndex - prevTarget >= 2) && !nearAffiliate(h2s[lastIndex])) {
-              targets.push(lastIndex);
-            }
-            targets.forEach(function (idx) {
-              var ad = idx === lastIndex ? endAd : mids.shift();
-              if (!ad) return;
-              h2s[idx].parentNode.insertBefore(ad, h2s[idx]);
+            if (multiplex) {
+              var next = summary ? h2s[summaryIndex + 1] : null;
+              if (next) next.parentNode.insertBefore(multiplex, next);
+              else body.appendChild(multiplex);
               pushed++;
-            });
+            }
             holder.remove();
             for (var p = 0; p < pushed; p++) {
               (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -607,8 +635,6 @@ const pageHead = [
                 />
               </section>
             )}
-
-            <AdUnit placement="multiplexArticleEnd" />
 
             <section class="author-byline">
               <svg class="byline-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

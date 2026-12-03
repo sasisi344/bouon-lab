@@ -4,10 +4,11 @@
  * 1. 自動広告        … 全画面（モバイル全画面広告）とアンカーのみ ON。記事内の自動広告は OFF
  * 2. rectangleList   … 一覧・トップの全幅レクタングル（手動ユニット）
  * 3. articleTop     … 記事冒頭（最初の H2 の直後）のディスプレイ（手動ユニット「bouon-disp」）
- * 4. inArticleMid   … 記事の途中（3つ目ごとの H2 の前、最大2枠）の記事内広告（「bouon-kiji1」）
- * 5. inArticleEnd   … 最後の H2 の前の記事内広告（「bouon-kiji2」）
- * 6. multiplexArticleEnd … 記事末尾の関連記事の下の Multiplex（手動ユニット）
- * 3〜5 は釣！浜名湖の配置（hq:H-41）に合わせた（2026-12-03）。rectangleArticleMid(2/3)・rectangleArticleEnd は記事では使わない
+ * 4. inArticleMid   … 1つ目の記事内広告（「bouon-kiji1」）
+ * 5. inArticleEnd   … 2つ目の記事内広告（「bouon-kiji2」）
+ *    4・5 はディスプレイから「まとめ」までの文字数で数（0〜2）を決め、区間を等分した位置に近い H2 の前に置く
+ * 6. multiplexArticleEnd … 「まとめ」の節の直後の Multiplex（手動ユニット）
+ * 位置の決め方は記事ページ（[lang]/[category]/[...slug].astro）のスクリプト（2026-12-03）。rectangleArticleMid(2/3)・rectangleArticleEnd は記事では使わない
  *
  * 手動ユニットは AdSense で「ディスプレイ広告 → レスポンシブ」を作成し、
  * 下記スロットIDを設定してください。位置ごとの収益を見分けるため、記事中は専用ユニットを使います。
@@ -98,7 +99,7 @@ export const AD_PLACEMENTS: Record<AdPlacementId, AdPlacementConfig> = {
   },
   multiplexArticleEnd: {
     id: 'multiplexArticleEnd',
-    label: '記事末尾 Multiplex（関連記事の下）',
+    label: '記事末尾 Multiplex（まとめの直後）',
     slot: MULTIPLEX_SLOT,
     format: 'autorelaxed',
     fullWidthResponsive: false,
