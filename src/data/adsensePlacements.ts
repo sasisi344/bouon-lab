@@ -3,9 +3,11 @@
  *
  * 1. 自動広告        … 全画面（モバイル全画面広告）とアンカーのみ ON。記事内の自動広告は OFF
  * 2. rectangleList   … 一覧・トップの全幅レクタングル（手動ユニット）
- * 3. rectangleArticleMid(2/3) … 記事中（2つ目・5つ目・8つ目の H2 の直前、最大3枠）のレスポンシブ（手動ユニット）
- * 4. rectangleArticleEnd … 記事末尾レクタングル（手動ユニット）
- * 5. multiplexArticleEnd … 記事末尾の関連記事の下の Multiplex（手動ユニット）
+ * 3. articleTop     … 記事冒頭（最初の H2 の直後）のディスプレイ（手動ユニット「bouon-disp」）
+ * 4. inArticleMid   … 記事の途中（3つ目ごとの H2 の前、最大2枠）の記事内広告（「bouon-kiji1」）
+ * 5. inArticleEnd   … 最後の H2 の前の記事内広告（「bouon-kiji2」）
+ * 6. multiplexArticleEnd … 記事末尾の関連記事の下の Multiplex（手動ユニット）
+ * 3〜5 は釣！浜名湖の配置（hq:H-41）に合わせた（2026-12-03）。rectangleArticleMid(2/3)・rectangleArticleEnd は記事では使わない
  *
  * 手動ユニットは AdSense で「ディスプレイ広告 → レスポンシブ」を作成し、
  * 下記スロットIDを設定してください。位置ごとの収益を見分けるため、記事中は専用ユニットを使います。
@@ -15,7 +17,7 @@ export const ADSENSE_CLIENT = 'ca-pub-9798094072282530';
 /** レスポンシブ・レクタングル用スロット（一覧・記事末尾で共用可） */
 export const RECTANGLE_SLOT = '3778705007';
 
-/** 記事中レスポンシブ用スロット（AdSense ユニット名「bouon」、2026-10-27作成） */
+/** 記事冒頭のディスプレイ用スロット（AdSense ユニット名「bouon」→「bouon-disp」、2026-10-27作成） */
 export const ARTICLE_MID_SLOT = '5976402243';
 
 /** 記事中2つ目（5つ目の H2 の直前）用スロット（AdSense ユニット名「bouon2」、2026-11-16作成） */
@@ -27,20 +29,27 @@ export const ARTICLE_MID3_SLOT = '8303893125';
 /** 記事末尾・関連記事の下の Multiplex スロット（2026-11-16作成） */
 export const MULTIPLEX_SLOT = '2950834957';
 
+/** 記事内広告（in-article）。途中用「bouon-kiji1」・最後の H2 の前用「bouon-kiji2」（2026-12-03作成） */
+export const IN_ARTICLE_MID_SLOT = '5218939488';
+export const IN_ARTICLE_END_SLOT = '2666470320';
+
 export type AdPlacementId =
   | 'rectangleList'
   | 'rectangleArticleMid'
   | 'rectangleArticleMid2'
   | 'rectangleArticleMid3'
   | 'rectangleArticleEnd'
-  | 'multiplexArticleEnd';
+  | 'multiplexArticleEnd'
+  | 'articleTop'
+  | 'inArticleMid'
+  | 'inArticleEnd';
 
 export type AdPlacementConfig = {
   id: AdPlacementId;
   label: string;
   slot: string;
-  /** 'autorelaxed' は Multiplex */
-  format: 'auto' | 'autorelaxed';
+  /** 'autorelaxed' は Multiplex、'fluid' は記事内広告（data-ad-layout="in-article"） */
+  format: 'auto' | 'autorelaxed' | 'fluid';
   fullWidthResponsive: boolean;
 };
 
@@ -92,6 +101,27 @@ export const AD_PLACEMENTS: Record<AdPlacementId, AdPlacementConfig> = {
     label: '記事末尾 Multiplex（関連記事の下）',
     slot: MULTIPLEX_SLOT,
     format: 'autorelaxed',
+    fullWidthResponsive: false,
+  },
+  articleTop: {
+    id: 'articleTop',
+    label: '記事冒頭ディスプレイ（最初の H2 の直後）',
+    slot: ARTICLE_MID_SLOT,
+    format: 'auto',
+    fullWidthResponsive: true,
+  },
+  inArticleMid: {
+    id: 'inArticleMid',
+    label: '記事内広告（途中）',
+    slot: IN_ARTICLE_MID_SLOT,
+    format: 'fluid',
+    fullWidthResponsive: false,
+  },
+  inArticleEnd: {
+    id: 'inArticleEnd',
+    label: '記事内広告（最後の H2 の前）',
+    slot: IN_ARTICLE_END_SLOT,
+    format: 'fluid',
     fullWidthResponsive: false,
   },
 };

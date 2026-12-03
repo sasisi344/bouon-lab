@@ -27,6 +27,10 @@ const insAttrs: Record<string, string> = {
 if (config.fullWidthResponsive) {
   insAttrs['data-full-width-responsive'] = 'true';
 }
+if (config.format === 'fluid') {
+  insAttrs['data-ad-layout'] = 'in-article';
+}
+const insStyle = config.format === 'fluid' ? 'display:block; text-align:center;' : 'display:block';
 ---
 
 <aside
@@ -35,7 +39,7 @@ if (config.fullWidthResponsive) {
   data-ad-placement={placement}
 >
   <div class="ad-placement__label">ADVERTISEMENT</div>
-  <ins class="adsbygoogle" style="display:block" {...insAttrs}></ins>
+  <ins class="adsbygoogle" style={insStyle} {...insAttrs}></ins>
   {!deferPush && (
     <script is:inline>
       (adsbygoogle = window.adsbygoogle || []).push({});

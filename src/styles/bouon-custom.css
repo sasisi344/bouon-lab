@@ -266,7 +266,10 @@ footer.bouon-footer {
   margin: 0 0 3rem;
 }
 
-.ad-placement--rectangleArticleMid {
+.ad-placement--rectangleArticleMid,
+.ad-placement--articleTop,
+.ad-placement--inArticleMid,
+.ad-placement--inArticleEnd {
   margin: 2rem 0 2.5rem;
 }
 
