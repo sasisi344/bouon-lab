@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-52 | 2026-12-04 | 施策 | リライト, 国内市場規模, アジア展開 | japan-soundproof-market-size, japan-bouonproof-marketnextasia | 国内の出典・集計範囲と海外展開で役割を分けて公開。効果測定は T-53 | .workspace/codex/reports/2026-12-04-T-52.md | [2026-12-04-T-52-japan-soundproof-market.md](2026-12-04-T-52-japan-soundproof-market.md) |
 | T-75 | 2026-11-30 | 施策 | リライト, 内窓, 窓リノベ2026, 補助金, 送客枠 | soundproof-room/shanon-vs-bouon-window | 全面リライトと見積もりの送客枠を公開。入居者は補助金を申請できないという誤りを直した。効果測定は T-99 | .workspace/access-data/api/2026-11-30-t75-* | records/2026-11-30-T-75-inner-window-rewrite.md |
 | T-32・T-40 | 2026-11-25 | 効果測定 | 404, 旧URL, 301, 410 | GSC の404レポート | 2,526件→721件。施策が効いている、追加作業なし。T-40 は見送り | .workspace/projects/monthly-analysis/2026-10-13-404-recheck-1.md | 2026-11-25-T-32-404-recheck.md |
 | T-70 | 2026-11-26 | 施策 | 数値の修正, 出典, 石膏ボード, 楽器別の遮音, 防音室の価格, 感知器 | soundproof-material-spec-chart ほか記事29本 | hq が直した T-70・I-30・H-55（I-29・I-31・I-35〜I-40）を merge 8d08210 で公開。効果測定は T-95、残りは T-96・T-97 | .workspace/admin-review/2026-11-25-I-30-numbers.md | 2026-11-26-T-70-i30-h55-numbers.md |
