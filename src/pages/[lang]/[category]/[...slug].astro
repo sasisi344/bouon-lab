@@ -16,8 +16,9 @@ import { resolvePostSlugSegment } from '../../../utils/resolvePostSlugSegment';
 
 export async function getStaticPaths() {
   const allContent = (await getCollection('posts'))
-    .filter((post) => post.data.draft !== true);
-  
+    // pnpm dev では draft も開けるようにする（検収用）。本番ビルドでは従来どおり draft を出さない
+    .filter((post) => import.meta.env.DEV || post.data.draft !== true);
+
   const resolveSlug = (post: (typeof allContent)[number]) =>
     resolvePostSlugSegment(post);
 
