@@ -20,6 +20,7 @@ updated: 2026-12-06
 | F08 | 接続 | Bluetooth 5.3、専用 USB ドングル、USB Audio（有線）。マルチポイントで最大2台。3.5mm ステレオミニジャック | https://ja.shiftall.net/products/mutalk2 | 2026-12-06 | 2027-12-06 |
 | F09 | 公式ページに、ヘッドセットとの併用・長時間装着に関する注意の記載はない | 公式ページには長期使用やヘッドセット併用の注意は載っていない（箱に「安全上のご注意」が入る、とだけ書かれる） | https://ja.shiftall.net/products/mutalk2 | 2026-12-06 | 2027-03-06 |
 | F10 | Amazon.co.jp の商品（ASIN） | B0DGX65FKR。商品名「Shiftall ワイヤレス防音マイク mutalk 2 SVP-OD2B / オンラインMTGに最適 / メタバース対応」。型番 SVP-OD2B（MoguraVR の仕様表にも同じ型番） | https://www.amazon.co.jp/dp/B0DGX65FKR | 2026-12-06 | 2027-03-06 |
+| F11 | Amazon.co.jp の価格と星（ユーザーが商品ページで確認） | 18,820円、星2.5 | https://www.amazon.co.jp/dp/B0DGX65FKR | 2026-12-06 | 2027-03-06 |
 
 ## メモ（事実ではないこと: 経緯、出典どうしの食い違い、取れなかったこと）
 

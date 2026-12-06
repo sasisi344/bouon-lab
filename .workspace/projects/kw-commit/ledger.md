@@ -67,7 +67,7 @@
 | K-40 | ハムノイズ | 原因・除去・電源 | 42 | 0/0 | 4/2 | — | 新規 | T-74 から T-102 へ移した（K-39 と一緒に決める） | T-102 |
 | K-41 | エアコン・PC ファンの音 | 録音に入る | — | 0/0 | 0/0 | `creator/aircon-noise-mic`・`streaming-pc-fan-noise-mic` | 足りる | K-36 から送る | — |
 | K-42 | 宅録・歌ってみた 防音 | クローゼット・毛布・頭だけ | 21 | 0/0 | 0/0 | — | 新規 | | T-103 |
-| K-43 | 防音マスク・防音マイク | 作り方・自作・ゲーム | 44 | 112/6 | 0/0 | `diy/diy-vocal-soundproof-mask`（7.8） | 加筆 | VR・ゲームでの使い方の節（T-101 から送る） | T-101 |
+| K-43 | 防音マスク・防音マイク | 作り方・自作・ゲーム | 44 | 112/6 | 0/0 | `diy/diy-vocal-soundproof-mask`（7.8） | 加筆済み（12/06） | VR・ゲームの節を足し、VR 記事3本と相互リンク | T-101 |
 | K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | — （カード `reflection-filter`） | 新規 | | T-106 |
 | K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 点検 | creator 23本の食い合い | T-104 |
 | K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | 点検 | DTM の節（旧 article-ideas C08、`outlines/C08-*`） | T-104 |
@@ -79,6 +79,6 @@
 | K-47 | VR 防音対策（声漏れ） | 防音マスク・夜の声・VRChat 防音マイク | 21 | 0/0 | 0/0 | `creator/vrchat-voice-soundproof`・`creator/vrchat-soundproof-mic`（12/06 公開） | 新規 | VR の柱の入口の記事 | T-101 |
 | K-48 | VR 足音・振動（フルトラ） | マット・下の階 | 20 | 0/0 | 0/0 | `creator/vr-game-footstep-soundproof`（12/06 公開） | 新規 | | T-101 |
 | K-49 | VR 部屋の広さ・レイアウト | 狭い部屋・フルトラ・暗い部屋 | 26 | 0/0 | 0/0 | `creator/vr-play-area-size`（12/06 公開） | 新規 | 防音と一緒に答える（広さだけの記事にしない） | T-101 |
-| K-50 | VRChat マイク（生活音・反響） | 声が反響する・おすすめ・小さい | 57 | 0/0 | 0/0 | 生活音は `creator/vrchat-sleep-mic-mute`（12/06 公開）。反響は未作成 | 新規 | K-37・K-38 と食い合わないようアウトラインで分ける | T-101 |
+| K-50 | VRChat マイク（生活音・反響） | 声が反響する・おすすめ・小さい | 57 | 0/0 | 0/0 | 生活音は `creator/vrchat-sleep-mic-mute`（12/06 公開）。反響は K-37 の記事に節で入れる（12/06 決定。「反響」の意図は VRChat でも同じなので URL を分けない） | 新規 | K-37・K-38 と食い合わないようアウトラインで分ける | T-101→T-103 |
 
 受けない語: 「VRChat 防音 ギミック／ワールド／防音室 ワールド」（ゲーム内の仕掛け）、「vr 夜」「vr 声优」など防音と関係のない語、「配信 ノイズ」のうち映画・ドラマの作品名。

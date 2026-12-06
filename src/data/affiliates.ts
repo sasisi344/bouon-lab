@@ -426,6 +426,39 @@ export const affiliates: Record<string, AffiliateItem> = {
     pixelTag: '<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGXII+SKZZM+46CI+5YJRM" alt="">',
     variant: 'high-ticket',
   },
+
+  // VR 記事（T-108、2026-12-06。星・価格はユーザーが Amazon で確認）
+  'shiftall-mutalk-2': {
+    type: 'amazon',
+    slug: 'shiftall-mutalk-2',
+    name: 'Shiftall mutalk 2（防音マイク）',
+    description: '口元を覆って声を閉じ込めるワイヤレスの防音マイク。公称の消音量は-20dB以上、188g、VR用の脱着バンド付き。Amazonの星は2.5（2026年12月6日）で、息苦しさ・蒸れの声が多い。',
+    price: '¥18,820前後',
+    asin: 'B0DGX65FKR',
+    tag: '344bouon-lab-22',
+    variant: 'standard',
+  },
+
+  'mic-shield-aokeo-halo': {
+    type: 'amazon',
+    slug: 'mic-shield-aokeo-halo',
+    name: 'Aokeo マイク用リフレクションフィルター（シールド）',
+    description: 'マイクの後ろと横を吸音材で囲み、部屋の反響を拾いにくくするシールド。口を覆わないので息苦しさはない。声漏れそのものを止める道具ではない。',
+    asin: 'B0CQXB33RJ',
+    tag: '344bouon-lab-22',
+    variant: 'standard',
+  },
+
+  'gym-mat-sino-20mm-4p': {
+    type: 'amazon',
+    slug: 'gym-mat-sino-20mm-4p',
+    name: 'SINO ゴム製ジムマット 50×50cm 厚さ20mm 4枚セット',
+    description: '並べると1m×1mになるゴム製マット4枚。商品名に防音・防振・衝撃吸収とあるが、数値は公表されていない。Amazonの星は4.2（2026年12月6日）。',
+    price: '¥5,338前後（4枚）',
+    asin: 'B0G48SVSY6',
+    tag: '344bouon-lab-22',
+    variant: 'standard',
+  },
 };
 
 /**

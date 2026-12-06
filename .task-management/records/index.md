@@ -6,6 +6,8 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-101 | 2026-12-06 | 施策 | VR, 新規記事, 内部リンク, 加筆 | creator/vrchat-voice-soundproof ほか VR 5本・既存8本 | VR の柱: 新規5本の公開、既存8本からのリンク、防音マスクの記事に VR・ゲームの節（K-43）。K-50 の反響は T-103（K-37）へ | .workspace/codex/outlines/2026-12-06-未起票-*.md | 2026-12-06-T-101-vr-pillar.md |
+| T-108 | 2026-12-06 | 施策 | カード, 収益化, VR | creator/vrchat-soundproof-mic・vr-game-footstep-soundproof | カード3枚を足して差し込んだ（mutalk 2・マイク用シールド・ゴム製ジムマット4枚）。星・価格はユーザーが Amazon で確認 | Notion「hq 毎朝のタスク」12/07 のユーザーの行 | 2026-12-06-T-108-vr-cards.md |
 | T-109 | 2026-12-06 | 施策 | 加筆, VR, VRChat, ファクトチェック | creator/vrchat-voice-soundproof ほか VR 5本 | 調べた事実を knowledge に入れて5本に加筆。V睡の出典の誤りを直した。だんぼっちの内寸は使わず | .workspace/codex/outlines/2026-12-06-T-109-vr-facts.md | 2026-12-06-T-109-vr-facts.md |
 | T-52 | 2026-12-04 | 施策 | リライト, 国内市場規模, アジア展開 | japan-soundproof-market-size, japan-bouonproof-marketnextasia | 国内の出典・集計範囲と海外展開で役割を分けて公開。効果測定は T-53 | .workspace/codex/reports/2026-12-04-T-52.md | [2026-12-04-T-52-japan-soundproof-market.md](2026-12-04-T-52-japan-soundproof-market.md) |
 | T-75 | 2026-11-30 | 施策 | リライト, 内窓, 窓リノベ2026, 補助金, 送客枠 | soundproof-room/shanon-vs-bouon-window | 全面リライトと見積もりの送客枠を公開。入居者は補助金を申請できないという誤りを直した。効果測定は T-99 | .workspace/access-data/api/2026-11-30-t75-* | records/2026-11-30-T-75-inner-window-rewrite.md |
