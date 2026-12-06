@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 628" width="1080" height="628" font-family="Yu Gothic UI, Meiryo, sans-serif">
+<defs><pattern id="wool" width="14" height="16" patternUnits="userSpaceOnUse"><rect width="14" height="16" fill="#9d6730"/><path d="M-3 14Q4 4 10 12T21 3M-4 3Q5 11 14 1" fill="none" stroke="#e4b36a" stroke-width="2"/></pattern></defs>
+<rect width="1080" height="628" fill="#17120e"/>
+<text x="54" y="70" fill="#f7eddf" font-size="44" font-weight="700">壁厚125mmの遮音試験</text>
+<text x="54" y="115" fill="#d9c3a6" font-size="28">千鳥スタッド・強化石膏ボード12.5mmを両面に各2枚</text>
+<g transform="translate(54,156)">
+  <rect width="470" height="361" rx="18" fill="#2a211a" stroke="#534335"/>
+  <text x="235" y="55" text-anchor="middle" fill="#f7eddf" font-size="31" font-weight="700">耐火ウォール12C</text>
+  <rect x="80" y="102" width="310" height="104" rx="6" fill="#17120e" stroke="#675341" stroke-dasharray="6 5"/>
+
+  <path d="M115 113h65v24h-65m240 18h-65v24h65m-240 8h65v16h-65" fill="none" stroke="#a29a90" stroke-width="5"/>
+  <path d="M85 103v102m30-102v102m240-102v102m30-102v102" stroke="#e6dece" stroke-width="15"/>
+  <text x="235" y="255" text-anchor="middle" fill="#f7eddf" font-size="28">吸音材なし</text>
+  <text x="235" y="321" text-anchor="middle" fill="#ecc789" font-size="54" font-weight="700">TLD-44</text>
+</g>
+<g transform="translate(556,156)">
+  <rect width="470" height="361" rx="18" fill="#2a211a" stroke="#534335"/>
+  <text x="235" y="55" text-anchor="middle" fill="#f7eddf" font-size="31" font-weight="700">耐火ウォール12C・G</text>
+  <rect x="80" y="102" width="310" height="104" rx="6" fill="#17120e" stroke="#675341" stroke-dasharray="6 5"/>
+  <rect x="154" y="103" width="123" height="102" fill="url(#wool)"/>
+  <path d="M115 113h65v24h-65m240 18h-65v24h65m-240 8h65v16h-65" fill="none" stroke="#a29a90" stroke-width="5"/>
+  <path d="M85 103v102m30-102v102m240-102v102m30-102v102" stroke="#e6dece" stroke-width="15"/>
+  <text x="235" y="255" text-anchor="middle" fill="#f7eddf" font-size="28">グラスウール 24K・50mm</text>
+  <text x="235" y="321" text-anchor="middle" fill="#ecc789" font-size="54" font-weight="700">TLD-52</text>
+</g>
+<text x="54" y="571" fill="#d9c3a6" font-size="27">図は模式断面。壁の周囲を塞ぐ仕様にも違いがあります。</text>
+<text x="54" y="606" fill="#d9c3a6" font-size="25">出典は本文参照</text>
+</svg>
