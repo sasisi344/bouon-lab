@@ -6,6 +6,8 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-39 | 2026-12-05 | 解析 | 月次, m11, 判定 | サイト全体 | 11月の月次解析と10月施策の判定。結果は HQ（アクセス解析は HQ に置く） | hq/.workspace/seo/analysis/2026-11-bouon-lab-m11.md | — |
+| T-91 | 2026-12-05 | 調査 | 登録, URL 検査 | local/tokyo-soundproof-rental-summary | URL 検査で登録済み（最終クロール 11/28）。T-57 の判断材料 | HQ daily 2026-12-05 | — |
 | T-101 | 2026-12-06 | 施策 | VR, 新規記事, 内部リンク, 加筆 | creator/vrchat-voice-soundproof ほか VR 5本・既存8本 | VR の柱: 新規5本の公開、既存8本からのリンク、防音マスクの記事に VR・ゲームの節（K-43）。K-50 の反響は T-103（K-37）へ | .workspace/codex/outlines/2026-12-06-未起票-*.md | 2026-12-06-T-101-vr-pillar.md |
 | T-108 | 2026-12-06 | 施策 | カード, 収益化, VR | creator/vrchat-soundproof-mic・vr-game-footstep-soundproof | カード3枚を足して差し込んだ（mutalk 2・マイク用シールド・ゴム製ジムマット4枚）。星・価格はユーザーが Amazon で確認 | Notion「hq 毎朝のタスク」12/07 のユーザーの行 | 2026-12-06-T-108-vr-cards.md |
 | T-109 | 2026-12-06 | 施策 | 加筆, VR, VRChat, ファクトチェック | creator/vrchat-voice-soundproof ほか VR 5本 | 調べた事実を knowledge に入れて5本に加筆。V睡の出典の誤りを直した。だんぼっちの内寸は使わず | .workspace/codex/outlines/2026-12-06-T-109-vr-facts.md | 2026-12-06-T-109-vr-facts.md |
