@@ -168,7 +168,7 @@ def indexed_set():
     tokens = set(re.findall(r"`([^`\n]+)`", text))
     # 2026-11-27〜: .archieve の一覧と knowledge の索引（パスは knowledge/ から）も索引として読む
     arch = DATA / "archieve-list.md"
-    if arch.exists():
+    if ARCHIVE.is_dir() and arch.exists():
         tokens |= set(re.findall(r"`([^`\n]+)`", arch.read_text(encoding="utf-8")))
     kidx = DATA / "knowledge" / "index.md"
     if kidx.exists():
@@ -201,7 +201,7 @@ def cmd_check(a):
             indexed |= {r for r in relpaths if Path(r).name == t}
         elif re.search(r"\.(md|csv|txt)$", t) and "/" not in t.replace("\\", "/").split(".")[0][:0]:
             # ファイル名らしいのに存在しない（他フォルダの参照は除外）
-            if not t.startswith(("src/", ".workspace/", ".claude/", ".agents/", "../")):
+            if not t.startswith(("src/", ".workspace/", ".claude/", ".agents/", ".task-management/", "../")):
                 missing.append(t)
     unindexed = sorted(r for r in relpaths if r not in indexed and not r.endswith(".gitkeep"))
     print(f"実ファイル {len(relpaths)} 件 / 索引済み {len(indexed)} 件")

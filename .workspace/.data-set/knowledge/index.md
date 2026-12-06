@@ -1,17 +1,17 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-11-30）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-06）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 8 | 0 |
-| methods | 7 | 2 |
+| methods | 8 | 3 |
 | products | 9 | 4 |
 | reviews | 5 | 5 |
 | rules | 2 | 2 |
-| serp | 12 | 0 |
+| serp | 13 | 0 |
 
 期限切れの事実: 0件
 
@@ -37,6 +37,7 @@
 | bl-methods-analysis-streamer-needs-infrastructure | `methods/analysis-streamer-needs-infrastructure.md` | Research Analysis: Streamer Needs & Strategic Infrastructure 2026 |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
+| bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
 
@@ -87,3 +88,4 @@
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_換気口 防音_2026-11-14_14-06-16.csv` | rakkokeyword_suggestKeywords_換気口 防音_2026-11-14_14-06-16.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_耳栓 睡眠_2026-11-14_14-05-51.csv` | rakkokeyword_suggestKeywords_耳栓 睡眠_2026-11-14_14-05-51.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_隙間テープ 防音_2026-11-14_14-06-29.csv` | rakkokeyword_suggestKeywords_隙間テープ 防音_2026-11-14_14-06-29.csv |  | 生データ |  |
+| — | `serp/suggest/2026-11-30-google/google-suggest-2026-11-30.csv` | google-suggest-2026-11-30.csv |  | 生データ |  |
