@@ -6,9 +6,9 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 8 | 0 |
+| data | 10 | 0 |
 | methods | 8 | 3 |
-| products | 9 | 4 |
+| products | 11 | 4 |
 | reviews | 5 | 5 |
 | rules | 2 | 2 |
 | serp | 13 | 0 |
@@ -25,6 +25,8 @@
 | bl-data-db-familiar-sound-scale | `data/db-familiar-sound-scale.md` | dBの大きさを身近な空間で例える基準（正本） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-instrument-unit-guideline | `data/instrument-unit-guideline.md` | 楽器別の防音室（ユニット）の目安 — 記事で使う数字の正本 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-2026-06-10-supplementary | `data/research-2026-06-10-supplementary.md` | 補足リサーチ（2026-06-10）— 権威性UP対象記事用データ収集 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-data-research-2026-11-27-jacres | `data/research-2026-11-27-jacres.md` | 日本住環境防音協会（JACReS）｜活動と住まい選びへの関係 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-data-research-2026-11-27-the-music-court-kyushu | `data/research-2026-11-27-the-music-court-kyushu.md` | 防音賃貸の物件記録｜THE MUSIC COURT（大阪）とリバーランドマーリエ（福岡） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-rent-price-urban-suburban-gap-2026-06 | `data/research-rent-price-urban-suburban-gap-2026-06.md` | 防音賃貸 家賃相場リサーチ｜都心 vs 郊外ギャップ検証（2026-06-24） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
 
@@ -52,6 +54,8 @@
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-products-research-2026-11-27-commercial-facility-noise-control | `products/research-2026-11-27-commercial-facility-noise-control.md` | 商業施設の騒音対策｜設備の防音エンクロージャーと導入事例 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-products-research-2026-11-27-musicus-b-free-2-0 | `products/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0｜組み立て式の簡易防音室 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（23行） | 2026-11-28 |
 | bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（40行） | 2026-11-28 |
 

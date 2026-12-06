@@ -1,6 +1,6 @@
 # .task-management/ 運用ルール
 
-このフォルダは 344blog の司令塔（`hq/`）からの**統合司令の窓口**。全サイトで同じ形・同じファイル名にしている。標準設計の正本は `C:\Users\sasis\344blog\hq\task-control\standard.md`。この「共通」部分は hq が配布・更新する。サイトが書いてよいのは末尾の「サイト固有」節だけ。
+このフォルダは 344blog の司令塔（`hq/`）からの**統合司令の窓口**。全サイトで同じ形・同じファイル名にしている。標準設計の正本は `C:\Users\sasis\344blog\hq\.workspace\task\standard.md`。この「共通」部分は hq が配布・更新する。サイトが書いてよいのは末尾の「サイト固有」節だけ。
 
 ## 1. ファイル
 
@@ -25,7 +25,7 @@
 - **索引と本文は同じ編集で更新する**。索引を更新しない編集はしない
 - 日付は絶対日付（`2026-10-27`、索引は `10/27` 可）。「来週」「先月」と書かない
 - 本文は5〜15行。ゴール／背景／やること／完了条件。長い手順は `.workspace/projects/<slug>/` に置いてリンクする
-- 効果測定の本文には **実施日・対象（URL・クエリ）・基準値・見る指標・判定基準** の5項目を書く
+- 効果測定の基準値・指標・判定基準は HQ が管理する。サイトの実行タスクには HQ の指示 ID と対象 URL を記録する。
 - 計画書側に細目の番号がある施策は、`task.md` には施策1本＝1行
 - ユーザーの手作業（エクスポート・管理画面の設定など）は担当列を `ユーザー` にする
 
@@ -51,13 +51,13 @@
 - 「今すぐ着手」と「データ待ち」が混じる項目は2行に分ける
 - 規模 L のうち一部だけ平日に進められるもの（下調べなど）は、S・M の行に切り出す
 - 観測した数値はデータ置き場（`.workspace/access-data/` など）に書き、タスクには写さない
-- アクセスデータは月次取得が原則（ユーザーが翌月2〜3日に画面から書き出す）。月の途中で数字が要るとき（効果測定の前後比較、ページ×クエリなど）は、ユーザーに頼む前に `C:\Users\sasis\344blog\hq\tools\analytics-fetch\` の `fetch.mjs` で API から取る（使い方は同フォルダの README）。保存先は `.workspace/access-data/api/`。月次 CSV と混ぜて計算しない
+- GSC・GA4 の取得・分析と収益改善は HQ に引き継ぐ。進行中の旧測定は既存 ID を HQ に伝える。
 - 作業中に見つけた問題で、今直さないもの → `inbox.md` に1行
 - サイトをまたぐもの・収益の判断が要るもの → `inbox.md` に書けば hq が拾う（hq の `backlog.md` に直接書かない）
 
 ## 5. 更新のタイミング
 
-- **施策を実施した直後に、効果測定の行（`データ待ち`）をその場で足す**
+- 施策を実施したら、変更内容・公開日・対象 URL・確認結果を HQ に返す。新規の効果測定は HQ が起票する。
 - 予定日を過ぎた未実施は削除せず、本文に「期限超過: 理由」と書く
 - ユーザーがファイルに `> [forAI] …` のメモを差し込んでいたら、内容を処理（起票・更新）してブロックを削除する
 
@@ -89,9 +89,9 @@
 
 ## 9. Codex（実行部）との関係
 
-組織の正本は `C:\Users\sasis\344blog\hq\org\README.md`。Claude Code は管理部（起票・指示書・検収・記録）、記事は CC のサブエージェント（`hq/org/writer.md`）か Codex が書き、Codex はほかに画像の生成とサイト改修を受け持つ（2026-11-21 ユーザー決定）。
+組織の正本は `C:\Users\sasis\344blog\hq\.workspace\task\org\README.md`。Claude Code は管理部（起票・指示書・検収・記録）、記事は CC のサブエージェント（`hq/.workspace/task/org/writer.md`）か Codex が書き、Codex はほかに画像の生成とサイト改修を受け持つ（2026-11-21 ユーザー決定）。
 
-- 担当が `Codex` のタスクは、CC が `.workspace/codex/orders/YYYY-MM-DD-<ID>.md` に指示書を書いて渡す（ひな形 `hq/org/work-order-template.md`）
+- 担当が `Codex` のタスクは、CC が `.workspace/codex/orders/YYYY-MM-DD-<ID>.md` に指示書を書いて渡す（ひな形 `hq/.workspace/task/org/work-order-template.md`）
 - Codex は `task.md`・`records/` を読むだけ。報告書を `.workspace/codex/reports/` に書き、改善提案を `inbox.md` に `書いた人 Codex` で追記する
 - CC は報告書と差分を `site-admin` スキルで検収してから、完了と記録（§6）を行う。Codex の改善提案は通常の inbox と同じく起票か見送りにする
 
@@ -105,38 +105,21 @@
 
 - `inbox.md` = 問題点・気づき・修正依頼（タスクの手前）
 - `.workspace/_inbox/` = 届いたファイルの一時置き場。**振り分けたら空にする**（分岐ルールは `.workspace/_inbox/CLAUDE.md`）
-- `.workspace/projects/kw-commit/ledger.md` = KW 台帳（2026-11-30〜）。検索語のまとまり（K-NN）ごとの受け皿・判定。記事の企画は台帳の行から1バッチ＝1行で `task.md` に起票し、関連列に K-NN を書く。運用は同じフォルダの `README.md`（旧 `article-ideas/README.md` の候補は台帳に移した。アウトラインは `article-ideas/outlines/` のまま）
+- `.workspace/projects/article-ideas/README.md` = 記事ネタ・アウトラインの優先リスト（タスクにする前の候補）。着手するものだけ `task.md` に起票する
 - `_draft/` = 清書前の下書き
 - KW分析の結果は `.workspace/projects/query-check/`（生データ `data/` はコミットしない）
 
-#### 月次解析（効果測定）の方式
+#### 月次分析・効果測定の引き継ぎ
 
-- GSC/GA4は月次で取得する（2026-10-16〜。週次は廃止）。取得仕様は `.workspace/access-data/export-spec.md`、取得は翌月2〜3日（ユーザー）
-- 毎月、予定日を翌月2日にした「m{MM}の月次解析」の行を1本置き、その月に見る効果測定（個別の行）は予定日を「MM/DD（T-NN内）」にして同じ日に処理する
-- 手順・確認項目は `.workspace/projects/monthly-analysis/YYYY-MM-02-m{MM}-monthly-analysis.md`。施策を実施したら、この手順ファイルに節を足し、`task.md` にもデータ待ちの行を足す（同じ内容は書かず、行からは手順ファイルにリンク）
-- 解析は `/monthly-ppdca`（集計は `bouon-weekly-report` skill）。観測数値は `access-data/2026/m{MM}/README.md` に書き、タスクには写さない
-- 月の後半に入ってからの施策は、その月のデータでは途中経過として扱い、判定は翌月の解析で行う
-
-#### 月次解析とタスクの連携（旧 `bouon-task-ops` skill、2026-11-14 に統合）
-
-| もの | 置き場 |
-|---|---|
-| 月次解析の行・効果測定の行 | `task.md`（状態 `データ待ち`、予定日は翌月2日。個別の効果測定は「MM/DD（T-NN内）」） |
-| 月次解析の手順・確認項目 | `.workspace/projects/monthly-analysis/YYYY-MM-02-m{MM}-monthly-analysis.md` |
-| 個別の効果測定の手順（長いもの） | `.workspace/projects/monthly-analysis/YYYY-MM-DD-<slug>.md` |
-| 観測した数値 | `.workspace/access-data/2026/m{MM}/README.md`（タスクには写さない） |
-| 判定済みの効果測定 | `records/` ＋ `records/index.md` に1行（種別 `効果測定`） |
-
-- 施策を実施したら: 次の月次解析の手順ファイルに節を足す（`### 対象（実施日）`。実施日・対象URLまたはクエリ・基準値・見る指標・判定基準）。手順が長い・単独で判定したいものだけ `task.md` にデータ待ちの行を足し、本文から節にリンクする
-- 月次解析の日（`/monthly-ppdca`）: ①手順ファイルの各節に「結果」を書く ②判定済みの節・行は `records/` へ移し `task.md` から消す ③続く節は翌月の手順ファイルへ送り、翌月の「m{MM}の月次解析」の行を起票する ④着手できる施策は `着手可` で起票する（起票前に `records/index.md` を Grep） ⑤KW 台帳（`projects/kw-commit/`）の数字を `build.py` で取り直し、入口の数（README §4）を見て、表示が出始めた行の優先を上げる
+- HQ に既存タスク ID、対象 URL、変更内容と公開日を渡す。月次集計と効果判定は HQ が行う。
+- 以前の月次手順、測定表、ウォッチリストは過去の施策を照合する資料として扱う。
 
 #### やりたいこと→読むもの
 
 | やりたいこと | 読むもの |
 |---|---|
 | 今日何をするか決める | `inbox.md` の未処置 → `task.md` 索引 |
-| 次に書く記事・リライトを決める | `.workspace/projects/kw-commit/ledger.md`（判定が新規・リライト・点検の行） |
-| 月次のGSC/GA4取込後の確認 | `task.md` の「m{MM}の月次解析」行 → `.workspace/projects/monthly-analysis/` の手順ファイル |
+| 月次分析・効果測定 | HQ のアクセス解析運用（`hq/.workspace/seo/analytics-hub/README.md`） |
 | 新規タスク追加・リライト前の重複確認 | `records/index.md` をテーマ・slugで Grep → 必要なら `.workspace/archive/legacy/` をキーワード Grep（全文は読まない） |
 | 2026-10-27以前の経緯（旧W-NN・週次生データ） | `.workspace/archive/legacy/weekly-task-archive-20261017.md` を Grep |
 

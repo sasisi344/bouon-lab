@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+## アクセス解析・収益改善
+
+アクセス解析・収益改善の取得、判断、効果測定は HQ が担当する。サイト側は HQ の指示書に沿ってリライト・改修を実行し、変更箇所・確認結果・公開日と URL を返す。アクセスや収益の元データ、分析レポート、施策の判断資料は HQ に保管する。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository. This file is a **router**: it holds only facts that must always be known, and points to Skills for everything else.
 
 ## Project Overview
@@ -76,3 +80,7 @@ npx astro check       # 型チェック
 - `.workspace/.data-set/CLAUDE.md` — ナレッジ置き場の索引・鮮度ラベル・取得先の早見表（内部リンクの正本 `interlink-postlist.md` を含む）
 - `.workspace/access-data/CLAUDE.md` — GSC/GA4 エクスポートの索引・取り込みルール（CSV を開く前に読む）
 - `.workspace/projects/` — コンテンツ計画・リライト計画
+
+## SNS原稿とMuse（2026-12-06）
+
+各ブログは記事の公開・アーカイブまで担当。公開後はタイトルと公開URLをHQの `hq/.workspace/sns/inbox/`（またはHQへの公開報告）に渡し、SNS原稿の作成・Driveへの投入・進捗管理はHQに任せる。各ブログから `sns-inbox` へは直接投入しない。詳細と通知テンプレートは [HQのSNS受け渡しルール](../hq/.workspace/task/org/muse-sns-handoff.md)。単体で開いて参照先がなければ [NotionのHQタスク](https://app.notion.com/p/42dabea8ee0781d383c1c61f40701ef1) を見る。

@@ -5,7 +5,7 @@ description: _draft/ の下書きを本番記事として src/content/ に投稿
 
 # BouonLab ドラフト公開パイプライン（共通処理）
 
-`/publish-draft`・`/write-article` の両コマンドが共有する実処理。各コマンドは対象ファイルの選定とボリューム/フレームワークの決定のみ行い、以降はこのパイプラインに従う。
+`/publish-draft`・`/write-article` の両コマンドが共有する実処理。各コマンドで対象ファイルを選び、執筆から報告までをこのパイプラインで行う。
 
 ## Step 0. 事前ロード
 

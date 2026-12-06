@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BouonLab 月次レポートの集計・比較スクリプト。
 
-.workspace/access-data/{年}/m{MM}/ のGSC/GA4 CSV（仕様は access-data/export-spec.md）を読み、
+HQ のアクセス解析フォルダにある {年}/m{MM}/ のGSC/GA4 CSVを読み、
 Markdownで月次KPIを出す。前月との比較は、件数を日平均にそろえて行う。
 
 使い方:
@@ -20,11 +20,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from weekly_report import (  # noqa: E402
-    comment_period, d_int, d_pct, d_pt, norm_path, num, parse_gsc, pct, read_rows, src_group, table,
+    ACCESS, comment_period, d_int, d_pct, d_pt, norm_path, num, parse_gsc, pct, read_rows, src_group, table,
 )
 
 REPO = Path(__file__).resolve().parents[4]
-ACCESS = REPO / ".workspace" / "access-data"
 CONTENT = REPO / "src" / "content" / "ja"
 
 # GA4探索の列名（export-spec.md §3 A1〜A3）

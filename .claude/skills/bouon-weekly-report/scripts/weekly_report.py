@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BouonLab 週報の集計・比較スクリプト。
 
-.workspace/access-data/{年}/w{NN}/ のGSC/GA4 CSVを読み、Markdownで要約を出す。
+HQ のアクセス解析フォルダにある {年}/w{NN}/ のGSC/GA4 CSVを読み、Markdownで要約を出す。
 比較は「両週とも7日」のときだけ行う（期間は gsc-periods.json と CSVヘッダで判定）。
 
 使い方:
@@ -26,7 +26,8 @@ except Exception:
     pass
 
 REPO = Path(__file__).resolve().parents[4]
-ACCESS = REPO / ".workspace" / "access-data"
+HQ_ACCESS = REPO.parent / "hq" / ".local" / "access-data" / "bouon-lab" / "archive" / "workspace"
+ACCESS = HQ_ACCESS if HQ_ACCESS.is_dir() else REPO / ".workspace" / "access-data"
 GA_COLS = {
     "sessions": "セッション",
     "users": "アクティブ ユーザー",

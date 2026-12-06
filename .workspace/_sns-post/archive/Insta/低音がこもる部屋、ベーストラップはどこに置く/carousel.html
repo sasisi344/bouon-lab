@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>低音がこもる部屋、ベーストラップはどこに置く？ | 防音Lab</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #17120e;
+      --panel: #241c15;
+      --light-panel: #302318;
+      --gold: #d4af37;
+      --ivory: #faf3e7;
+      --muted: #d0c0ad;
+      --rule: #574531;
+      --wall: #8a6b4c;
+      font-family: "BIZ UDPGothic", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--ivory); }
+    h1, h2, h3, p, ul, figure { margin: 0; }
+    .wrap { width: min(100%, 1080px); margin-inline: auto; container-type: inline-size; }
+    .slide {
+      width: 100%; height: 125cqw; display: flex; flex-direction: column;
+      padding: 6.67cqw 7.41cqw 5.93cqw; border-top: .74cqw solid var(--gold);
+      background: var(--background);
+    }
+    body:has(.slide:target) .slide:not(:target) { display: none; }
+    .slide-header, .slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; }
+    .slide-header { padding-bottom: 2.22cqw; border-bottom: .09cqw solid var(--rule); }
+    .brand { font-size: 3.33cqw; font-weight: 700; }
+    .series, .page { color: var(--gold); font-size: 2.78cqw; font-weight: 700; }
+    .page { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .slide-footer { margin-top: auto; padding-top: 2.22cqw; border-top: .09cqw solid var(--rule); font-size: 2.78cqw; color: var(--muted); }
+    .slide-footer strong { color: var(--ivory); }
+
+    .heading { margin-top: 5.2cqw; }
+    .heading h1, .heading h2 { font-size: 7.4cqw; line-height: 1.24; letter-spacing: -.045em; }
+    .heading h1 { font-size: 7.65cqw; }
+    .heading em { color: var(--gold); font-style: normal; }
+    .heading p { margin-top: 2.5cqw; color: var(--muted); font-size: 3.55cqw; line-height: 1.55; }
+    .panel-caption { margin-top: 2.1cqw; color: var(--muted); font-size: 2.85cqw; line-height: 1.5; }
+
+    .room-plan {
+      position: relative; margin-top: 4.1cqw; height: 41cqw; overflow: hidden;
+      background: repeating-linear-gradient(90deg, var(--panel) 0 4.9cqw, var(--light-panel) 5cqw 5.15cqw);
+      border: .16cqw solid var(--rule);
+    }
+    .room-plan::before { content: ""; position: absolute; inset: 3.8cqw 6.1cqw 4.8cqw 6.1cqw; border: .62cqw solid var(--wall); }
+    .room-corner { position: absolute; top: 3.8cqw; right: 6.1cqw; width: 19cqw; height: 19cqw; border-top: .67cqw solid var(--gold); border-right: .67cqw solid var(--gold); }
+    .room-trap { position: absolute; top: 11.9cqw; right: 2.95cqw; width: 24cqw; height: 2cqw; transform: rotate(45deg); border: .24cqw solid var(--gold); background: #856522; }
+    .room-desk { position: absolute; top: 7cqw; left: 16cqw; width: 31cqw; height: 13cqw; border: .3cqw solid #ad835a; background: #62442c; }
+    .room-monitor { position: absolute; top: 9cqw; left: 22cqw; width: 19cqw; height: 2.6cqw; background: var(--ivory); border: .5cqw solid #2f241b; }
+    .room-keyboard { position: absolute; top: 14.3cqw; left: 25cqw; width: 13cqw; height: 2.4cqw; background: #3a2b20; border: .21cqw solid var(--muted); }
+    .room-chair { position: absolute; top: 22cqw; left: 25.5cqw; width: 12cqw; height: 9cqw; border-radius: 35% 35% 18% 18%; border: .24cqw solid var(--wall); border-bottom: 1.35cqw solid var(--wall); background: var(--background); }
+    .room-label { position: absolute; right: 8cqw; bottom: 8cqw; padding: .65cqw 1.3cqw; background: var(--background); color: var(--gold); font-weight: 700; font-size: 2.85cqw; }
+
+    .pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8cqw; margin-top: 4.3cqw; }
+    .diagram-card { padding: 2.8cqw; background: var(--panel); border-top: .3cqw solid var(--wall); }
+    .diagram-card.accent { border-color: var(--gold); }
+    .diagram-card h3 { font-size: 3.65cqw; color: var(--ivory); line-height: 1.25; }
+    .diagram-card p { margin-top: 1.9cqw; font-size: 3.13cqw; line-height: 1.55; color: var(--muted); }
+    .mini-plot { position: relative; height: 24cqw; margin-top: 2.2cqw; background: var(--background); border: .15cqw solid var(--rule); }
+    .source-dot { position: absolute; top: 10cqw; left: 3.2cqw; width: 1.35cqw; height: 1.35cqw; border-radius: 50%; background: var(--gold); }
+    .echo-trail { position: absolute; top: 7.9cqw; left: 5.6cqw; width: 14.5cqw; height: 7cqw; border-top: .48cqw solid var(--gold); border-right: .48cqw solid var(--gold); transform: skewX(35deg); }
+    .echo-trail::after { content: ""; position: absolute; right: -.5cqw; bottom: -.2cqw; width: 1.8cqw; height: 1.8cqw; border-right: .44cqw solid var(--gold); border-bottom: .44cqw solid var(--gold); transform: rotate(45deg); }
+    .echo-wall { position: absolute; top: 3.1cqw; bottom: 3.1cqw; right: 7.7cqw; border-right: .7cqw solid var(--wall); }
+    .separation { position: absolute; top: 2.5cqw; bottom: 2.5cqw; left: 50%; border-left: .65cqw solid var(--wall); }
+    .transmission { position: absolute; top: 10.4cqw; left: 5.8cqw; right: 4.9cqw; border-top: .4cqw dashed var(--muted); }
+    .transmission::after { content: ""; position: absolute; right: -.1cqw; top: -.98cqw; width: 1.5cqw; height: 1.5cqw; border-top: .36cqw solid var(--muted); border-right: .36cqw solid var(--muted); transform: rotate(45deg); }
+    .mini-label { position: absolute; bottom: 1.2cqw; right: 1.6cqw; font-size: 2.42cqw; color: var(--muted); }
+
+    .corner-figure { position: relative; height: 42cqw; margin-top: 4.1cqw; background: var(--panel); border: .15cqw solid var(--rule); }
+    .corner-walls { position: absolute; top: 7cqw; left: 40cqw; width: 31cqw; height: 29cqw; border-top: 1cqw solid var(--wall); border-right: 1cqw solid var(--wall); }
+    .corner-gap { position: absolute; top: 8cqw; right: 14.1cqw; width: 21.3cqw; height: 21.3cqw; background: #564224; clip-path: polygon(0 0, 100% 0, 100% 100%); }
+    .corner-trap { position: absolute; top: 16.8cqw; left: 44.1cqw; width: 30.2cqw; height: 3.35cqw; transform: rotate(45deg); background: #8d6b2a; border: .32cqw solid var(--gold); }
+    .corner-label { position: absolute; font-size: 2.8cqw; color: var(--ivory); }
+    .corner-label.wall-label { top: 2.65cqw; right: 17cqw; color: var(--muted); }
+    .corner-label.gap-label { top: 10.2cqw; right: 17.1cqw; color: var(--gold); font-size: 2.55cqw; }
+    .corner-label.trap-label { top: 19cqw; left: 4.2cqw; font-weight: 700; }
+    .corner-leader { position: absolute; top: 21.1cqw; left: 21cqw; width: 41cqw; border-top: .2cqw solid var(--gold); }
+    .corner-leader::after { content: ""; position: absolute; right: 0; top: -.55cqw; width: .9cqw; height: .9cqw; border-radius: 50%; background: var(--gold); }
+
+    .measure-room { position: relative; height: 26cqw; margin-top: 2.2cqw; border: .55cqw solid var(--wall); background: var(--background); }
+    .measure-room::after { content: ""; position: absolute; inset: 6.7cqw 0 0; left: 50%; width: 0; height: 9.3cqw; border-left: .25cqw dashed var(--rule); }
+    .speaker { position: absolute; top: 3.9cqw; left: 50%; transform: translateX(-50%); width: 4.2cqw; height: 3.1cqw; border: .24cqw solid var(--ivory); background: #493525; }
+    .point { position: absolute; z-index: 1; top: 15.4cqw; left: 50%; transform: translateX(-50%); width: 2.3cqw; height: 2.3cqw; border: .36cqw solid var(--gold); border-radius: 50%; background: var(--background); }
+    .installed { position: absolute; top: 3.5cqw; right: -.2cqw; width: 10.2cqw; height: 1.1cqw; transform: rotate(45deg); background: var(--gold); }
+    .legend { display: flex; flex-wrap: wrap; gap: 1.6cqw 3cqw; margin-top: 2.4cqw; padding: 0; list-style: none; font-size: 2.65cqw; color: var(--muted); }
+    .legend span { display: inline-block; vertical-align: middle; margin-right: .7cqw; }
+    .legend .speaker-key { width: 1.7cqw; height: 1.25cqw; border: .18cqw solid var(--ivory); }
+    .legend .point-key { width: 1.45cqw; height: 1.45cqw; border: .24cqw solid var(--gold); border-radius: 50%; }
+    .legend .trap-key { width: 2cqw; height: .35cqw; background: var(--gold); }
+
+    .checklist { margin-top: 4.2cqw; border-top: .1cqw solid var(--rule); padding: 0; list-style: none; }
+    .checklist li { display: grid; grid-template-columns: 3.2cqw 1fr; align-items: center; gap: 2.2cqw; min-height: 10.4cqw; padding-block: 1.15cqw; border-bottom: .1cqw solid var(--rule); font-size: 3.8cqw; font-weight: 700; }
+    .checklist li::before { content: ""; width: 2.45cqw; height: 2.45cqw; border: .22cqw solid var(--gold); }
+    .article-link { margin-top: 4cqw; padding: 2.4cqw 3cqw; background: var(--panel); color: var(--muted); font-size: 3.05cqw; line-height: 1.55; }
+    .article-link strong { color: var(--ivory); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="slide" id="slide-01" aria-labelledby="title-01">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">配置メモ</span></header>
+      <div class="heading">
+        <h1 id="title-01">低音がこもる部屋、<br><em>ベーストラップは<br>どこに置く？</em></h1>
+        <p>まず壁と壁が交わる角から試します。</p>
+      </div>
+      <figure class="room-plan" role="img" aria-label="配信用デスクのある部屋の俯瞰図。右上の角に吸音材を置く例。">
+        <span class="room-corner"></span><span class="room-trap"></span><span class="room-desk"></span><span class="room-monitor"></span><span class="room-keyboard"></span><span class="room-chair"></span><span class="room-label">部屋の角</span>
+      </figure>
+      <footer class="slide-footer"><strong>最後の1枚は保存用</strong><span class="page">01 / 05</span></footer>
+    </section>
+
+    <section class="slide" id="slide-02" aria-labelledby="title-02">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">配置メモ</span></header>
+      <div class="heading">
+        <h2 id="title-02">今回見るのは、<br><em>部屋の中の響き</em></h2>
+        <p>ベーストラップは、室内の低音の響きを<br>調整する吸音材です。</p>
+      </div>
+      <div class="pairs">
+        <article class="diagram-card accent">
+          <h3>室内の響き</h3>
+          <div class="mini-plot" aria-hidden="true"><span class="source-dot"></span><span class="echo-wall"></span><span class="echo-trail"></span><span class="mini-label">室内で反射</span></div>
+          <p>部屋の中で低音が<br>響き続ける。</p>
+        </article>
+        <article class="diagram-card">
+          <h3>隣室への音漏れ</h3>
+          <div class="mini-plot" aria-hidden="true"><span class="source-dot"></span><span class="separation"></span><span class="transmission"></span><span class="mini-label">隣室に伝わる</span></div>
+          <p>隣室への音漏れや<br>床の振動は別に確認。</p>
+        </article>
+      </div>
+      <footer class="slide-footer"><span>次は、角への置き方</span><span class="page">02 / 05</span></footer>
+    </section>
+
+    <section class="slide" id="slide-03" aria-labelledby="title-03">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">配置メモ</span></header>
+      <div class="heading">
+        <h2 id="title-03"><em>角をまたぐように</em><br>置く</h2>
+        <p>厚みのある吸音材を候補に。パネルの後ろに<br>空間ができる置き方を試します。</p>
+      </div>
+      <figure class="corner-figure" role="img" aria-label="上から見た壁と吸音材。パネルを角に斜めに置くと背後に三角形の空間ができる。">
+        <span class="corner-walls"></span><span class="corner-gap"></span><span class="corner-trap"></span>
+        <span class="corner-label wall-label">壁</span><span class="corner-label gap-label">空間</span><span class="corner-label trap-label">厚い吸音材</span><span class="corner-leader"></span>
+      </figure>
+      <p class="panel-caption">床置きは、支持と転倒防止も確認します。</p>
+      <footer class="slide-footer"><span>次は、設置前後の確かめ方</span><span class="page">03 / 05</span></footer>
+    </section>
+
+    <section class="slide" id="slide-04" aria-labelledby="title-04">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">配置メモ</span></header>
+      <div class="heading">
+        <h2 id="title-04">置く前と後を、<br><em>同じ条件で比べる</em></h2>
+        <p>スピーカーと測る位置、音量をそろえます。</p>
+      </div>
+      <div class="pairs">
+        <article class="diagram-card">
+          <h3>設置前</h3>
+          <div class="measure-room" role="img" aria-label="スピーカーと測る位置を示す、設置前の部屋。"><span class="speaker"></span><span class="point"></span></div>
+        </article>
+        <article class="diagram-card accent">
+          <h3>設置後</h3>
+          <div class="measure-room" role="img" aria-label="スピーカーと測る位置は同じまま、右上の角に吸音材を置いた部屋。"><span class="speaker"></span><span class="point"></span><span class="installed"></span></div>
+        </article>
+      </div>
+      <ul class="legend"><li><span class="speaker-key"></span>スピーカー</li><li><span class="point-key"></span>測る位置</li><li><span class="trap-key"></span>吸音材</li></ul>
+      <p class="panel-caption">スマホの録音は、大まかな変化を確かめる目安です。</p>
+      <footer class="slide-footer"><span>次は、配置を試す前のメモ</span><span class="page">04 / 05</span></footer>
+    </section>
+
+    <section class="slide" id="slide-05" aria-labelledby="title-05">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">配置メモ</span></header>
+      <div class="heading">
+        <h2 id="title-05">ベーストラップ<br><em>配置を試す前のメモ</em></h2>
+      </div>
+      <ul class="checklist">
+        <li>室内の低音が気になる</li>
+        <li>角に置ける場所がある</li>
+        <li>支持・転倒防止を確認した</li>
+        <li>設置前の音を同じ条件で記録した</li>
+      </ul>
+      <p class="article-link">自作の材料と寸法例は、<br>プロフィールの<strong>「ベーストラップ自作・設置ガイド」</strong>へ。</p>
+      <footer class="slide-footer"><strong>保存して配置の前に確認</strong><span class="page">05 / 05</span></footer>
+    </section>
+  </main>
+</body>
+</html>
