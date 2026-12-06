@@ -5,6 +5,8 @@ description: .workspace/access-data/ のGSC/GA4の月次CSV（m{MM}）から、�
 
 # BouonLab 月次レポート（旧・週報）の集計・比較
 
+> 旧データを読むための資料。新しい取得・分析・効果測定は HQ の運用（`hq/.workspace/seo/analytics-hub/README.md`）に従う。
+
 ## 月次（2026-10-16〜、標準）
 
 取得仕様の正本は `.workspace/access-data/export-spec.md`。月フォルダ `2026/m{MM}/` のCSVを `monthly_report.py` で集計する。

@@ -28,9 +28,12 @@
 | 内部リンク候補（同じカテゴリ・共有タグの記事） | `interlink-tag-clusters.md` | ◎ 175KBと大きい。全文を読まず、`find` でタグ名・カテゴリ名を検索する |
 | 防音室を探す人の本音・意思決定の阻害要因 | `01_防音室/防音室：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research.md` | ○ |
 | ホームシアター・カラオケの防音設計（Dr値、残響、浮き床、換気、費用） | `01_防音室/analysis-hometheater-karaoke-design.md` | ○ 節ごとにA〜Fの記号つき |
+| 注文住宅の防音室施工事例（大共ホーム・音楽用防音室と来客動線） | `01_防音室/research-2026-11-27-custom-home-soundproof-case-daikyo.md` | ◎ 2026-11-27登録。遮音実測値・費用は未確認 |
 | 防音賃貸の本音・契約までの不安 | `02_防音賃貸/防音賃貸：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research.md` | ○ |
 | 防音賃貸の都市別市場（東京・大阪・名古屋・福岡・仙台） | `02_防音賃貸/analysis-rental-market-2026.md` | ○ 2026年4月版 |
 | 防音賃貸の家賃相場・都心と郊外の差・防音プレミアム | `02_防音賃貸/research-rent-price-urban-suburban-gap-2026-06.md` | ◎ 2026-06-24。記事構成用のコスパ判断フレームつき |
+| 日本住環境防音協会（JACReS）・大分大学への遮音測定委託 | `02_防音賃貸/research-2026-11-27-jacres.md` | ◎ 2026-11-27。活動と住まい選びへの関係 |
+| 防音賃貸の物件（大阪のTHE MUSIC COURT、九州・福岡のリバーランドマーリエ） | `02_防音賃貸/research-2026-11-27-the-music-court-kyushu.md` | ◎ 2026-11-27。演奏条件・測定範囲・供給数の確認状況 |
 | 賃貸アフィリエイトの導線設計 | `02_防音賃貸/strategy-affiliate-rental.md` | ○ 実際のリンクは `src/data/affiliates.ts` |
 | 配信者・VTuberの課題、ステップアップ | `03_ユーザー/analysis-streamer-solutions-expert.md`、`03_ユーザー/analysis-streamer-needs-infrastructure.md` | ○ |
 | 配信機材（PCファン騒音、ペット同居配信） | `05_商品/research-2026-06-10-streamer-equipment.md` | ◎ 記事slug別のメモ |
@@ -39,10 +42,12 @@
 | 無声音声インターフェース（SSI） | `03_ユーザー/silent-speech-interface-research.md` | ○ ニッチ |
 | 防音室の資産価値・ROI・ローン・税 | `04_オーナー/analysis-asset-investment-strategy.md` | ○ |
 | 製品スペック（ヤマハ・カワイ等）・Dr値・測定基準・BtoB材料 | `05_商品/product_specifications.md` | ○ 2026-03-31。価格は再確認 |
+| 宅録・配信・楽器練習向けの簡易防音室（MUSICUS B-Free 2.0） | `05_商品/research-2026-11-27-musicus-b-free-2-0.md` | ◎ 2026-11-27。組み立て・遮音の公表値と用途別の分類 |
 | BtoB建材・メーカー・市場 | `05_商品/analysis-b2b-manufacturer-materials.md`、`05_商品/analysis-global-soundproof-blanket-market-2026.md` | ○ |
+| 商業施設の設備騒音、防音エンクロージャー、排熱と導入事例 | `05_商品/research-2026-11-27-commercial-facility-noise-control.md` | ◎ 2026-11-27。事例・市場資料・見積もり条件 |
 | 権威性UP用の補足データ（個室ブース市場、加湿器、ニトリ等） | `05_商品/research-2026-06-10-supplementary.md` | ◎ 反映先記事つき |
 | `05_商品/research-2026-10-07-private-booth.md` | 個室ブースの防音室との違い、遮音dB公表値の比較（測定条件の注意）、価格・サブスク、消防法（可動式ブース）、需要チャネル（駅・大学・自治体・マンション共用部ほか）、未確認事項 | ◎ |
-| 個室ブース（ワークブース）の遮音性能・価格・消防法・需要チャネル | `05_商品/research-2026-10-07-private-booth.md` | ◎ 2026-10-07。価格・消防庁基準は記事前に再確認。タスクはT-22 |
+| 個室ブース（ワークブース）の遮音性能・価格・消防法・需要チャネル、個室ブースブランド（Koplus・旧KOLO） | `05_商品/research-2026-10-07-private-booth.md` | ◎ ブランド情報は §2-5（2026-11-27追記）。価格・消防庁基準は記事前に再確認。タスクはT-22 |
 | タワーマンションの防音（床スラブ厚、ジム騒音） | `tower-mansion-sound-insulation-memo.md` | ○ |
 | 筆者（さしし）の体験・書き方の好み（記事の「筆者の体験」に使えるもの） | `author-experience.md` | ◎ 2026-11-14。体験チェックの回答から移した。ここにない体験は創作せず、アウトラインで質問する |
 | dBの大きさを身近な空間で例える言い方（Dr値で下がったあとの音、夜間45dBなど） | `db-familiar-sound-scale.md` | ◎ 2026-10-18。記事の例えは必ずこの表に揃える（正本） |
@@ -80,6 +85,7 @@
 |---|---|---|
 | `01_防音室/防音室：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research.md` | 「防音室」検索者の深層心理と阻害要因 | ○ |
 | `01_防音室/analysis-hometheater-karaoke-design.md` | ホームシアター×カラオケ両立設計の技術データ（残響・Dr値・費用・換気・施工事例） | ○ |
+| `01_防音室/research-2026-11-27-custom-home-soundproof-case-daikyo.md` | 岩手県紫波町の注文住宅事例。玄関近くの音楽用防音室、来客動線、遮音と断熱の仕様 | ◎ 2026-11-27登録 |
 
 ### `02_防音賃貸/` — 防音賃貸
 
@@ -88,6 +94,8 @@
 | `02_防音賃貸/防音賃貸：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research.md` | 「防音賃貸」検索者の深層心理 | ○ |
 | `02_防音賃貸/analysis-rental-market-2026.md` | 主要5都市の市場比較・優先攻略順・アフィリエイト施策（2026年4月版） | ○ |
 | `02_防音賃貸/research-rent-price-urban-suburban-gap-2026-06.md` | 家賃相場の都心/郊外ギャップ、MUSISION全棟サンプル、プレミアム率、コスパ判断フレーム | ◎ |
+| `02_防音賃貸/research-2026-11-27-jacres.md` | JACReSの活動・評価表示、大学委託測定、入居者ニーズと現状 | ◎ 2026-11-27 |
+| `02_防音賃貸/research-2026-11-27-the-music-court-kyushu.md` | THE MUSIC COURTとリバーランドマーリエの物件情報、九州の供給調査 | ◎ 2026-11-27 |
 | `02_防音賃貸/strategy-affiliate-rental.md` | 賃貸アフィリエイトのCV設計（短い） | ○ |
 
 ### `03_ユーザー/` — 読者・用途別
@@ -111,10 +119,13 @@
 | ファイル | 内容 | 鮮度 |
 |---|---|---|
 | `05_商品/product_specifications.md` | 防音性能の理解、製品、材料、楽器別要件、内部仕様、騒音測定・法基準、BtoB材料 | ○ |
+| `05_商品/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0の仕様、表記訂正、簡易防音室と個室ブースの用途分類 | ◎ 2026-11-27 |
 | `05_商品/analysis-b2b-manufacturer-materials.md` | BtoB防音材・規格（JIS/ASTM/REACH/RoHS）・質量則 | ○ |
+| `05_商品/research-2026-11-27-commercial-facility-noise-control.md` | 商業施設の設備騒音対策、施工事例、消音と排熱、需要の根拠、発注・検収 | ◎ 2026-11-27 |
 | `05_商品/analysis-global-soundproof-blanket-market-2026.md` | グローバル防音毛布市場（QYResearch）。市場規模・競合・需要ドライバー | ○ |
 | `05_商品/research-2026-06-10-streamer-equipment.md` | creator記事用の補足（PCファン騒音、ペット同居配信） | ◎ |
 | `05_商品/research-2026-06-10-supplementary.md` | 権威性UP用の補足（個室ブース市場、SSI、加湿器、ニトリ吸音） | ◎ |
+| `05_商品/research-2026-10-07-private-booth.md` | 個室ブースの遮音・価格・設置調査、ブランド情報（Koplus・旧KOLO） | ◎ ブランド情報は2026-11-27追記 |
 
 ### `06_リサーチ・管理/` — 検索分析・旧リスト
 

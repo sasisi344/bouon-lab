@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>配信する部屋、内見でどこを見る？ | 防音Lab</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #17120e;
+      --panel: #241c15;
+      --gold: #d4af37;
+      --ivory: #faf3e7;
+      --muted: #d0c0ad;
+      --rule: #574531;
+      font-family: "BIZ UDPGothic", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--ivory); }
+    h1, h2, h3, p, ul { margin: 0; }
+    .wrap { width: min(100%, 1080px); margin-inline: auto; container-type: inline-size; }
+
+    .slide {
+      width: 100%;
+      height: 125cqw;
+      display: flex;
+      flex-direction: column;
+      padding: 6.67cqw 7.41cqw 5.93cqw;
+      border-top: .74cqw solid var(--gold);
+      background: var(--background);
+    }
+
+    body:has(.slide:target) .slide:not(:target) { display: none; }
+    .slide-header, .slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; }
+    .slide-header { padding-bottom: 2.22cqw; border-bottom: .09cqw solid var(--rule); }
+    .brand { font-size: 3.33cqw; font-weight: 700; }
+    .series, .page { color: var(--gold); font-size: 2.78cqw; font-weight: 700; }
+    .page { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .slide-footer { margin-top: auto; padding-top: 2.22cqw; border-top: .09cqw solid var(--rule); font-size: 2.78cqw; color: var(--muted); }
+    .slide-footer strong { color: var(--ivory); }
+
+    .heading { margin-top: 5.2cqw; }
+    .heading h1, .heading h2 { font-size: 7.41cqw; line-height: 1.25; letter-spacing: -.035em; }
+    .heading h1 { font-size: 8.52cqw; }
+    .heading em { color: var(--gold); font-style: normal; }
+    .heading p { margin-top: 2.4cqw; color: var(--muted); font-size: 3.7cqw; line-height: 1.55; }
+
+    .cover-photo {
+      height: 42cqw;
+      margin-top: 4cqw;
+      border: .09cqw solid var(--rule);
+      background: #35271d url('../../../../../src/content/ja/creator/streamer-rental-selection-guide/cover.png') 34% 61% / 245% auto no-repeat;
+    }
+
+    .topics, .checklist { padding: 0; list-style: none; }
+    .topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2cqw; margin-top: 2.4cqw; }
+    .topics li { padding: 1.35cqw .8cqw; background: var(--panel); text-align: center; color: var(--ivory); font-size: 3.15cqw; }
+
+    .details { display: grid; gap: 2.2cqw; margin-top: 4.44cqw; }
+    .detail { padding: 2.7cqw 3.4cqw; border-left: .37cqw solid var(--gold); background: var(--panel); }
+    .detail h3 { color: var(--gold); font-size: 3.7cqw; line-height: 1.35; }
+    .detail p { margin-top: 1.15cqw; font-size: 3.33cqw; line-height: 1.55; }
+
+    .checklist { margin-top: 3.7cqw; border-top: .09cqw solid var(--rule); }
+    .checklist li {
+      display: grid;
+      grid-template-columns: 2.96cqw 1fr;
+      align-items: center;
+      gap: 2.2cqw;
+      min-height: 9.4cqw;
+      padding-block: 1.1cqw;
+      border-bottom: .09cqw solid var(--rule);
+      font-size: 3.4cqw;
+      font-weight: 700;
+    }
+
+    .checklist li::before { content: ""; width: 2.2cqw; height: 2.2cqw; border: .19cqw solid var(--gold); }
+    .article-link { margin-top: 3.2cqw; padding: 2.2cqw 3.4cqw; background: var(--panel); font-size: 2.9cqw; line-height: 1.55; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="slide" id="slide-01" aria-labelledby="title-01">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">内見メモ</span></header>
+      <div class="heading">
+        <h1 id="title-01">配信する部屋、<br><em>内見でどこを見る？</em></h1>
+        <p>窓辺とデスクを置く場所で、<br>配信前に困りそうなことを確かめます。</p>
+      </div>
+      <div class="cover-photo" role="img" aria-label="モニターとマイクを置いた配信用デスク"></div>
+      <ul class="topics"><li>音と時間帯</li><li>ネット回線</li><li>電源</li></ul>
+      <footer class="slide-footer"><strong>最後の1枚は保存用</strong><span class="page">01 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-02" aria-labelledby="title-02">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">内見メモ</span></header>
+      <div class="heading">
+        <h2 id="title-02">音と配信時間を<br>確かめる</h2>
+      </div>
+      <div class="details">
+        <div class="detail"><h3>窓辺と玄関で、外の音を聞く</h3><p>道路や共用廊下の音が、部屋のどこでよく聞こえるか確かめます。</p></div>
+        <div class="detail"><h3>配信時の声がどう聞こえるか試す</h3><p>許可を得ていつもの声量で話し、同行者に廊下で聞こえ方を確かめてもらいます。</p></div>
+        <div class="detail"><h3>配信できる時間を聞く</h3><p>配信の種類と予定の時間帯を伝え、可否を契約書や特約で確認します。</p></div>
+      </div>
+      <footer class="slide-footer"><span>次は、回線と電源</span><span class="page">02 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-03" aria-labelledby="title-03">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">内見メモ</span></header>
+      <div class="heading">
+        <h2 id="title-03">デスクを置く場所で<br>回線と電源を確認</h2>
+      </div>
+      <div class="details">
+        <div class="detail"><h3>回線の配線方式と共用の有無</h3><p>その部屋までどう配線されているか、回線を個別に契約できるかを聞きます。</p></div>
+        <div class="detail"><h3>測れるなら、上り速度</h3><p>内見時に回線につなげるなら、配信で使う上り速度を確かめます。</p></div>
+        <div class="detail"><h3>コンセントの位置と口数</h3><p>PC・モニター・照明を置く位置から、電源までの距離や口数を見ます。</p></div>
+      </div>
+      <footer class="slide-footer"><span>次は、内見で使えるチェックリスト</span><span class="page">03 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-04" aria-labelledby="title-04">
+      <header class="slide-header"><b class="brand">防音Lab</b><span class="series">内見メモ</span></header>
+      <div class="heading">
+        <h2 id="title-04">配信部屋の<br>内見チェックリスト</h2>
+      </div>
+      <ul class="checklist">
+        <li>窓まわり・共用廊下から入る音</li>
+        <li>配信時の声の聞こえ方（許可を得て確認）</li>
+        <li>配信できる時間帯と契約書の記載</li>
+        <li>回線の配線方式・共用の有無・上り速度</li>
+        <li>コンセントの位置と口数</li>
+      </ul>
+      <p class="article-link">仲介会社に聞く質問例は<br>プロフィールの「配信者向け賃貸の選び方」へ。</p>
+      <footer class="slide-footer"><strong>保存して内見で確認</strong><span class="page">04 / 04</span></footer>
+    </section>
+  </main>
+</body>
+</html>

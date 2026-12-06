@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>防音室、置ける広さと使える広さ | 防音Lab</title>
+  <style>
+:root { color-scheme: dark; --bg:#17120e; --panel:#241c15; --gold:#ebc66a; --ivory:#faf3e7; --muted:#d6c6b3; --rule:#574531; font-family:"BIZ UDGothic","Yu Gothic",Meiryo,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ivory); }
+h1,h2,h3,p,ul { margin:0; }
+main { width:min(100%,1080px); margin-inline:auto; container-type:inline-size; }
+.slide { height:125cqw; display:flex; flex-direction:column; gap:0; padding:6cqw 7.4cqw 5.9cqw; border-top:.75cqw solid var(--gold); }
+body:has(.slide:target) .slide:not(:target) { display:none; }
+header,footer { display:flex; align-items:center; justify-content:space-between; gap:2cqw; }
+header { padding-bottom:2.3cqw; border-bottom:1px solid var(--rule); }
+.brand { font-size:3.5cqw; }
+.series,.page { color:var(--gold); font-weight:700; font-size:2.9cqw; white-space:nowrap; }
+footer { margin-top:auto; padding-top:2.3cqw; border-top:1px solid var(--rule); color:var(--muted); font-size:3cqw; }
+footer strong { color:var(--ivory); }
+.heading { margin-top:5.8cqw; }
+h1,h2 { font-size:7.8cqw; line-height:1.23; letter-spacing:-.04em; }
+h1 { font-size:8cqw; }
+em { color:var(--gold); font-style:normal; }
+.heading p { margin-top:2.8cqw; color:var(--muted); font-size:3.65cqw; line-height:1.58; }
+.plan { display:grid; place-items:center; height:42cqw; margin-top:4cqw; border:1px solid var(--rule); background:var(--panel); }
+.room { width:77%; height:80%; position:relative; padding:4cqw 13cqw 4cqw 4cqw; border:2px dashed var(--muted); }
+.booth { position:relative; display:grid; place-items:center; height:100%; padding:4.5cqw 3cqw 2.5cqw; border:.9cqw solid var(--gold); background:#382d20; }
+.booth span { position:absolute; top:1cqw; left:2.5cqw; color:var(--gold); font-size:3.1cqw; font-weight:700; }
+.interior { display:grid; place-items:center; width:100%; height:100%; border:2px solid var(--ivory); font-size:4.3cqw; font-weight:700; }
+.clearance { position:absolute; top:50%; right:1.5cqw; transform:translateY(-50%); color:var(--muted); font-size:3cqw; font-weight:700; line-height:1.45; }
+.topics,.checklist { list-style:none; padding:0; }
+.topics { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2cqw; margin-top:2.4cqw; }
+.topics li { padding:1.5cqw .8cqw; background:var(--panel); text-align:center; font-size:3.3cqw; }
+.details { display:grid; gap:2.5cqw; margin-top:5cqw; }
+.detail { padding:3cqw 3.4cqw; border-left:.4cqw solid var(--gold); background:var(--panel); }
+.detail h3 { color:var(--gold); font-size:4cqw; line-height:1.38; }
+.detail p { margin-top:1.3cqw; font-size:3.6cqw; line-height:1.55; }
+.checklist { margin-top:4.3cqw; border-top:1px solid var(--rule); }
+.checklist li { display:grid; grid-template-columns:3cqw 1fr; gap:2.3cqw; align-items:center; min-height:10cqw; padding-block:1cqw; border-bottom:1px solid var(--rule); font-size:3.6cqw; font-weight:700; line-height:1.4; }
+.checklist li::before { content:""; width:2.2cqw; height:2.2cqw; border:.2cqw solid var(--gold); }
+.more { margin-top:3.5cqw; padding:2.5cqw 3.4cqw; background:var(--panel); font-size:3.15cqw; line-height:1.6; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="slide" id="slide-01" aria-labelledby="title-01">
+      <header><b class="brand">防音Lab</b><span class="series">採寸メモ</span></header>
+      <div class="heading"><h1 id="title-01">防音室、置ける広さと<br><em>使える広さ</em></h1><p>置けるかは外寸。中で動けるかは内寸。<br>候補の型番で両方を確認します。</p></div>
+      <div class="plan" role="img" aria-label="部屋を上から見た模式図。防音室の外寸の内側が内寸で、部屋の壁との間に余白を取る。">
+        <div class="room" aria-hidden="true">
+          <div class="booth"><span>外寸</span><div class="interior">内寸</div></div>
+          <span class="clearance">外側の<br>余白</span>
+        </div>
+      </div>
+      <ul class="topics"><li>外寸</li><li>内寸</li><li>外側の余白</li></ul>
+      <footer><strong>最後の1枚は保存用</strong><span class="page">01 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-02" aria-labelledby="title-02">
+      <header><b class="brand">防音Lab</b><span class="series">採寸メモ</span></header>
+      <div class="heading"><h2 id="title-02">外寸と内寸で<br>分かること</h2></div>
+      <div class="details">
+        <div class="detail"><h3>外寸｜部屋に置けるか</h3><p>幅・奥行き・高さを、置きたい場所の寸法と照らし合わせます。</p></div>
+        <div class="detail"><h3>内寸｜中で使えるか</h3><p>候補の型番で中の幅・奥行き・高さを確認。楽器や譜面台を置くときの目安です。</p></div>
+      </div>
+      <footer><span>次は、扉と壁まわり</span><span class="page">02 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-03" aria-labelledby="title-03">
+      <header><b class="brand">防音Lab</b><span class="series">採寸メモ</span></header>
+      <div class="heading"><h2 id="title-03">外寸のほかに<br>必要な余白</h2></div>
+      <div class="details">
+        <div class="detail"><h3>ドアの開閉</h3><p>開く方向と、扉を開けたときに家具に当たらないかを見ます。</p></div>
+        <div class="detail"><h3>設置・組み立て</h3><p>元の部屋の壁との間隔や、組み立てに必要な余白をメーカーに確認します。</p></div>
+      </div>
+      <footer><span>次は、保存して使えるメモ</span><span class="page">03 / 04</span></footer>
+    </section>
+
+    <section class="slide" id="slide-04" aria-labelledby="title-04">
+      <header><b class="brand">防音Lab</b><span class="series">採寸メモ</span></header>
+      <div class="heading"><h2 id="title-04">候補を見比べる<br>防音室の採寸メモ</h2></div>
+      <ul class="checklist">
+        <li>置き場所の幅・奥行き・高さ</li>
+        <li>候補モデルの外寸と内寸</li>
+        <li>扉が開く方向と家具までの余裕</li>
+        <li>壁との間隔と組み立ての余白</li>
+      </ul>
+      <p class="more">サイズ別の楽器の目安と、<br>床に内寸を再現する方法を掲載。</p>
+      <footer><strong>保存して採寸のときに確認</strong><span class="page">04 / 04</span></footer>
+    </section>
+  </main>
+</body>
+</html>

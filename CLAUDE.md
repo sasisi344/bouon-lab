@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+## アクセス解析・収益改善
+
+アクセス解析・収益改善の取得、判断、効果測定は HQ が担当する。サイト側は HQ の指示書に沿ってリライト・改修を実行し、変更箇所・確認結果・公開日と URL を返す。アクセスや収益の元データ、分析レポート、施策の判断資料は HQ に保管する。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository. This file is a **router**: it holds only facts that must always be known, and points to Skills for everything else.
 
 ## Project Overview
@@ -36,7 +40,7 @@ npx astro check # 型チェック
 | `bouon-internal-link-ops` | 内部リンクの追加・変更、公開前チェック時 |
 | `bouon-hub-cards` | トップの入口カード6枚への掲載（frontmatter `hub`）の追加・変更、伸ばしたい記事のテコ入れ判断時 |
 | `bouon-dataset-lookup` | 記事作成・リライトで防音スペック・市場データ・調査メモなどの既存ナレッジを探すとき |
-| `bouon-weekly-report` | `.workspace/access-data/` のGSC/GA4の月次集計・前月比較・ページ別推移（`/monthly-ppdca`。取得仕様は `access-data/export-spec.md`） |
+| `bouon-weekly-report` | 旧データの集計用。新しい月次分析と効果測定は HQ に引き継ぐ |
 | `bouon-growth-ops` | 収益導線設計（QUEST/PASONA/BEAF）・ビジュアル設計時 |
 | `bouon-memo-image` | 文量の多い記事に「複数の説明を1枚にまとめた、ポケットに入れておくメモ画像」（比較・判断フロー・チェックリスト）を作るとき |
 | `bouon-threads-ops` | Threads投稿の作成・記録時（週間運用は`.workspace/_sns-post/CLAUDE.md`） |
@@ -54,14 +58,14 @@ npx astro check # 型チェック
 - 計画書・調査・データは `.workspace/` に置き、タスクからリンクする
 - 記事ネタ・アウトラインの優先リストは `.workspace/projects/article-ideas/README.md`（タスクにする前の候補。着手するものだけ task.md に起票）
 - `.task-management/` 以外にタスクの置き場を作らない（hq と共有するのはここだけ。旧 `.workspace/.task/` と `bouon-task-ops` skill は 2026-11-14 に統合して削除）
-- 月次解析（効果測定）の進め方と旧ID（S-NN・W-NN）の対応は `.task-management/CLAUDE.md` の「サイト固有」節
-- サイトをまたぐタスクは344blog の `hq/backlog.md`（GitHub Project は2026-10-27に廃止）
+- HQ への効果測定の引き継ぎと旧 ID の対応は `.task-management/CLAUDE.md` の「サイト固有」節
+- サイトをまたぐタスクは344blog の `hq/.workspace/task/backlog.md`（GitHub Project は2026-10-27に廃止）
 
 ## コンテンツ作業フロー
 
 1. `_draft/` にメモ・素案を置く
 2. `/draft-plan` でブレスト → 方向性を確定
-3. `/publish-draft {ファイル名}` または `/write-article {volume} {ファイル名}` で本番記事を生成
+3. `/publish-draft {ファイル名}` または `/write-article {ファイル名}` で本番記事を生成
 4. 生成完了後、使用した `_draft/` ファイルを削除する
 
 ドラフト内の `> [!forAI]` ブロックは清書時に最優先で参照し、本番記事には載せない（詳細は`bouon-draft-publish-pipeline` skill）。
@@ -80,3 +84,7 @@ npx astro check # 型チェック
 - `.workspace/projects/daily-post-2026-11/README.md` — サジェストKW（ラッコ・Bing）から記事を作るときのルール。既存記事との重複判定（リライト優先）、新規記事の要素、数字・図解・読者の体験の書き方。サジェスト起点の新規・リライトの起票と指示書作成の前に読む
 - `.workspace/.data-set/CLAUDE.md` — ナレッジ置き場の索引・鮮度ラベル・「記事作成時にどこから取るか」の早見表（内部リンク正本 `interlink-postlist.md` を含む。検索は`bouon-dataset-lookup` skill）
 - `.workspace/access-data/CLAUDE.md` — GSC/GA4エクスポートのフォルダ索引・取り込みルール・解析の作業ログ（CSVを開く前に読む）
+
+## SNS原稿とMuse（2026-12-06）
+
+各ブログは記事の公開・アーカイブまで担当。公開後はタイトルと公開URLをHQの `hq/.workspace/sns/inbox/`（またはHQへの公開報告）に渡し、SNS原稿の作成・Driveへの投入・進捗管理はHQに任せる。各ブログから `sns-inbox` へは直接投入しない。詳細と通知テンプレートは [HQのSNS受け渡しルール](../hq/.workspace/task/org/muse-sns-handoff.md)。単体で開いて参照先がなければ [NotionのHQタスク](https://app.notion.com/p/42dabea8ee0781d383c1c61f40701ef1) を見る。
