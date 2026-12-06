@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-109 | 2026-12-06 | 施策 | 加筆, VR, VRChat, ファクトチェック | creator/vrchat-voice-soundproof ほか VR 5本 | 調べた事実を knowledge に入れて5本に加筆。V睡の出典の誤りを直した。だんぼっちの内寸は使わず | .workspace/codex/outlines/2026-12-06-T-109-vr-facts.md | 2026-12-06-T-109-vr-facts.md |
 | T-52 | 2026-12-04 | 施策 | リライト, 国内市場規模, アジア展開 | japan-soundproof-market-size, japan-bouonproof-marketnextasia | 国内の出典・集計範囲と海外展開で役割を分けて公開。効果測定は T-53 | .workspace/codex/reports/2026-12-04-T-52.md | [2026-12-04-T-52-japan-soundproof-market.md](2026-12-04-T-52-japan-soundproof-market.md) |
 | T-75 | 2026-11-30 | 施策 | リライト, 内窓, 窓リノベ2026, 補助金, 送客枠 | soundproof-room/shanon-vs-bouon-window | 全面リライトと見積もりの送客枠を公開。入居者は補助金を申請できないという誤りを直した。効果測定は T-99 | .workspace/access-data/api/2026-11-30-t75-* | records/2026-11-30-T-75-inner-window-rewrite.md |
 | T-32・T-40 | 2026-11-25 | 効果測定 | 404, 旧URL, 301, 410 | GSC の404レポート | 2,526件→721件。施策が効いている、追加作業なし。T-40 は見送り | .workspace/projects/monthly-analysis/2026-10-13-404-recheck-1.md | 2026-11-25-T-32-404-recheck.md |
