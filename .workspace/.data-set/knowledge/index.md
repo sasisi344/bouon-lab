@@ -7,7 +7,7 @@
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 8 | 0 |
-| methods | 6 | 1 |
+| methods | 7 | 2 |
 | products | 8 | 3 |
 | reviews | 5 | 5 |
 | rules | 1 | 1 |
@@ -37,6 +37,7 @@
 | bl-methods-analysis-streamer-needs-infrastructure | `methods/analysis-streamer-needs-infrastructure.md` | Research Analysis: Streamer Needs & Strategic Infrastructure 2026 |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
+| bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
 
 ## products
