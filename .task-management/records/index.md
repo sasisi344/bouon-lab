@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-59 | 2026-12-08 | 効果測定 | インデックス, 未登録, 統合, 作り直し, noindex | 未登録34本（T-47 の判定表） | 登録とみて終了15本・そのほか終了7本・施策が残る12本。決め直し4本は T-76・T-111〜T-113 へ（I-59・I-61〜I-63、12/07 ユーザー承認）。I-63 の統合先は absorption-vs-soundproofing-materials | hq/.workspace/seo/analysis/2026-11-bouon-lab-m11.md §4・§6.1 | [2026-12-08-T-59-unindexed-recheck.md](2026-12-08-T-59-unindexed-recheck.md) |
 | T-57・T-87 | 2026-12-07 | 施策 | 統合, 301, インデックス, 食い合い | danbotchi-diy-blueprints→closet-diy-soundproof-room, hsp-soundproof-curtain-guide→hsp-soundproof-room-guide, hiroshima・sapporo・kobe-soundproof-rental-guide→regional-city-soundproof-rental-guide, telework-soundproof-loan-strategy→remote-work-family-harmony-soundproof, housing-builder-soundproof-comparison→custom-home-soundproof-builder-selection | 未登録7本を登録済みの5本へ統合して削除・301、旧URLの転送も付け替え。テレワークは在宅ワークの記事へ（loan-guide が未登録のため、12/07 ユーザー決定） | .workspace/codex/reports/2026-12-07-T-57-T-87-merge-ABD.md・-CE.md | [2026-12-07-T-57-T-87-merge-unindexed.md](2026-12-07-T-57-T-87-merge-unindexed.md) |
 | T-39 | 2026-12-05 | 解析 | 月次, m11, 判定 | サイト全体 | 11月の月次解析と10月施策の判定。結果は HQ（アクセス解析は HQ に置く） | hq/.workspace/seo/analysis/2026-11-bouon-lab-m11.md | — |
 | T-91 | 2026-12-05 | 調査 | 登録, URL 検査 | local/tokyo-soundproof-rental-summary | URL 検査で登録済み（最終クロール 11/28）。T-57 の判断材料 | HQ daily 2026-12-05 | — |
