@@ -6,12 +6,12 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 13 | 2 |
-| methods | 9 | 4 |
+| data | 14 | 2 |
+| methods | 10 | 5 |
 | places | 1 | 1 |
-| products | 15 | 8 |
+| products | 17 | 10 |
 | reviews | 6 | 6 |
-| rules | 3 | 3 |
+| rules | 4 | 4 |
 | serp | 13 | 0 |
 
 期限切れの事実: 1件
@@ -33,6 +33,7 @@
 | bl-data-research-rent-price-urban-suburban-gap-2026-06 | `data/research-rent-price-urban-suburban-gap-2026-06.md` | 防音賃貸 家賃相場リサーチ｜都心 vs 郊外ギャップ検証（2026-06-24） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-sharehouse-canon | `data/sharehouse-canon.md` | シェアハウスの防音・楽器 — 記事で使う数字と言い方の正本 | シェアハウス 防音室, 楽器可 シェアハウス, シェアハウス 騒音, 音レント 契約期間 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-sharehouse-room-size-contract | `data/sharehouse-room-size-contract.md` | シェアハウスの個室の広さと契約期間（国交省の調査の引用） | シェアハウス 個室 広さ, シェアハウス 定期借家, 47.8%, シェアハウスに関する市場動向調査 | 事実の表（2行） | 2026-12-10 |
+| bl-data-soundproof-room-co2-canon | `data/soundproof-room-co2-canon.md` | 防音室の CO2・換気 — 記事で使う数字と試算の正本（案） | 防音室 酸欠, 防音室 CO2, 防音室 二酸化炭素, CO2 試算, 防音室 換気 計算, 有効換気量 23, 防音室 換気扇 能力 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
 | bl-data-vr-play-area | `data/vr-play-area.md` | VR のプレイエリアの広さ（Meta Quest・PS VR2 の公式値） | プレイエリア, ルームスケール, 静止モード, Quest 境界線, VR 何畳 | 事実の表（6行） | 2026-12-06 |
 
@@ -44,6 +45,7 @@
 | bl-methods-analysis-physics-diy-acoustics | `methods/analysis-physics-diy-acoustics.md` | Research Analysis: Physics of DIY Soundproofing & Scientific Misconceptions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-needs-infrastructure | `methods/analysis-streamer-needs-infrastructure.md` | Research Analysis: Streamer Needs & Strategic Infrastructure 2026 |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
+| bl-methods-co2-ventilation-calculation | `methods/co2-ventilation-calculation.md` | 防音室の CO2 試算に使う前提（外気の濃度・1人の呼出量・換気量の考え方） | CO2 試算, 呼出量, 0.022, 必要換気量 30㎥, 外気 420ppm, 防音室 酸欠 計算 | 事実の表（2行） | 2026-12-10 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
@@ -73,6 +75,8 @@
 | bl-products-research-2026-11-27-musicus-b-free-2-0 | `products/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0｜組み立て式の簡易防音室 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-shiftall-mutalk-2 | `products/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク SVP-OD2B）の仕様 | mutalk 2, mutalk2, ミュートーク, Shiftall 防音マイク, SVP-OD2B | 事実の表（11行） | 2026-12-06 |
 | bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（23行） | 2026-11-28 |
+| bl-products-soundproof-vent-hood-silencer-lossnay | `products/soundproof-vent-hood-silencer-lossnay.md` | 防音換気口・防音フード・消音ダクト・ロスナイ（ユニックス・三菱電機）の公表値 | 防音換気口, 防音フード, 消音ダクト, フレキサイレンサー, ロスナイ, 熱交換換気, 全熱交換, 自然給気ユニット, 防音 ベントキャップ, 換気扇 音漏れ | 事実の表（5行） | 2026-12-10 |
+| bl-products-unit-soundproof-room-ventilation | `products/unit-soundproof-room-ventilation.md` | ユニット防音室の換気扇（ヤマハ アビテックス セフィーネNS・カワイ ナサール）の標準・オプションと換気量 | 防音室 換気扇, セフィーネNS 換気扇, 有効換気量 23, ナサール 換気扇, カワイ 防音室 換気, 防音フード, 換気フード, 防音室 換気扇 標準 | 事実の表（9行） | 2026-12-10 |
 | bl-products-vr-floor-mat-candidates | `products/vr-floor-mat-candidates.md` | VR のプレイエリアに敷くマットの候補（防振ゴムマット・防音マット・VR 用プレイマット） | VR マット, 防振ゴムマット, ゴムマット 10mm, 防音マットZS, VR プレイマット, DEVASO VR マット | 事実の表（9行） | 2026-12-06 |
 | bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（48行） | 2026-12-10 |
 
@@ -91,6 +95,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
+| bl-rules-co2-oxygen-standards | `rules/co2-oxygen-standards.md` | 二酸化炭素・一酸化炭素・酸素の基準（建築物衛生法・事務所衛生基準規則・酸素欠乏症等防止規則・許容濃度） | CO2 1000ppm, 二酸化炭素 基準, 建築物衛生法 管理基準, 事務所衛生基準規則, 一酸化炭素 50ppm, 酸素欠乏 18%, 許容濃度 5000ppm, 防音室 酸欠 基準 | 事実の表（7行） | 2026-12-10 |
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
 | bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行）・期限切れ1 | 2026-11-30 |

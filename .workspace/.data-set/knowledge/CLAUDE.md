@@ -14,7 +14,7 @@
 | 旧メモ（出典URLあり・表なし） | 手がかり。使う事実は、出典を開いて確かめ、§3 の表に移してから使う |
 | 旧メモ（出典なし） | 手がかりだけ。価格・D値・dB・制度・企業名・統計は一次情報で確かめ、表に移してから使う |
 
-例外: `data/db-familiar-sound-scale.md`（dB の例え）・`data/instrument-unit-guideline.md`（楽器別の目安）・`data/sharehouse-canon.md`（シェアハウスの件数・家賃・音レント・床の重さ。2026-12-10〜）は、記事の言い方・数字の**正本**。記事はこれらに合わせる（変えるときは先にこの表を直し、同じ日に「使う記事」をすべて直す）。
+例外: `data/db-familiar-sound-scale.md`（dB の例え）・`data/instrument-unit-guideline.md`（楽器別の目安）・`data/sharehouse-canon.md`（シェアハウスの件数・家賃・音レント・床の重さ。2026-12-10〜）・`data/soundproof-room-co2-canon.md`（防音室の CO2・換気量の目安と試算。2026-12-10〜）は、記事の言い方・数字の**正本**。記事はこれらに合わせる（変えるときは先にこの表を直し、同じ日に「使う記事」をすべて直す）。
 
 ## 2. カテゴリ
 
