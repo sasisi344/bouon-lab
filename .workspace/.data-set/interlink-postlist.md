@@ -213,6 +213,7 @@
 | ja | soundproof-room | `soundproof-performance-drum` |  | 自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性 | ドラム防音, 振動対策, 個体伝搬音, 防音工事 | `/ja/soundproof-room/soundproof-performance-drum/` | false |
 | ja | soundproof-room | `soundproof-room-budget-selection-guide` |  | 予算別防音室選び方ガイド｜50万円・100万円・200万円で選ぶ方法 | 防音室, 費用, 予算, 50万円, 100万円, 200万円, 防音室選び | `/ja/soundproof-room/soundproof-room-budget-selection-guide/` | false |
 | ja | soundproof-room | `soundproof-room-demolition-guide` |  | 防音室の解体・処分費用はいくら？DIYのリスクと買取との比較 | 防音室, 解体, 処分, 廃棄, 費用, DIY防音 | `/ja/soundproof-room/soundproof-room-demolition-guide/` | false |
+| ja | soundproof-room | `soundproof-room-fire-alarm` |  | 防音室に火災報知器は要る？付け方・費用と連動型の選び方 | 防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸 | `/ja/soundproof-room/soundproof-room-fire-alarm/` | false |
 | ja | soundproof-room | `soundproof-room-large-size` |  | 2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り | 防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ | `/ja/soundproof-room/soundproof-room-large-size/` | false |
 | ja | soundproof-room | `soundproof-room-oxygen-co2` |  | 防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意 | 防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター | `/ja/soundproof-room/soundproof-room-oxygen-co2/` | false |
 | ja | soundproof-room | `soundproof-room-pollen-protection` |  | 防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法 | 花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス | `/ja/soundproof-room/soundproof-room-pollen-protection/` | false |

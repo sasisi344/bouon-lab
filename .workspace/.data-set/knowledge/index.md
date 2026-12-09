@@ -11,7 +11,7 @@
 | places | 1 | 1 |
 | products | 17 | 10 |
 | reviews | 6 | 6 |
-| rules | 4 | 4 |
+| rules | 5 | 5 |
 | serp | 13 | 0 |
 
 期限切れの事実: 1件
@@ -98,6 +98,7 @@
 | bl-rules-co2-oxygen-standards | `rules/co2-oxygen-standards.md` | 二酸化炭素・一酸化炭素・酸素の基準（建築物衛生法・事務所衛生基準規則・酸素欠乏症等防止規則・許容濃度） | CO2 1000ppm, 二酸化炭素 基準, 建築物衛生法 管理基準, 事務所衛生基準規則, 一酸化炭素 50ppm, 酸素欠乏 18%, 許容濃度 5000ppm, 防音室 酸欠 基準 | 事実の表（7行） | 2026-12-10 |
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
+| bl-rules-soundproof-room-fire-alarm | `rules/soundproof-room-fire-alarm.md` | 防音室と住宅用火災警報器（義務の範囲・メーカーの案内・単独型と連動型・マンションの自動火災報知設備） | 防音室 火災報知器, 防音室 火災警報器, 住宅用火災警報器 防音室, 連動型 火災警報器, 住警器, 防音室 消防法 | 事実の表（18行） | 2026-12-10 |
 | bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行）・期限切れ1 | 2026-11-30 |
 
 ## serp

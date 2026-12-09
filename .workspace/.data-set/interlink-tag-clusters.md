@@ -188,7 +188,7 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
-### ja / soundproof-room（53件）
+### ja / soundproof-room（54件）
 
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
@@ -227,6 +227,7 @@
   - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
   - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
   - [防音室とは？仕組み・種類・価格帯と用途別のおすすめ比較](/ja/soundproof-room/bouon-osusume-hikaku/) `防音室, 防音室選び, ヤマハ, カワイ, 費用, 配信・実況`
+  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
   - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
   - [防音室の温湿度管理ガイド2026｜暑さ・結露・乾燥を物理的に防ぐ改善術](/ja/soundproof-room/proofroom-humidity-airconditionlist/) `防音室, 温湿度管理, 加湿器, 楽器メンテナンス, 結露`
   - [防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル](/ja/soundproof-room/proofroom-soudmore-manual/) `防音室, 騒音対策, DIY防音, メンテナンス`
@@ -246,7 +247,7 @@
 
 ## タグ別クラスタ（2件以上のタグのみ）
 
-### ja / 防音室（59件）
+### ja / 防音室（60件）
 
   - [【2026完全版】配信者・VTuberのための防音環境完全ガイド｜ワンルームから防音室まで全解説](/ja/creator/streamer-soundproof-room-comprehensive-guide/) `配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定`
   - [【2026年最新】防音賃貸の家賃相場とトレンド｜需要30倍の衝撃と狙い目エリア](/ja/soundproof-rental/bouonrental-market-research2025/) `防音賃貸, 市場トレンド, 家賃相場, 防音室, 市場分析`
@@ -288,6 +289,7 @@
   - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
   - [防音室とは？仕組み・種類・価格帯と用途別のおすすめ比較](/ja/soundproof-room/bouon-osusume-hikaku/) `防音室, 防音室選び, ヤマハ, カワイ, 費用, 配信・実況`
   - [防音室なしで配信を始める｜スマホ1台から収益化につなげる若年層のロードマップ](/ja/creator/young-streamer-smartphone-monetization-roadmap/) `配信・実況, 若年層, 収益化, スマホ配信, 防音室`
+  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
   - [防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表](/ja/knowledge/db-reduction-familiar-sound-scale/) `デシベル, D値, 騒音, 防音室, 体感比較`
   - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
   - [防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方](/ja/creator/soundproof-booth-cable-management/) `配信者, 防音室, ケーブル整理, 電源タップ, 配線`
@@ -677,6 +679,16 @@
   - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
 
+### ja / 賃貸（7件）
+
+  - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
+  - [VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方](/ja/creator/vr-game-footstep-soundproof/) `VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸`
+  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
+  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
+  - [配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで](/ja/creator/streamer-noise-complaint-response/) `配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法`
+  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
+  - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
+
 ### ja / ミュージション（6件）
 
   - [【調査報告】首都圏における高性能防音賃貸市場の定量的分析（2025-2026）](/ja/soundproof-rental/report-japan-soundproof-rental-market-needs/) `防音賃貸, 市場調査, ミュージション, リブラン, 部屋探し`
@@ -712,15 +724,6 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
   - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
-
-### ja / 賃貸（6件）
-
-  - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
-  - [VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方](/ja/creator/vr-game-footstep-soundproof/) `VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸`
-  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
-  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
-  - [配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで](/ja/creator/streamer-noise-complaint-response/) `配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法`
-  - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
 
 ### ja / 物件探し（6件）
 
@@ -1341,6 +1344,11 @@
 
   - [階下から足音の苦情が来たら？ジョイントマットで防げない理由と正しい対策](/ja/knowledge/vibration-reduction-science/) `重量床衝撃音, L等級, 防振構造, 遮音シート`
   - [床の防音等級はL-45で足りる？L値・ΔLL表示の読み方と自宅の確かめ方](/ja/knowledge/floor-soundproof-rating/) `遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション`
+
+### ja / 消防法（2件）
+
+  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
+  - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
 
 ### ja / 親フラ（2件）
 
