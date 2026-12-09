@@ -24,6 +24,10 @@ T-111 C1（シェアハウスに防音室は置ける／防音室付きシェア
 | F10 | otowa 小竹向原（板橋区向原2、運営 tetote house）の防音室 | 防音室2室。グランドピアノ（YAMAHA）、ドラム、ギターなどを共用。居住者はいつでも練習でき、自分の楽器も持ち込める。小竹向原駅 徒歩約5分、江古田駅 徒歩約8分。個室は20室 | https://www.hituji.jp/comret/info/tokyo/itabashi/otowa-kotake-mukaihara | 2026-12-10 | 2027-03-10 |
 | F11 | otowa の個室の防音 | ページには防音室2室の記載だけで、個室の防音の説明はない | https://www.hituji.jp/comret/info/tokyo/itabashi/otowa-kotake-mukaihara | 2026-12-10 | 2027-03-10 |
 | F12 | otowa の空室の家賃と契約（掲載時点で空室は208号室の1室） | 家賃 68,000円（10.6㎡・6.5畳）＋共益費 18,000円。契約期間は「長期」とのみ表示。外国籍の入居は預かり金が2か月分 | https://www.hituji.jp/comret/info/tokyo/itabashi/otowa-kotake-mukaihara | 2026-12-10 | 2027-03-10 |
+| F13 | シェアクリップの検索条件（楽器） | 「特徴 > 楽器OK」の条件がある。東京4件・全国17件。防音・音楽だけの条件はない | https://share-clip.com/sharehouses/tokyo/feature/instrument/ | 2026-12-10 | 2027-03-10 |
+| F14 | オークハウスの検索条件（音楽） | 「Equipment > with music lovers」の条件がある（東京は0件の表示） | https://www.oakhouse.jp/eng/area/tokyo/music | 2026-12-10 | 2027-03-10 |
+| F15 | shares.house の検索条件（防音） | 「部屋の特徴 > 防音」の条件がある。楽器・音楽の条件は見当たらない | https://shares.house/a_search/G_g/ | 2026-12-10 | 2027-03-10 |
+| F16 | ひつじ不動産の検索条件 | 駅・住所・エリア・名前・路線・都県・五十音で探す。楽器・防音・音楽の条件はトップページの範囲では見当たらない | https://www.hituji.jp/ | 2026-12-10 | 2027-03-10 |
 
 ## メモ（事実ではないこと: 経緯、出典どうしの食い違い、取れなかったこと）
 
