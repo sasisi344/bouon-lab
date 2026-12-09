@@ -18,7 +18,7 @@
 3. ワークスペースの共通ルール: `C:\Users\sasis\344blog\CLAUDE.md` の「筆者プロフィール」と「サイトごとに出す経歴」
 4. サイトパック `.workspace/harness/site-pack.md`（語り手・声の見本・言わないこと・記法の要約）と、下の「サイトの規約」
 
-`CLAUDE.md` は Claude Code 向けに書かれている。「Claude」は実行者のあなたと読み替える。ただし、ルール・スキルの改訂、`.task-management/task.md`・`records/` の更新、コミット、プロジェクトの管理・設計の指示は CC の仕事なので行わない。`.task-management/inbox.md` には改善提案の行を追記してよい（書いた人 `Codex`）。
+`CLAUDE.md` は Claude Code（CC。指示書を作って検収する側）向けに書かれている。「Claude」をあなたに読み替えない（あなたは指示書を受けて作る側。2026-12-10 ユーザー決定）。サイトの構成・コマンド・規約の場所などの事実は使う。ルール・スキルの改訂、`.task-management/task.md`・`records/` の更新、コミット、プロジェクトの管理・設計の指示は CC の仕事なので行わない。`.task-management/inbox.md` には改善提案の行を追記してよい（書いた人 `Codex`）。
 
 報告書は `.workspace/codex/reports/YYYY-MM-DD-<タスクID>.md` に書く。
 
@@ -29,6 +29,7 @@
 | 文体・語り手・記法（正本） | `.claude/skills/bouon-writing/SKILL.md` |
 | タイトル・description・導入・H2 | `.claude/skills/bouon-writing/references/query-intent-match.md` |
 | 新規記事・リライトの中身（入れる要素・数字と図解・公開前チェック・口コミ） | `.claude/skills/bouon-writing/references/article-elements.md` |
+| 記事の骨組み・長い記事を問いごとに親と子へ分ける（型ごとの3スキルより先に読む） | `.claude/skills/bouon-writing/references/qfo-writing-template.md` |
 | 防音製品・対策の効果や評判を公式資料に基づいて書く | `.claude/skills/official-source-query-writing/SKILL.md` |
 | 迷っている読者に比較材料と決め手を示す | `.claude/skills/decision-support-query-writing/SKILL.md` |
 | 用語の意味を説明し、種類・価格帯・用途から詳細記事へつなぐ | `.claude/skills/knowledge-hub-query-writing/SKILL.md` |
