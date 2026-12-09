@@ -214,8 +214,10 @@
 | ja | soundproof-room | `soundproof-room-budget-selection-guide` |  | 予算別防音室選び方ガイド｜50万円・100万円・200万円で選ぶ方法 | 防音室, 費用, 予算, 50万円, 100万円, 200万円, 防音室選び | `/ja/soundproof-room/soundproof-room-budget-selection-guide/` | false |
 | ja | soundproof-room | `soundproof-room-demolition-guide` |  | 防音室の解体・処分費用はいくら？DIYのリスクと買取との比較 | 防音室, 解体, 処分, 廃棄, 費用, DIY防音 | `/ja/soundproof-room/soundproof-room-demolition-guide/` | false |
 | ja | soundproof-room | `soundproof-room-large-size` |  | 2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り | 防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ | `/ja/soundproof-room/soundproof-room-large-size/` | false |
+| ja | soundproof-room | `soundproof-room-oxygen-co2` |  | 防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意 | 防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター | `/ja/soundproof-room/soundproof-room-oxygen-co2/` | false |
 | ja | soundproof-room | `soundproof-room-pollen-protection` |  | 防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法 | 花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス | `/ja/soundproof-room/soundproof-room-pollen-protection/` | false |
 | ja | soundproof-room | `soundproof-room-size` |  | ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法 | 防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-size/` | false |
+| ja | soundproof-room | `soundproof-room-ventilation-fan` |  | 防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？ | 防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード | `/ja/soundproof-room/soundproof-room-ventilation-fan/` | false |
 | ja | soundproof-room | `wifi-connection-guide` |  | 防音室でWi-Fiが途切れる？配信・オンラインゲームを安定させる接続方法 | Wi-Fi, 有線LAN, 通信環境, 配信 | `/ja/soundproof-room/wifi-connection-guide/` | false |
 | ja | soundproof-room | `wind-string-instrument-booth-selection` |  | 防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ | 防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU | `/ja/soundproof-room/wind-string-instrument-booth-selection/` | false |
 | ja | soundproof-room | `yamaha-soundproof-room-price` |  | ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格 | ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値 | `/ja/soundproof-room/yamaha-soundproof-room-price/` | false |

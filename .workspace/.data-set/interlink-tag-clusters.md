@@ -188,7 +188,7 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
-### ja / soundproof-room（51件）
+### ja / soundproof-room（53件）
 
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
@@ -234,7 +234,9 @@
   - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
   - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
   - [防音室の格安モデルは夏に暑い？だんぼっち・OTODASUの排熱と中古の注意点](/ja/soundproof-room/budget-soundproof-booth-comparison/) `防音室, 排熱対策, だんぼっち, OTODASU, 中古防音室`
+  - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
   - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
   - [防音室を庭に設置できる？プレハブ・離れの費用と建築確認の注意点](/ja/soundproof-room/outdoor-detached-soundproof-room/) `防音室, プレハブ, 離れ, 建築確認, 固定資産税, ドラム防音`
   - [防音室導入の最終チェックリスト｜後悔しないためのサイズ・重量・搬入のデッドライン](/ja/soundproof-room/bouon-setti-checkpoint/) `設置条件, 床荷重, 搬入経路, 管理組合, 失敗しない防音室`
@@ -244,7 +246,7 @@
 
 ## タグ別クラスタ（2件以上のタグのみ）
 
-### ja / 防音室（57件）
+### ja / 防音室（59件）
 
   - [【2026完全版】配信者・VTuberのための防音環境完全ガイド｜ワンルームから防音室まで全解説](/ja/creator/streamer-soundproof-room-comprehensive-guide/) `配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定`
   - [【2026年最新】防音賃貸の家賃相場とトレンド｜需要30倍の衝撃と狙い目エリア](/ja/soundproof-rental/bouonrental-market-research2025/) `防音賃貸, 市場トレンド, 家賃相場, 防音室, 市場分析`
@@ -294,10 +296,12 @@
   - [防音室の加湿器の選び方｜結露・過加湿を防ぐ方式の比較と、静音モデル・置き場所の考え方](/ja/soundproof-room/bouon-humidifier-comparison/) `加湿器, 結露, 防音室, 湿度管理, カビ対策`
   - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
   - [防音室の格安モデルは夏に暑い？だんぼっち・OTODASUの排熱と中古の注意点](/ja/soundproof-room/budget-soundproof-booth-comparison/) `防音室, 排熱対策, だんぼっち, OTODASU, 中古防音室`
+  - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
   - [防音室の買取で損しない方法｜買取できない条件・査定を下げない準備・個人売買の注意点【2026年版】](/ja/money/soundproof-room-buyback-guide/) `防音室, 買取, 売却, 高く売る, 費用`
   - [防音室はレンタル・リース可能？個人と法人の「一番賢い借り方」と料金比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
   - [防音室は買う？借りる？売る？予算・期間で選ぶ入口ガイド｜中古・レンタル・買取](/ja/money/soundproof-room-buy-rent-sell-guide/) `防音室, 中古防音室, レンタル, 買取, 費用`
   - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
   - [防音室レンタルの初期費用と月額相場｜2026年最新・購入との損益分岐点](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
@@ -611,6 +615,17 @@
   - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
   - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
 
+### ja / 換気（8件）
+
+  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
+  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
+  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
+  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
+  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
+  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
+  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
+
 ### ja / 防音工事（8件）
 
   - [うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】](/ja/money/soundproof-subsidy-check-guide/) `防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪`
@@ -631,16 +646,6 @@
   - [マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方](/ja/diy/treadmill-apartment-soundproofing-layering/) `ランニングマシーン, マンション, 振動対策, 苦情回避`
   - [床の防音等級はL-45で足りる？L値・ΔLL表示の読み方と自宅の確かめ方](/ja/knowledge/floor-soundproof-rating/) `遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
-
-### ja / 換気（7件）
-
-  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
-  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
-  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
-  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
-  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
-  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
 
 ### ja / 原状回復（7件）
 
@@ -1132,6 +1137,11 @@
   - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
   - [防音室0.8畳で足りる？0.5〜1.5畳の小型でギター・歌・配信はできるか](/ja/soundproof-room/compact-booth-under-1-5-tatami/) `防音室, 小型防音室, 0.8畳, サイズ選び, ヤマハ`
 
+### ja / CO2（2件）
+
+  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
+
 ### ja / L等級（2件）
 
   - [階下から足音の苦情が来たら？ジョイントマットで防げない理由と正しい対策](/ja/knowledge/vibration-reduction-science/) `重量床衝撃音, L等級, 防振構造, 遮音シート`
@@ -1222,6 +1232,11 @@
   - [防音工事の種類と価格比較｜壁・床・開口部、業者の選び方まで](/ja/soundproof-room/construction-types-cost-comparison/) `防音工事, リフォーム, 価格比較, 防音壁`
   - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
 
+### ja / ロスナイ（2件）
+
+  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
+  - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
+
 ### ja / 一人暮らし（2件）
 
   - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
@@ -1267,6 +1282,11 @@
   - [シェアハウスの防音室｜防音室付き・楽器OKの物件はどれくらいある？](/ja/soundproof-rental/share-house-soundproof-room/) `シェアハウス, 防音室, 楽器可賃貸, 防音賃貸, 楽器OK`
   - [楽器可のシェアハウスの探し方｜絞り込みの条件と、申し込む前に聞く5つのこと](/ja/soundproof-rental/share-house-instrument-ok-search/) `シェアハウス, 楽器可賃貸, 楽器OK, 音楽室, 物件探し`
 
+### ja / 換気扇（2件）
+
+  - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
+  - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
+
 ### ja / 環境調整（2件）
 
   - [音に敏感な人の特徴とHSPセルフチェックリスト｜聴覚過敏・ミソフォニアとの違いと対処法](/ja/knowledge/hsp-self-check-sound-sensitivity/) `HSP, セルフチェック, 音過敏, 聴覚過敏, 環境調整`
@@ -1302,10 +1322,20 @@
   - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
   - [ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別](/ja/creator/collab-streaming-soundproof-space/) `配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル`
 
+### ja / 酸欠（2件）
+
+  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
+
 ### ja / 市場分析（2件）
 
   - [【2026年最新】防音賃貸の家賃相場とトレンド｜需要30倍の衝撃と狙い目エリア](/ja/soundproof-rental/bouonrental-market-research2025/) `防音賃貸, 市場トレンド, 家賃相場, 防音室, 市場分析`
   - [日本の防音技術はアジアのどこへ？中国・韓国・ベトナムへの展開](/ja/business/japan-bouonproof-marketnextasia/) `アジア展開, 防音市場, 国際戦略, 配信・実況, 市場分析`
+
+### ja / 自作防音室（2件）
+
+  - [防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定](/ja/diy/diy-substitute-materials-daiso-plastic-board/) `DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
 
 ### ja / 重量床衝撃音（2件）
 
