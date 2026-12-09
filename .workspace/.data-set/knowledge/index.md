@@ -1,12 +1,12 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-06）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-09）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 12 | 2 |
+| data | 13 | 2 |
 | methods | 9 | 4 |
 | places | 1 | 1 |
 | products | 15 | 8 |
@@ -14,7 +14,9 @@
 | rules | 3 | 3 |
 | serp | 13 | 0 |
 
-期限切れの事実: 0件
+期限切れの事実: 1件
+
+- bl-rules-window-renovation-2026#F03（期限 2026-12-07）
 
 ## data
 
@@ -29,6 +31,7 @@
 | bl-data-research-2026-11-27-jacres | `data/research-2026-11-27-jacres.md` | 日本住環境防音協会（JACReS）｜活動と住まい選びへの関係 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-2026-11-27-the-music-court-kyushu | `data/research-2026-11-27-the-music-court-kyushu.md` | 防音賃貸の物件記録｜THE MUSIC COURT（大阪）とリバーランドマーリエ（福岡） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-rent-price-urban-suburban-gap-2026-06 | `data/research-rent-price-urban-suburban-gap-2026-06.md` | 防音賃貸 家賃相場リサーチ｜都心 vs 郊外ギャップ検証（2026-06-24） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-data-sharehouse-canon | `data/sharehouse-canon.md` | シェアハウスの防音・楽器 — 記事で使う数字と言い方の正本 | シェアハウス 防音室, 楽器可 シェアハウス, シェアハウス 騒音, 音レント 契約期間 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-sharehouse-room-size-contract | `data/sharehouse-room-size-contract.md` | シェアハウスの個室の広さと契約期間（国交省の調査の引用） | シェアハウス 個室 広さ, シェアハウス 定期借家, 47.8%, シェアハウスに関する市場動向調査 | 事実の表（2行） | 2026-12-10 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
 | bl-data-vr-play-area | `data/vr-play-area.md` | VR のプレイエリアの広さ（Meta Quest・PS VR2 の公式値） | プレイエリア, ルームスケール, 静止モード, Quest 境界線, VR 何畳 | 事実の表（6行） | 2026-12-06 |
@@ -51,7 +54,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
-| bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（12行） | 2026-12-10 |
+| bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |
 
 ## products
 
@@ -90,7 +93,7 @@
 |---|---|---|---|---|---|
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
-| bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行） | 2026-11-30 |
+| bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行）・期限切れ1 | 2026-11-30 |
 
 ## serp
 
