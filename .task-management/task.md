@@ -337,5 +337,6 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 親の ④ で直す事実（2026-12-10 確認、knowledge `places/sharehouse-music-bouon.md`）: シェアクリップ東京の楽器OK特集 5件→4件と家賃の中央値、MUSIC HOUSE のドミトリー 3万円→32,000〜50,000円。「47.8%」「定期借家 3か月〜1年」は一次資料が未確認
 - 12/10 公開: シェアハウス4本（A `share-house-soundproof-room` 地図・B `share-house-bring-soundproof-booth`・C `share-house-instrument-ok-search`・D `share-house-noise-trouble`）と親の書き換え（シェアハウスの数字を消して A〜D へ。title は据え置き）。数字の正本 `knowledge/data/sharehouse-canon.md`（ユーザー指示「内容がブレないように正規を決める」）。カバーは Codex。測定は HQ が公開から14日後（2026-12-24）
 - 2テーマ目以降（2026-12-10 ユーザー決定: まず長すぎる記事を分解して再構築。効果測定は公開から14日後に固定）: 計画 `.workspace/codex/outlines/2026-12-10-T-111-long-article-split-plan.md`（分ける8本・縮める4本・そのまま8本）。2本目は `ear-pressure-tinnitus-dizziness` → 親（症状の地図）＋子B 酸欠・CO2＋子C 換気扇・換気口（`2026-12-10-T-111-ear-pressure-split.md`）。CO2 の数字の正本 `knowledge/data/soundproof-room-co2-canon.md` を作る
+- 12/10: 2本目を公開（`c9ecee3`、deploy 成功、7 URL とも HTTP 200）。親 `ear-pressure-tinnitus-dizziness` を症状の地図に、新規 `soundproof-room-oxygen-co2`・`soundproof-room-ventilation-fan`（カバーは Codex）、公開中4本の CO2 の数字を正本に合わせて B・C へリンク。ヤマハ換気扇 23㎥/h は公式の仕様ページで確認。HQ の測定は H-74（2026-12-24）。次は計画の3本目 `notice-outside-sounds-in-booth`
 - 完了条件: 計画の「分ける」8本が公開され、HQ に公開日と URL を返した（1テーマ目は 12/10 に済み）
 
