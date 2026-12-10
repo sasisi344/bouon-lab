@@ -223,7 +223,9 @@
 | ja | soundproof-room | `soundproof-room-pollen-protection` |  | 防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法 | 花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス | `/ja/soundproof-room/soundproof-room-pollen-protection/` | false |
 | ja | soundproof-room | `soundproof-room-size` |  | ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法 | 防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-size/` | false |
 | ja | soundproof-room | `soundproof-room-ventilation-fan` |  | 防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？ | 防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード | `/ja/soundproof-room/soundproof-room-ventilation-fan/` | false |
+| ja | soundproof-room | `unit-soundproof-room-guide` |  | ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方 | ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ | `/ja/soundproof-room/unit-soundproof-room-guide/` | false |
 | ja | soundproof-room | `wifi-connection-guide` |  | 防音室でWi-Fiが途切れる？配信・オンラインゲームを安定させる接続方法 | Wi-Fi, 有線LAN, 通信環境, 配信 | `/ja/soundproof-room/wifi-connection-guide/` | false |
 | ja | soundproof-room | `wind-string-instrument-booth-selection` |  | 防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ | 防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU | `/ja/soundproof-room/wind-string-instrument-booth-selection/` | false |
 | ja | soundproof-room | `yamaha-soundproof-room-price` |  | ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格 | ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値 | `/ja/soundproof-room/yamaha-soundproof-room-price/` | false |
 | ja | soundproof-room | `yamaha-tabisuru-bouon-room` |  | ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点 | ヤマハ, 防音室体験, 移動展示, 防音室選び | `/ja/soundproof-room/yamaha-tabisuru-bouon-room/` | false |
+| ja | soundproof-room | `yamaha-vs-kawai-soundproof-room` |  | ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？ | ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室 | `/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/` | false |

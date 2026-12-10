@@ -6,10 +6,10 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 14 | 2 |
+| data | 15 | 2 |
 | methods | 11 | 6 |
-| places | 1 | 1 |
-| products | 19 | 12 |
+| places | 2 | 2 |
+| products | 20 | 13 |
 | reviews | 6 | 6 |
 | rules | 5 | 5 |
 | serp | 13 | 0 |
@@ -35,6 +35,7 @@
 | bl-data-sharehouse-room-size-contract | `data/sharehouse-room-size-contract.md` | シェアハウスの個室の広さと契約期間（国交省の調査の引用） | シェアハウス 個室 広さ, シェアハウス 定期借家, 47.8%, シェアハウスに関する市場動向調査 | 事実の表（2行） | 2026-12-10 |
 | bl-data-soundproof-room-co2-canon | `data/soundproof-room-co2-canon.md` | 防音室の CO2・換気 — 記事で使う数字と試算の正本（案） | 防音室 酸欠, 防音室 CO2, 防音室 二酸化炭素, CO2 試算, 防音室 換気 計算, 有効換気量 23, 防音室 換気扇 能力 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
+| bl-data-unit-room-canon | `data/unit-room-canon.md` | ユニット型防音室（ヤマハ・カワイ）— 記事で使う数字と言い方の正本 | ヤマハ カワイ 防音室 比較, セフィーネNS ナサール 価格, 音レント 料金, 防音室 ショールーム, 防音室 保証, ユニット型防音室 値段 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-vr-play-area | `data/vr-play-area.md` | VR のプレイエリアの広さ（Meta Quest・PS VR2 の公式値） | プレイエリア, ルームスケール, 静止モード, Quest 境界線, VR 何畳 | 事実の表（6行） | 2026-12-06 |
 
 ## methods
@@ -58,6 +59,7 @@
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
 | bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |
+| bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
 
 ## products
 
@@ -68,6 +70,7 @@
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（9行） | 2026-12-06 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
+| bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（26行） | 2026-12-10 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-10 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
@@ -79,9 +82,9 @@
 | bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（23行） | 2026-11-28 |
 | bl-products-soundproof-vent-hood-silencer-lossnay | `products/soundproof-vent-hood-silencer-lossnay.md` | 防音換気口・防音フード・消音ダクト・ロスナイ（ユニックス・三菱電機）の公表値 | 防音換気口, 防音フード, 消音ダクト, フレキサイレンサー, ロスナイ, 熱交換換気, 全熱交換, 自然給気ユニット, 防音 ベントキャップ, 換気扇 音漏れ | 事実の表（5行） | 2026-12-10 |
 | bl-products-store-soundproof-curtains | `products/store-soundproof-curtains.md` | 店で見て買える防音・遮音カーテン（カインズ・コーナン・島忠/ホームズ・IKEA・無印良品・DCM・しまむら・ドン・キホーテ）の商品・価格・遮音の説明・返品・店頭の仕組み | 防音カーテン 店頭, 遮音カーテン ホームセンター, カインズ 遮音カーテン, ニューコスモ, ノブレス, まどか, コーナン LIFELEX 遮音, リポス, ブレゾ, IKEA 吸音カーテン, 無印 カーテン 遮音, 量販店 防音カーテン | 事実の表（26行） | 2026-12-10 |
-| bl-products-unit-soundproof-room-ventilation | `products/unit-soundproof-room-ventilation.md` | ユニット防音室の換気扇（ヤマハ アビテックス セフィーネNS・カワイ ナサール）の標準・オプションと換気量 | 防音室 換気扇, セフィーネNS 換気扇, 有効換気量 23, ナサール 換気扇, カワイ 防音室 換気, 防音フード, 換気フード, 防音室 換気扇 標準 | 事実の表（9行） | 2026-12-10 |
+| bl-products-unit-soundproof-room-ventilation | `products/unit-soundproof-room-ventilation.md` | ユニット防音室の換気扇（ヤマハ アビテックス セフィーネNS・カワイ ナサール）の標準・オプションと換気量 | 防音室 換気扇, セフィーネNS 換気扇, 有効換気量 23, ナサール 換気扇, カワイ 防音室 換気, 防音フード, 換気フード, 防音室 換気扇 標準 | 事実の表（10行） | 2026-12-10 |
 | bl-products-vr-floor-mat-candidates | `products/vr-floor-mat-candidates.md` | VR のプレイエリアに敷くマットの候補（防振ゴムマット・防音マット・VR 用プレイマット） | VR マット, 防振ゴムマット, ゴムマット 10mm, 防音マットZS, VR プレイマット, DEVASO VR マット | 事実の表（9行） | 2026-12-06 |
-| bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（48行） | 2026-12-10 |
+| bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（69行） | 2026-12-10 |
 
 ## reviews
 
