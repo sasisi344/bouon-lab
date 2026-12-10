@@ -64,6 +64,7 @@
 | ja | diy | `gamer-acoustic-placement` |  | 吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント | 吸音材, ルームアコースティック, 配信・実況, DIY防音 | `/ja/diy/gamer-acoustic-placement/` | false |
 | ja | diy | `karaoke-box-soundproof-performance-guide` |  | カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策 | カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音 | `/ja/diy/karaoke-box-soundproof-performance-guide/` | false |
 | ja | diy | `keyboard-typing-noise-vibration` |  | キーボードの打鍵音対策｜下の階に響く振動を止める順番と静音化 | キーボード騒音, 打鍵音, 防振, 床衝撃音, 在宅ワーク, DIY防音 | `/ja/diy/keyboard-typing-noise-vibration/` | false |
+| ja | diy | `nitori-soundproof-curtain` |  | ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方 | 防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/nitori-soundproof-curtain/` | false |
 | ja | diy | `outdoor-soundproof-curtain-market-guide` |  | 屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方 | 屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ | `/ja/diy/outdoor-soundproof-curtain-market-guide/` | false |
 | ja | diy | `parenting-generation-quiet-corner-diy` |  | 夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法 | 子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策 | `/ja/diy/parenting-generation-quiet-corner-diy/` | false |
 | ja | diy | `renter-parent-house-soundproofing` |  | 賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】 | 防音賃貸, 原状回復, DIY防音, 遮音シート | `/ja/diy/renter-parent-house-soundproofing/` | false |
@@ -73,6 +74,7 @@
 | ja | diy | `sound-insulation-sheet-effect` |  | 遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因 | 遮音シート, DIY防音, 質量則, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-effect/` | false |
 | ja | diy | `sound-insulation-sheet-wall-install` |  | 遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順 | 遮音シート, DIY防音, 防音賃貸, 原状回復 | `/ja/diy/sound-insulation-sheet-wall-install/` | false |
 | ja | diy | `soundproof-curtain-effect` |  | 防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-effect/` | false |
+| ja | diy | `soundproof-curtain-not-working` |  | 防音カーテンは意味ない？効果がない原因と買う前の確かめ方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-not-working/` | false |
 | ja | diy | `soundproof-curtain-recommend` |  | 防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較 | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-recommend/` | false |
 | ja | diy | `soundproof-room-diy-cost` |  | 自作防音室の費用内訳｜材料費だけでいくらかかる？ | DIY防音, 費用 | `/ja/diy/soundproof-room-diy-cost/` | false |
 | ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
