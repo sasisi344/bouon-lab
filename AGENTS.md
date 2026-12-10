@@ -44,3 +44,7 @@
 - 画像の作り方の共通ルール: `C:\Users\sasis\344blog\hq\.workspace\task\org\codex-imagegen.md`。サムネイル・説明画像・インフォグラフィックの作成は Codex に任せ、組み込みの画像生成 `image_gen` で作る。使えない（使用量の上限・ツールが出ない・2回続けて失敗）ときだけ API スクリプト（`.workspace/codex/image-style.md` §5）に切り替える（2026-11-27 ユーザー決定）
 - 記事に画像生成プロンプトを書いた段階で、画像を生成して埋め込んでよい（2026-11-06 ユーザー決定）。指示書の「画像」欄が `生成しない` のときだけ、画像マーカーを置き、サムネイル案を報告書の「画像計画」に書く
 - SNS投稿案を作るときは、ルートの `CLAUDE.md`「SNS原稿とMuse」に従う。下書き作成だけではGoogle Driveの本番フォルダへ渡さない。
+
+## Dots・CodexからのQFOリライト
+
+「防音labのリライトタスクを実行して」を受けたら、[防音Lab QFOリライトのスキル](.agents/skills/bouonlab-qfo-rewrite/SKILL.md)から、最新のタスク正本とクラスタ棚卸しを開く。

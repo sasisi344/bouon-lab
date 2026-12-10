@@ -54,3 +54,9 @@ You are creating images for 'BouonLab', a Japanese blog where an ordinary person
 ```text
 Aspect ratio: 6:4 (landscape, center-focused composition). Style: editorial blog cover photograph or refined 3D render. The subject must be the specific thing the article is about, recognizable at thumbnail size. No text of any kind.
 ```
+
+## 本番公開
+
+2026-12-10に公開。GitHubのmain `41d5a70` でAstroビルドとFTP転送が成功し、新規10本と更新3本のページのHTTP 200、canonical、OG画像を確認。HQに新規10本の公開通知を引き渡した。
+
+[公開後の一覧と次のタスク](../../projects/qfo-clusters/README.md)
