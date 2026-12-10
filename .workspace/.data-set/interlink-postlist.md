@@ -26,6 +26,9 @@
 | ja | creator | `female-streamer-privacy-soundproof` |  | 配信者の身バレ・親フラ対策｜声・生活音・環境音から特定されないための防音 | 女性配信者, VTuber, 防犯対策, プライバシー保護, 親フラ, 実家暮らし, 配信環境 | `/ja/creator/female-streamer-privacy-soundproof/` | false |
 | ja | creator | `game-streamer-sound-types` |  | ゲーム実況の騒音対策｜打鍵音・マウス音・叫び声・台パンを音の種類で振り分ける | 配信・実況, ゲーム実況, キーボード騒音, 打鍵音, 防音対策 | `/ja/creator/game-streamer-sound-types/` | false |
 | ja | creator | `gaming-floor-impact-noise-fix` |  | 台パンの衝撃吸収・防振対策｜下の階に響く仕組みと2,000円で防ぐ方法 | 台パン, 足音対策, 床衝撃音, 防振, 衝撃吸収 | `/ja/creator/gaming-floor-impact-noise-fix/` | false |
+| ja | creator | `home-vocal-recording-soundproofing` |  | 宅録の防音は何から？歌ってみたの声漏れを確かめる順番 | 宅録, 歌ってみた, 防音対策, 音漏れ | `/ja/creator/home-vocal-recording-soundproofing/` | false |
+| ja | creator | `microphone-echo-background-noise` |  | マイクの反響を抑えるには？声の響きと生活音の聞き分け方 | 配信・実況, マイク, 反響, 生活音, VRChat | `/ja/creator/microphone-echo-background-noise/` | false |
+| ja | creator | `microphone-noise-causes` |  | マイクのノイズの原因は？ブーン・サー・ガリッの直し方 | マイクノイズ, 配信・実況, 録音環境 | `/ja/creator/microphone-noise-causes/` | false |
 | ja | creator | `one-room-streaming-soundproof` |  | ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ | 一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信 | `/ja/creator/one-room-streaming-soundproof/` | false |
 | ja | creator | `parenting-streamer-soundproof` |  | 同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整 | 配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策 | `/ja/creator/parenting-streamer-soundproof/` | false |
 | ja | creator | `singer-instrumentalist-stream-soundproof` |  | ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する | 配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音 | `/ja/creator/singer-instrumentalist-stream-soundproof/` | false |
@@ -62,6 +65,7 @@
 | ja | diy | `floor-soundproof-underlay` |  | 床の防音下地は何を敷く？フロアタイル下に効く素材と重ね方 | 床衝撃音, DIY防音, 防音賃貸, 遮音等級, 原状回復, 足音対策 | `/ja/diy/floor-soundproof-underlay/` | false |
 | ja | diy | `free-cardboard-soundproof-tech` |  | スーパーの無料段ボールは使えるか？厚さ重視で選ぶ「防音向きの段ボール」と多重貼りテクニック | DIY防音, 防音室, 費用, リサイクル | `/ja/diy/free-cardboard-soundproof-tech/` | false |
 | ja | diy | `gamer-acoustic-placement` |  | 吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント | 吸音材, ルームアコースティック, 配信・実況, DIY防音 | `/ja/diy/gamer-acoustic-placement/` | false |
+| ja | diy | `hinged-door-soundproofing` |  | 開き戸の防音は隙間テープでできる？戸当たりとドア下の確認 | 開き戸, DIY防音, 隙間テープ, 防音賃貸 | `/ja/diy/hinged-door-soundproofing/` | false |
 | ja | diy | `karaoke-box-soundproof-performance-guide` |  | カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策 | カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音 | `/ja/diy/karaoke-box-soundproof-performance-guide/` | false |
 | ja | diy | `keyboard-typing-noise-vibration` |  | キーボードの打鍵音対策｜下の階に響く振動を止める順番と静音化 | キーボード騒音, 打鍵音, 防振, 床衝撃音, 在宅ワーク, DIY防音 | `/ja/diy/keyboard-typing-noise-vibration/` | false |
 | ja | diy | `nitori-soundproof-curtain` |  | ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方 | 防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/nitori-soundproof-curtain/` | false |
@@ -69,6 +73,7 @@
 | ja | diy | `parenting-generation-quiet-corner-diy` |  | 夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法 | 子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策 | `/ja/diy/parenting-generation-quiet-corner-diy/` | false |
 | ja | diy | `renter-parent-house-soundproofing` |  | 賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】 | 防音賃貸, 原状回復, DIY防音, 遮音シート | `/ja/diy/renter-parent-house-soundproofing/` | false |
 | ja | diy | `room-tuning-basics` |  | ルームチューニングのやり方｜お金をかける前に置き方と反射を確かめる | ルームチューニング, ルームアコースティック, 音響補正, 低音, 吸音材, DIY防音 | `/ja/diy/room-tuning-basics/` | false |
+| ja | diy | `sliding-door-soundproofing` |  | 引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認 | 引き戸, DIY防音, 隙間テープ, 防音賃貸 | `/ja/diy/sliding-door-soundproofing/` | false |
 | ja | diy | `sound-absorbing-material-recommend` |  | 吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安 | 吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸 | `/ja/diy/sound-absorbing-material-recommend/` | false |
 | ja | diy | `sound-insulation-sheet-compare` |  | 遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる | 遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-compare/` | false |
 | ja | diy | `sound-insulation-sheet-effect` |  | 遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因 | 遮音シート, DIY防音, 質量則, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-effect/` | false |
@@ -82,6 +87,8 @@
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
 | ja | diy | `treadmill-apartment-soundproofing-layering` |  | マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方 | ランニングマシーン, マンション, 振動対策, 苦情回避 | `/ja/diy/treadmill-apartment-soundproofing-layering/` | false |
 | ja | diy | `what-is-soundproof-curtain` |  | 防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/what-is-soundproof-curtain/` | false |
+| ja | diy | `window-soundproof-diy-inner-window` |  | 防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順 | 窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸 | `/ja/diy/window-soundproof-diy-inner-window/` | false |
+| ja | diy | `window-soundproof-gap-tape` |  | 窓の防音に隙間テープは効く？貼る場所と厚みの選び方 | 窓の防音, 隙間テープ, DIY防音, 賃貸 | `/ja/diy/window-soundproof-gap-tape/` | false |
 | ja | diy | `wooden-apartment-soundproof-guide` |  | 木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策 | 木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置 | `/ja/diy/wooden-apartment-soundproof-guide/` | false |
 | ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と防音材の違いは？音漏れ・響きで選ぶ材料と施工の順番 | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
 | ja | knowledge | `biophilic-acoustics` |  | 苔の吸音効果はどのくらい？研究データで見る防音との違いと壁への取り入れ方 | 吸音材, 苔, 吸音パネル, インテリア, メンタルヘルス | `/ja/knowledge/biophilic-acoustics/` | false |
@@ -190,9 +197,11 @@
 | ja | soundproof-room | `daiwa-house-jiyuku-soundproof-review` |  | 大和ハウスの防音室「私の自由区」とは｜音の自由区との違いと契約前の確認点 | 注文住宅, 大和ハウス, 防音室, ハウスメーカー, 家づくり | `/ja/soundproof-room/daiwa-house-jiyuku-soundproof-review/` | false |
 | ja | soundproof-room | `door-window-weak-points` |  | 防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方 | 防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策 | `/ja/soundproof-room/door-window-weak-points/` | false |
 | ja | soundproof-room | `ear-pressure-tinnitus-dizziness` |  | 防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安 | 防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏 | `/ja/soundproof-room/ear-pressure-tinnitus-dizziness/` | false |
+| ja | soundproof-room | `hinged-soundproof-door-replacement` |  | 防音ドアの開き戸に交換できる？既存の枠を使う条件 | 防音ドア, 開き戸, 防音リフォーム | `/ja/soundproof-room/hinged-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `home-private-booth-guide` |  | 個室ブースを自宅に置くなら｜価格の目安と防音の限界、暑さ・設置の注意点 | 個室ブース, ワークブース, テレワーク, 在宅ワーク, Web会議, 防音ブース | `/ja/soundproof-room/home-private-booth-guide/` | false |
 | ja | soundproof-room | `home-theater-soundproof-room` |  | 防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用 | 防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室 | `/ja/soundproof-room/home-theater-soundproof-room/` | false |
 | ja | soundproof-room | `hsp-soundproof-room-guide` |  | HSP・音過敏のための防音室の選び方｜D-40を目安にした遮音性能・換気・素材の確認ポイント | HSP, 音過敏, 防音室選び, 感覚過敏, 防音室 | `/ja/soundproof-room/hsp-soundproof-room-guide/` | false |
+| ja | soundproof-room | `interior-soundproof-door-replacement` |  | 室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方 | 防音ドア, 防音工事, 見積もり, 換気 | `/ja/soundproof-room/interior-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `kawai-nasal-soundproof-room-guide` |  | カワイ防音室ナサールの価格と選び方｜構造・Dr値・ヤマハとの比較 | カワイ | `/ja/soundproof-room/kawai-nasal-soundproof-room-guide/` | false |
 | ja | soundproof-room | `maker-comparison-daiken-panasonic-others` |  | 防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方 | 防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較 | `/ja/soundproof-room/maker-comparison-daiken-panasonic-others/` | false |
 | ja | soundproof-room | `million-yen-soundproof-room-professional` |  | 100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果 | 防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI | `/ja/soundproof-room/million-yen-soundproof-room-professional/` | false |
@@ -213,7 +222,11 @@
 | ja | soundproof-room | `shanon-vs-bouon-window` |  | 内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方 | 内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て | `/ja/soundproof-room/shanon-vs-bouon-window/` | false |
 | ja | soundproof-room | `shimamura-music-soundproof-room-guide` |  | 島村楽器の防音室はどこで試せる？展示店舗・試奏とS-OTODASU | 島村楽器, 防音室, ショールーム | `/ja/soundproof-room/shimamura-music-soundproof-room-guide/` | false |
 | ja | soundproof-room | `sleep-quality-soundproof-room` |  | 防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果 | 睡眠, 健康, 疲労回復, 防音室, バイオハック | `/ja/soundproof-room/sleep-quality-soundproof-room/` | false |
+| ja | soundproof-room | `sliding-soundproof-door-replacement` |  | 防音引き戸に交換できる？レール・枠・隙間の確認手順 | 防音ドア, 引き戸, 防音リフォーム | `/ja/soundproof-room/sliding-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `sound-reduction-simulation` |  | 【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証 | 遮音性能, シミュレーション, 配信・実況, 楽器演奏 | `/ja/soundproof-room/sound-reduction-simulation/` | false |
+| ja | soundproof-room | `soundproof-door-replacement-cost` |  | 防音ドアの交換費用はいくら？開き戸・引き戸の価格と工事の内訳 | 防音ドア, 防音リフォーム費用, 見積もり | `/ja/soundproof-room/soundproof-door-replacement-cost/` | false |
+| ja | soundproof-room | `soundproof-door-replacement-diy-or-contractor` |  | 防音ドアの交換は一人でできる？自分でできる作業と業者の選び方 | 防音ドア, DIY防音, 業者選び | `/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/` | false |
+| ja | soundproof-room | `soundproof-door-replacement-home-center` |  | ホームセンターで防音ドアは買える？取り寄せと取付工事の頼み方 | 防音ドア, ホームセンター, 防音リフォーム | `/ja/soundproof-room/soundproof-door-replacement-home-center/` | false |
 | ja | soundproof-room | `soundproof-performance-drum` |  | 自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性 | ドラム防音, 振動対策, 個体伝搬音, 防音工事 | `/ja/soundproof-room/soundproof-performance-drum/` | false |
 | ja | soundproof-room | `soundproof-room-budget-selection-guide` |  | 予算別防音室選び方ガイド｜50万円・100万円・200万円で選ぶ方法 | 防音室, 費用, 予算, 50万円, 100万円, 200万円, 防音室選び | `/ja/soundproof-room/soundproof-room-budget-selection-guide/` | false |
 | ja | soundproof-room | `soundproof-room-demolition-guide` |  | 防音室の解体・処分費用はいくら？DIYのリスクと買取との比較 | 防音室, 解体, 処分, 廃棄, 費用, DIY防音 | `/ja/soundproof-room/soundproof-room-demolition-guide/` | false |

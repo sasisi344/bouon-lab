@@ -18,7 +18,7 @@
   - [日本の防音市場の規模は？防音材約5.7億米ドルの対象と出典](/ja/business/japan-soundproof-market-size/) `市場規模, 防音業界, 配信者経済, テレワーク, シェアリングエコノミー, 副業`
   - [防音市場にESGの波｜省エネ構造・循環素材がもたらす新トレンド](/ja/business/soundproof-market-esg-trend/) `ESG, 省エネ, 循環素材, 防音市場, サステナビリティ`
 
-### ja / creator（28件）
+### ja / creator（31件）
 
   - [【2026完全版】配信者・VTuberのための防音環境完全ガイド｜ワンルームから防音室まで全解説](/ja/creator/streamer-soundproof-room-comprehensive-guide/) `配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定`
   - [【配信部屋のレイアウト学】狭くても「映える」部屋は作れる！カメラ画角と防音室の配置ルール](/ja/creator/streaming-room-layout-guide/) `配信・実況, デスク周り, レイアウト, 防音室, カメラ写り`
@@ -33,10 +33,13 @@
   - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
   - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
   - [ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別](/ja/creator/collab-streaming-soundproof-space/) `配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル`
+  - [マイクのノイズの原因は？ブーン・サー・ガリッの直し方](/ja/creator/microphone-noise-causes/) `マイクノイズ, 配信・実況, 録音環境`
+  - [マイクの反響を抑えるには？声の響きと生活音の聞き分け方](/ja/creator/microphone-echo-background-noise/) `配信・実況, マイク, 反響, 生活音, VRChat`
   - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
   - [休耕地・畑にプレハブで配信部屋は作れる？農地転用・建築基準法と、古民家・地方移住の選択肢](/ja/creator/farmland-prefab-streaming-room-legal/) `配信・実況, 農地転用, プレハブ, オフグリッド, 土地活用, 地方移住, 古民家`
   - [実家暮らし配信者の防音リフォーム交渉｜親に費用を出してもらう判断基準](/ja/creator/family-home-soundproof-reno-negotiation/) `実家暮らし, 家族交渉, 防音リフォーム, 資金計画, 配信環境`
   - [台パンの衝撃吸収・防振対策｜下の階に響く仕組みと2,000円で防ぐ方法](/ja/creator/gaming-floor-impact-noise-fix/) `台パン, 足音対策, 床衝撃音, 防振, 衝撃吸収`
+  - [宅録の防音は何から？歌ってみたの声漏れを確かめる順番](/ja/creator/home-vocal-recording-soundproofing/) `宅録, 歌ってみた, 防音対策, 音漏れ`
   - [同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整](/ja/creator/parenting-streamer-soundproof/) `配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策`
   - [配信のマイクノイズはPC本体が原因？ファン音・反響・外音の切り分けと直し方](/ja/creator/streaming-pc-fan-noise-mic/) `配信・実況, マイクノイズ, PC静音化, 防振対策, 吸音パネル, 音質改善`
   - [配信者の身バレ・親フラ対策｜声・生活音・環境音から特定されないための防音](/ja/creator/female-streamer-privacy-soundproof/) `女性配信者, VTuber, 防犯対策, プライバシー保護, 親フラ, 実家暮らし, 配信環境`
@@ -49,7 +52,7 @@
   - [防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方](/ja/creator/soundproof-booth-cable-management/) `配信者, 防音室, ケーブル整理, 電源タップ, 配線`
   - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
 
-### ja / diy（38件）
+### ja / diy（42件）
 
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
   - [DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理](/ja/diy/diy-soundproofing-tips/) `DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計`
@@ -61,7 +64,9 @@
   - [ベーストラップ自作・設置ガイド｜材料と寸法、配置・測定の手順](/ja/diy/bass-trap-installation-guide/) `ベーストラップ, 低音, 音響補正, 吸音材, 防音室`
   - [マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方](/ja/diy/treadmill-apartment-soundproofing-layering/) `ランニングマシーン, マンション, 振動対策, 苦情回避`
   - [ルームチューニングのやり方｜お金をかける前に置き方と反射を確かめる](/ja/diy/room-tuning-basics/) `ルームチューニング, ルームアコースティック, 音響補正, 低音, 吸音材, DIY防音`
+  - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
+  - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
   - [吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント](/ja/diy/gamer-acoustic-placement/) `吸音材, ルームアコースティック, 配信・実況, DIY防音`
   - [自作防音室の費用内訳｜材料費だけでいくらかかる？](/ja/diy/soundproof-room-diy-cost/) `DIY防音, 費用`
@@ -72,6 +77,7 @@
   - [床の防音マットの選び方｜軽い音に効く種類を、ΔLL表示と厚さで比べる](/ja/diy/floor-soundproof-mat/) `床防音マット, 防音タイルカーペット, 防音賃貸, 床衝撃音, 遮音等級, 原状回復`
   - [床の防音下地は何を敷く？フロアタイル下に効く素材と重ね方](/ja/diy/floor-soundproof-underlay/) `床衝撃音, DIY防音, 防音賃貸, 遮音等級, 原状回復, 足音対策`
   - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
+  - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
   - [電子ドラムの振動対策｜ふにゃふにゃシステムの効果と限界、キックの止め方](/ja/diy/electronic-drum-vibration-fuwafuwa-system/) `電子ドラム, 打楽器, 振動対策, 床衝撃音, 防振`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
@@ -81,6 +87,7 @@
   - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
   - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
   - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
   - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
@@ -192,7 +199,7 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
-### ja / soundproof-room（56件）
+### ja / soundproof-room（62件）
 
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
@@ -202,6 +209,7 @@
   - [カワイ防音室ナサールの価格と選び方｜構造・Dr値・ヤマハとの比較](/ja/soundproof-room/kawai-nasal-soundproof-room-guide/) `カワイ`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
   - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
+  - [ホームセンターで防音ドアは買える？取り寄せと取付工事の頼み方](/ja/soundproof-room/soundproof-door-replacement-home-center/) `防音ドア, ホームセンター, 防音リフォーム`
   - [ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点](/ja/soundproof-room/yamaha-tabisuru-bouon-room/) `ヤマハ, 防音室体験, 移動展示, 防音室選び`
   - [ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？](/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/) `ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室`
   - [ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格](/ja/soundproof-room/yamaha-soundproof-room-price/) `ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値`
@@ -212,6 +220,7 @@
   - [音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道](/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/) `防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠`
   - [個室ブースを自宅に置くなら｜価格の目安と防音の限界、暑さ・設置の注意点](/ja/soundproof-room/home-private-booth-guide/) `個室ブース, ワークブース, テレワーク, 在宅ワーク, Web会議, 防音ブース`
   - [自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性](/ja/soundproof-room/soundproof-performance-drum/) `ドラム防音, 振動対策, 個体伝搬音, 防音工事`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
   - [遮音性能の基準「D値」とは？楽器・用途別の目安](/ja/soundproof-room/bouon-dchiseinou-meyasu/) `遮音性能, D値, 防音賃貸, 楽器可物件, 物件選び`
   - [新築のピアノ室は1階と2階どちら？搬入・床・音の確かめ方](/ja/soundproof-room/new-build-piano-room-floor-selection/) `ピアノ, グランドピアノ, 防音室, 新築, 間取り`
   - [組み立て式防音室おすすめ比較｜用途別（楽器・ゲーム・配信）と価格帯](/ja/soundproof-room/assembly-type-comparison/) `組み立て式, 防音ブース, だんぼっち, OTODASU, GAMEBOX, VOICEBOX`
@@ -224,6 +233,10 @@
   - [島村楽器の防音室はどこで試せる？展示店舗・試奏とS-OTODASU](/ja/soundproof-room/shimamura-music-soundproof-room-guide/) `島村楽器, 防音室, ショールーム`
   - [道路沿いの注文住宅で寝室を静かにするには？窓と部屋の位置](/ja/soundproof-room/roadside-custom-home-bedroom-noise/) `注文住宅, 寝室, 窓, 間取り, 騒音`
   - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
+  - [防音ドアの開き戸に交換できる？既存の枠を使う条件](/ja/soundproof-room/hinged-soundproof-door-replacement/) `防音ドア, 開き戸, 防音リフォーム`
+  - [防音ドアの交換は一人でできる？自分でできる作業と業者の選び方](/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/) `防音ドア, DIY防音, 業者選び`
+  - [防音ドアの交換費用はいくら？開き戸・引き戸の価格と工事の内訳](/ja/soundproof-room/soundproof-door-replacement-cost/) `防音ドア, 防音リフォーム費用, 見積もり`
+  - [防音引き戸に交換できる？レール・枠・隙間の確認手順](/ja/soundproof-room/sliding-soundproof-door-replacement/) `防音ドア, 引き戸, 防音リフォーム`
   - [防音工事の種類と価格比較｜壁・床・開口部、業者の選び方まで](/ja/soundproof-room/construction-types-cost-comparison/) `防音工事, リフォーム, 価格比較, 防音壁`
   - [防音室0.8畳で足りる？0.5〜1.5畳の小型でギター・歌・配信はできるか](/ja/soundproof-room/compact-booth-under-1-5-tatami/) `防音室, 小型防音室, 0.8畳, サイズ選び, ヤマハ`
   - [防音室でWi-Fiが途切れる？配信・オンラインゲームを安定させる接続方法](/ja/soundproof-room/wifi-connection-guide/) `Wi-Fi, 有線LAN, 通信環境, 配信`
@@ -316,7 +329,55 @@
   - [防音室を庭に設置できる？プレハブ・離れの費用と建築確認の注意点](/ja/soundproof-room/outdoor-detached-soundproof-room/) `防音室, プレハブ, 離れ, 建築確認, 固定資産税, ドラム防音`
   - [予算別防音室選び方ガイド｜50万円・100万円・200万円で選ぶ方法](/ja/soundproof-room/soundproof-room-budget-selection-guide/) `防音室, 費用, 予算, 50万円, 100万円, 200万円, 防音室選び`
 
-### ja / 防音賃貸（43件）
+### ja / DIY防音（45件）
+
+  - [2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り](/ja/soundproof-room/soundproof-room-large-size/) `防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ`
+  - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
+  - [DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理](/ja/diy/diy-soundproofing-tips/) `DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計`
+  - [カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策](/ja/diy/karaoke-box-soundproof-performance-guide/) `カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音`
+  - [キーボードの打鍵音対策｜下の階に響く振動を止める順番と静音化](/ja/diy/keyboard-typing-noise-vibration/) `キーボード騒音, 打鍵音, 防振, 床衝撃音, 在宅ワーク, DIY防音`
+  - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
+  - [スーパーの無料段ボールは使えるか？厚さ重視で選ぶ「防音向きの段ボール」と多重貼りテクニック](/ja/diy/free-cardboard-soundproof-tech/) `DIY防音, 防音室, 費用, リサイクル`
+  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
+  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
+  - [ルームチューニングのやり方｜お金をかける前に置き方と反射を確かめる](/ja/diy/room-tuning-basics/) `ルームチューニング, ルームアコースティック, 音響補正, 低音, 吸音材, DIY防音`
+  - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
+  - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
+  - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
+  - [吸音材と防音材の違いは？音漏れ・響きで選ぶ材料と施工の順番](/ja/knowledge/absorption-vs-soundproofing-materials/) `吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い`
+  - [吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント](/ja/diy/gamer-acoustic-placement/) `吸音材, ルームアコースティック, 配信・実況, DIY防音`
+  - [自作防音室の費用内訳｜材料費だけでいくらかかる？](/ja/diy/soundproof-room-diy-cost/) `DIY防音, 費用`
+  - [自宅に防音室がなくても「一人になれる空間」を作る4つの方法｜40〜60代の予算別ガイド](/ja/money/quiet-space-budget-decision-guide/) `防音室, 子育て世代, 趣味の時間, 予算別, DIY防音`
+  - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
+  - [遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる](/ja/diy/sound-insulation-sheet-compare/) `遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸`
+  - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
+  - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
+  - [床の防音下地は何を敷く？フロアタイル下に効く素材と重ね方](/ja/diy/floor-soundproof-underlay/) `床衝撃音, DIY防音, 防音賃貸, 遮音等級, 原状回復, 足音対策`
+  - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
+  - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
+  - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
+  - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
+  - [配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る](/ja/diy/diy-led-acoustic-panels/) `吸音材, LED, 配信・実況, DIY防音, インテリア`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音ドアの交換は一人でできる？自分でできる作業と業者の選び方](/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/) `防音ドア, DIY防音, 業者選び`
+  - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
+  - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
+  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
+  - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
+  - [防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル](/ja/soundproof-room/proofroom-soudmore-manual/) `防音室, 騒音対策, DIY防音, メンテナンス`
+  - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
+  - [防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定](/ja/diy/diy-substitute-materials-daiso-plastic-board/) `DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール`
+  - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
+  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
+
+### ja / 防音賃貸（45件）
 
   - [【2026】地方都市の防音賃貸ガイド｜広島・神戸・札幌・金沢・岡山・熊本・新潟の選び方](/ja/local/regional-city-soundproof-rental-guide/) `防音賃貸, 地方都市, 金沢, 岡山, 熊本, 新潟, 家賃相場`
   - [【2026最新】京都の防音賃貸ガイド｜中心部・伏見・嵐山の相場と選び方](/ja/local/kyoto-soundproof-rental-guide/) `防音賃貸, 京都, 音楽大学, 家賃相場`
@@ -335,7 +396,9 @@
   - [チェロのエンドピンの振動を減らすには？防振マットの選び方と賃貸の注意点](/ja/soundproof-rental/rental-caution-cello/) `チェロ, エンドピン, 防振マット, 床振動, 防音賃貸, 楽器可物件`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
   - [ミュージションの家賃は？6.9万円〜の掲載例と入居審査の流れ](/ja/soundproof-rental/musision-comprehensive-guide/) `ミュージション, 防音賃貸, 24時間演奏, 配信・実況, 評判`
+  - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [音大生の物件探し｜シェアハウスに防音室は置ける？楽器可賃貸・キャンパス別の探し方](/ja/soundproof-rental/music-student-property-search-guide/) `音大生, 防音シェアハウス, 楽器可賃貸, 物件探し, 防音賃貸, 音楽大学`
+  - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [楽器可賃貸の正しい探し方｜通勤1時間以内で相場を見誤らない手順](/ja/soundproof-rental/instrument-allowed-rental-research-method/) `楽器可, 防音賃貸, 物件探し, 通勤時間`
   - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
   - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
@@ -362,50 +425,7 @@
   - [防音賃貸への引っ越し、失敗しない判断基準｜子育て世代の住み替えガイド](/ja/money/quiet-space-relocation-decision-guide/) `防音賃貸, 引っ越し, 子育て世代, 住み替え, 内見チェック`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
 
-### ja / DIY防音（40件）
-
-  - [2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り](/ja/soundproof-room/soundproof-room-large-size/) `防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ`
-  - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
-  - [DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理](/ja/diy/diy-soundproofing-tips/) `DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計`
-  - [カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策](/ja/diy/karaoke-box-soundproof-performance-guide/) `カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音`
-  - [キーボードの打鍵音対策｜下の階に響く振動を止める順番と静音化](/ja/diy/keyboard-typing-noise-vibration/) `キーボード騒音, 打鍵音, 防振, 床衝撃音, 在宅ワーク, DIY防音`
-  - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
-  - [スーパーの無料段ボールは使えるか？厚さ重視で選ぶ「防音向きの段ボール」と多重貼りテクニック](/ja/diy/free-cardboard-soundproof-tech/) `DIY防音, 防音室, 費用, リサイクル`
-  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
-  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
-  - [ルームチューニングのやり方｜お金をかける前に置き方と反射を確かめる](/ja/diy/room-tuning-basics/) `ルームチューニング, ルームアコースティック, 音響補正, 低音, 吸音材, DIY防音`
-  - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
-  - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
-  - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
-  - [吸音材と防音材の違いは？音漏れ・響きで選ぶ材料と施工の順番](/ja/knowledge/absorption-vs-soundproofing-materials/) `吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い`
-  - [吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント](/ja/diy/gamer-acoustic-placement/) `吸音材, ルームアコースティック, 配信・実況, DIY防音`
-  - [自作防音室の費用内訳｜材料費だけでいくらかかる？](/ja/diy/soundproof-room-diy-cost/) `DIY防音, 費用`
-  - [自宅に防音室がなくても「一人になれる空間」を作る4つの方法｜40〜60代の予算別ガイド](/ja/money/quiet-space-budget-decision-guide/) `防音室, 子育て世代, 趣味の時間, 予算別, DIY防音`
-  - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
-  - [遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる](/ja/diy/sound-insulation-sheet-compare/) `遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸`
-  - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
-  - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
-  - [床の防音下地は何を敷く？フロアタイル下に効く素材と重ね方](/ja/diy/floor-soundproof-underlay/) `床衝撃音, DIY防音, 防音賃貸, 遮音等級, 原状回復, 足音対策`
-  - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
-  - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
-  - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
-  - [配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る](/ja/diy/diy-led-acoustic-panels/) `吸音材, LED, 配信・実況, DIY防音, インテリア`
-  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
-  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
-  - [防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル](/ja/soundproof-room/proofroom-soudmore-manual/) `防音室, 騒音対策, DIY防音, メンテナンス`
-  - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
-  - [防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定](/ja/diy/diy-substitute-materials-daiso-plastic-board/) `DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール`
-  - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
-  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
-
-### ja / 配信・実況（29件）
+### ja / 配信・実況（31件）
 
   - [【2026完全版】配信者・VTuberのための防音環境完全ガイド｜ワンルームから防音室まで全解説](/ja/creator/streamer-soundproof-room-comprehensive-guide/) `配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定`
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
@@ -418,6 +438,8 @@
   - [シェア型配信スタジオが急成長｜利用料金の相場と稼働率の最新データ](/ja/business/shared-streaming-studio-growth-pricing-utilization/) `配信・実況, 利用料金, 稼働率`
   - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
   - [ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別](/ja/creator/collab-streaming-soundproof-space/) `配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル`
+  - [マイクのノイズの原因は？ブーン・サー・ガリッの直し方](/ja/creator/microphone-noise-causes/) `マイクノイズ, 配信・実況, 録音環境`
+  - [マイクの反響を抑えるには？声の響きと生活音の聞き分け方](/ja/creator/microphone-echo-background-noise/) `配信・実況, マイク, 反響, 生活音, VRChat`
   - [ミュージションの家賃は？6.9万円〜の掲載例と入居審査の流れ](/ja/soundproof-rental/musision-comprehensive-guide/) `ミュージション, 防音賃貸, 24時間演奏, 配信・実況, 評判`
   - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
   - [休耕地・畑にプレハブで配信部屋は作れる？農地転用・建築基準法と、古民家・地方移住の選択肢](/ja/creator/farmland-prefab-streaming-room-legal/) `配信・実況, 農地転用, プレハブ, オフグリッド, 土地活用, 地方移住, 古民家`
@@ -615,6 +637,18 @@
   - [電子ドラムの振動対策｜ふにゃふにゃシステムの効果と限界、キックの止め方](/ja/diy/electronic-drum-vibration-fuwafuwa-system/) `電子ドラム, 打楽器, 振動対策, 床衝撃音, 防振`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
 
+### ja / 換気（9件）
+
+  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
+  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
+  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
+  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
+  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
+  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
+  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
+
 ### ja / 遮音シート（9件）
 
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
@@ -626,6 +660,30 @@
   - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
   - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
+
+### ja / 賃貸（9件）
+
+  - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
+  - [VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方](/ja/creator/vr-game-footstep-soundproof/) `VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸`
+  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
+  - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
+  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
+  - [配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで](/ja/creator/streamer-noise-complaint-response/) `配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法`
+  - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
+  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
+  - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
+
+### ja / 防音工事（9件）
+
+  - [うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】](/ja/money/soundproof-subsidy-check-guide/) `防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪`
+  - [自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性](/ja/soundproof-room/soundproof-performance-drum/) `ドラム防音, 振動対策, 個体伝搬音, 防音工事`
+  - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
+  - [注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表](/ja/soundproof-room/custom-home-soundproof-room-quote-check/) `注文住宅, 防音室, 防音工事, 見積もり, 遮音性能`
+  - [防音工事の種類と価格比較｜壁・床・開口部、業者の選び方まで](/ja/soundproof-room/construction-types-cost-comparison/) `防音工事, リフォーム, 価格比較, 防音壁`
+  - [防音工事の坪単価相場｜注文住宅で防音室を足す費用と地域差・新築と後付けの差](/ja/money/custom-home-soundproof-price-guide/) `注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築`
+  - [防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用](/ja/soundproof-room/home-theater-soundproof-room/) `防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室`
+  - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
 
 ### ja / 防振（9件）
 
@@ -639,17 +697,6 @@
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
   - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
-### ja / 換気（8件）
-
-  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
-  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
-  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
-  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
-  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
-  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
-  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
-
 ### ja / 防音カーテン（8件）
 
   - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
@@ -661,16 +708,16 @@
   - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
 
-### ja / 防音工事（8件）
+### ja / 防音ドア（8件）
 
-  - [うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】](/ja/money/soundproof-subsidy-check-guide/) `防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪`
-  - [自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性](/ja/soundproof-room/soundproof-performance-drum/) `ドラム防音, 振動対策, 個体伝搬音, 防音工事`
-  - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
-  - [注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表](/ja/soundproof-room/custom-home-soundproof-room-quote-check/) `注文住宅, 防音室, 防音工事, 見積もり, 遮音性能`
-  - [防音工事の種類と価格比較｜壁・床・開口部、業者の選び方まで](/ja/soundproof-room/construction-types-cost-comparison/) `防音工事, リフォーム, 価格比較, 防音壁`
-  - [防音工事の坪単価相場｜注文住宅で防音室を足す費用と地域差・新築と後付けの差](/ja/money/custom-home-soundproof-price-guide/) `注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築`
-  - [防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用](/ja/soundproof-room/home-theater-soundproof-room/) `防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室`
-  - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
+  - [カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策](/ja/diy/karaoke-box-soundproof-performance-guide/) `カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音`
+  - [ホームセンターで防音ドアは買える？取り寄せと取付工事の頼み方](/ja/soundproof-room/soundproof-door-replacement-home-center/) `防音ドア, ホームセンター, 防音リフォーム`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
+  - [防音ドアの開き戸に交換できる？既存の枠を使う条件](/ja/soundproof-room/hinged-soundproof-door-replacement/) `防音ドア, 開き戸, 防音リフォーム`
+  - [防音ドアの交換は一人でできる？自分でできる作業と業者の選び方](/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/) `防音ドア, DIY防音, 業者選び`
+  - [防音ドアの交換費用はいくら？開き戸・引き戸の価格と工事の内訳](/ja/soundproof-room/soundproof-door-replacement-cost/) `防音ドア, 防音リフォーム費用, 見積もり`
+  - [防音引き戸に交換できる？レール・枠・隙間の確認手順](/ja/soundproof-room/sliding-soundproof-door-replacement/) `防音ドア, 引き戸, 防音リフォーム`
+  - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
 
 ### ja / マンション（7件）
 
@@ -722,15 +769,15 @@
   - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
 
-### ja / 賃貸（7件）
+### ja / 生活音（7件）
 
-  - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
-  - [VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方](/ja/creator/vr-game-footstep-soundproof/) `VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸`
+  - [マイクの反響を抑えるには？声の響きと生活音の聞き分け方](/ja/creator/microphone-echo-background-noise/) `配信・実況, マイク, 反響, 生活音, VRChat`
+  - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
   - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
-  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
-  - [配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで](/ja/creator/streamer-noise-complaint-response/) `配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法`
-  - [防音室に火災報知器は要る？付け方・費用と連動型の選び方](/ja/soundproof-room/soundproof-room-fire-alarm/) `防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸`
-  - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
+  - [同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整](/ja/creator/parenting-streamer-soundproof/) `配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策`
+  - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
+  - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
+  - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
 ### ja / 防音室選び（7件）
 
@@ -760,6 +807,15 @@
   - [防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ](/ja/soundproof-room/wind-string-instrument-booth-selection/) `防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
+### ja / 隙間テープ（6件）
+
+  - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
+  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
+  - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
+  - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
+
 ### ja / 振動対策（6件）
 
   - [マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方](/ja/diy/treadmill-apartment-soundproofing-layering/) `ランニングマシーン, マンション, 振動対策, 苦情回避`
@@ -769,14 +825,14 @@
   - [電子ドラムの振動対策｜ふにゃふにゃシステムの効果と限界、キックの止め方](/ja/diy/electronic-drum-vibration-fuwafuwa-system/) `電子ドラム, 打楽器, 振動対策, 床衝撃音, 防振`
   - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
 
-### ja / 生活音（6件）
+### ja / 内窓（6件）
 
-  - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
-  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
-  - [同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整](/ja/creator/parenting-streamer-soundproof/) `配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策`
-  - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
-  - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
-  - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
+  - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
+  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
+  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
 
 ### ja / 物件探し（6件）
 
@@ -786,6 +842,15 @@
   - [防音室付きマンションを買うには？分譲・中古の探し方と内見の確認点](/ja/soundproof-room/buy-home-with-soundproof-room/) `防音室付き物件, 分譲マンション, 中古マンション, 中古戸建て, 物件探し, 楽器演奏, 住宅購入`
   - [防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い](/ja/soundproof-rental/soundproof-rental-brand-comparison/) `防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸`
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
+
+### ja / 防音対策（6件）
+
+  - [ASMR収録の部屋づくり｜外音の消し方と防音ブースの選び方](/ja/creator/asmr-external-noise-elimination/) `ASMR, VTuber, 配信・実況, 外音対策, 防音室, 防音対策`
+  - [ゲーム実況の騒音対策｜打鍵音・マウス音・叫び声・台パンを音の種類で振り分ける](/ja/creator/game-streamer-sound-types/) `配信・実況, ゲーム実況, キーボード騒音, 打鍵音, 防音対策`
+  - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
+  - [宅録の防音は何から？歌ってみたの声漏れを確かめる順番](/ja/creator/home-vocal-recording-soundproofing/) `宅録, 歌ってみた, 防音対策, 音漏れ`
+  - [同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整](/ja/creator/parenting-streamer-soundproof/) `配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策`
+  - [配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ](/ja/creator/streamer-pet-noise-balance/) `配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル`
 
 ### ja / OTODASU（5件）
 
@@ -851,14 +916,6 @@
   - [注文住宅の家づくり相談で防音の要望を伝える方法｜防音室がなくても整理する5項目](/ja/soundproof-room/custom-home-soundproof-consultation-prep/) `注文住宅, 防音室, 家づくり, 相談窓口, 要望整理, 新築`
   - [防音工事の坪単価相場｜注文住宅で防音室を足す費用と地域差・新築と後付けの差](/ja/money/custom-home-soundproof-price-guide/) `注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築`
 
-### ja / 内窓（5件）
-
-  - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
-  - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
-  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-
 ### ja / 防音リノベ（5件）
 
   - [「24時間演奏可」物件で差別化する：プロ奏者・音楽講師を長期入居者に変えるオーナー戦略](/ja/soundproof-rental/owner-renovation-musician-24h-practice-strategy/) `不動産投資, 防音リノベ, 楽器可物件, 音楽講師, 楽器演奏, 24時間演奏可, 長期入居`
@@ -867,13 +924,13 @@
   - [渋谷・新宿エリアのマンションオーナー向け「VTuber・配信特化型」防音リノベ戦略](/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/) `不動産投資, 防音リノベ, VTuber, 配信・実況, 渋谷, 新宿, 空室対策`
   - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
 
-### ja / 防音対策（5件）
+### ja / 防音リフォーム（5件）
 
-  - [ASMR収録の部屋づくり｜外音の消し方と防音ブースの選び方](/ja/creator/asmr-external-noise-elimination/) `ASMR, VTuber, 配信・実況, 外音対策, 防音室, 防音対策`
-  - [ゲーム実況の騒音対策｜打鍵音・マウス音・叫び声・台パンを音の種類で振り分ける](/ja/creator/game-streamer-sound-types/) `配信・実況, ゲーム実況, キーボード騒音, 打鍵音, 防音対策`
-  - [ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
-  - [同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整](/ja/creator/parenting-streamer-soundproof/) `配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策`
-  - [配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ](/ja/creator/streamer-pet-noise-balance/) `配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル`
+  - [ホームセンターで防音ドアは買える？取り寄せと取付工事の頼み方](/ja/soundproof-room/soundproof-door-replacement-home-center/) `防音ドア, ホームセンター, 防音リフォーム`
+  - [実家暮らし配信者の防音リフォーム交渉｜親に費用を出してもらう判断基準](/ja/creator/family-home-soundproof-reno-negotiation/) `実家暮らし, 家族交渉, 防音リフォーム, 資金計画, 配信環境`
+  - [防音ドアの開き戸に交換できる？既存の枠を使う条件](/ja/soundproof-room/hinged-soundproof-door-replacement/) `防音ドア, 開き戸, 防音リフォーム`
+  - [防音リフォーム業者の選び方｜失敗しない相見積もりと契約前チェック](/ja/money/soundproof-contractor-selection-guide/) `防音リフォーム, 業者選び, 相見積もり, 子育て世代, 契約チェック`
+  - [防音引き戸に交換できる？レール・枠・隙間の確認手順](/ja/soundproof-room/sliding-soundproof-door-replacement/) `防音ドア, 引き戸, 防音リフォーム`
 
 ### ja / ASMR（4件）
 
@@ -881,6 +938,13 @@
   - [ASMR収録の部屋づくり｜外音の消し方と防音ブースの選び方](/ja/creator/asmr-external-noise-elimination/) `ASMR, VTuber, 配信・実況, 外音対策, 防音室, 防音対策`
   - [エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方](/ja/creator/aircon-noise-mic/) `マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備`
   - [暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ](/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/) `暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル`
+
+### ja / VRChat（4件）
+
+  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
+  - [VRChatで使える防音マイクはある？mutalk 2の公称値と買う前に確かめること](/ja/creator/vrchat-soundproof-mic/) `VRChat, 防音マイク, mutalk, 声漏れ, ボイスチャット`
+  - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
+  - [マイクの反響を抑えるには？声の響きと生活音の聞き分け方](/ja/creator/microphone-echo-background-noise/) `配信・実況, マイク, 反響, 生活音, VRChat`
 
 ### ja / VTuber（4件）
 
@@ -1006,12 +1070,6 @@
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
   - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
 
-### ja / VRChat（3件）
-
-  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
-  - [VRChatで使える防音マイクはある？mutalk 2の公称値と買う前に確かめること](/ja/creator/vrchat-soundproof-mic/) `VRChat, 防音マイク, mutalk, 声漏れ, ボイスチャット`
-  - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
-
 ### ja / Web会議（3件）
 
   - [個室ブースを自宅に置くなら｜価格の目安と防音の限界、暑さ・設置の注意点](/ja/soundproof-room/home-private-booth-guide/) `個室ブース, ワークブース, テレワーク, 在宅ワーク, Web会議, 防音ブース`
@@ -1047,6 +1105,18 @@
   - [OTODASU IIとDX110の違いは？1畳の広さ・防音性能・価格と選び方](/ja/soundproof-room/otodasu-voice-chat-test/) `OTODASU, ボイスチャット, 深夜配信, 防音室`
   - [VRChatで使える防音マイクはある？mutalk 2の公称値と買う前に確かめること](/ja/creator/vrchat-soundproof-mic/) `VRChat, 防音マイク, mutalk, 声漏れ, ボイスチャット`
   - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
+
+### ja / マイク（3件）
+
+  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
+  - [マイクの反響を抑えるには？声の響きと生活音の聞き分け方](/ja/creator/microphone-echo-background-noise/) `配信・実況, マイク, 反響, 生活音, VRChat`
+  - [配信初心者がカメラより先に直すべき音質｜0円でできる優先順位](/ja/creator/streaming-audio-first-low-budget/) `配信・実況, 音質改善, マイク, 初心者向け, 予算別対策`
+
+### ja / マイクノイズ（3件）
+
+  - [エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方](/ja/creator/aircon-noise-mic/) `マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備`
+  - [マイクのノイズの原因は？ブーン・サー・ガリッの直し方](/ja/creator/microphone-noise-causes/) `マイクノイズ, 配信・実況, 録音環境`
+  - [配信のマイクノイズはPC本体が原因？ファン音・反響・外音の切り分けと直し方](/ja/creator/streaming-pc-fan-noise-mic/) `配信・実況, マイクノイズ, PC静音化, 防振対策, 吸音パネル, 音質改善`
 
 ### ja / マイク設定（3件）
 
@@ -1090,11 +1160,11 @@
   - [D値の嘘と本当｜dBとの違いとカタログ値の落とし穴、防音室選びで失敗しない見方](/ja/knowledge/d-value-truth-and-myths/) `D値, 遮音等級, 遮音性能, 防音室, 技術解説`
   - [壁を厚くしたのに声だけ漏れる｜コインシデンス効果と質量則の限界](/ja/knowledge/coincidence-effect-soundproofing/) `コインシデンス効果, 質量則, 遮音理論, 技術解説`
 
-### ja / 隙間テープ（3件）
+### ja / 見積もり（3件）
 
-  - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
-  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
-  - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
+  - [注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表](/ja/soundproof-room/custom-home-soundproof-room-quote-check/) `注文住宅, 防音室, 防音工事, 見積もり, 遮音性能`
+  - [防音ドアの交換費用はいくら？開き戸・引き戸の価格と工事の内訳](/ja/soundproof-room/soundproof-door-replacement-cost/) `防音ドア, 防音リフォーム費用, 見積もり`
 
 ### ja / 固定資産税（3件）
 
@@ -1180,6 +1250,12 @@
   - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
   - [防音材スペック早見表｜面密度・TL値・D値の対応を一覧で比較できる資料](/ja/knowledge/soundproof-material-spec-chart/) `防音材, 面密度, 透過損失, D値, 質量則, データ集`
 
+### ja / 録音環境（3件）
+
+  - [エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方](/ja/creator/aircon-noise-mic/) `マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備`
+  - [マイクのノイズの原因は？ブーン・サー・ガリッの直し方](/ja/creator/microphone-noise-causes/) `マイクノイズ, 配信・実況, 録音環境`
+  - [暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ](/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/) `暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル`
+
 ### ja / 0.8畳（2件）
 
   - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
@@ -1260,16 +1336,6 @@
   - [防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用](/ja/soundproof-room/home-theater-soundproof-room/) `防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室`
   - [防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較](/ja/money/soundproof-room-price-market/) `費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ`
 
-### ja / マイク（2件）
-
-  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
-  - [配信初心者がカメラより先に直すべき音質｜0円でできる優先順位](/ja/creator/streaming-audio-first-low-budget/) `配信・実況, 音質改善, マイク, 初心者向け, 予算別対策`
-
-### ja / マイクノイズ（2件）
-
-  - [エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方](/ja/creator/aircon-noise-mic/) `マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備`
-  - [配信のマイクノイズはPC本体が原因？ファン音・反響・外音の切り分けと直し方](/ja/creator/streaming-pc-fan-noise-mic/) `配信・実況, マイクノイズ, PC静音化, 防振対策, 吸音パネル, 音質改善`
-
 ### ja / メンタルヘルス（2件）
 
   - [静寂の力：なぜ防音室はメンタルケアに役立つのか](/ja/knowledge/mental-health-benefits-of-silence/) `メンタルヘルス, 集中力, 心理的安全性, 静寂, 脳科学`
@@ -1299,6 +1365,11 @@
 
   - [ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ](/ja/creator/one-room-streaming-soundproof/) `一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信`
   - [防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル](/ja/soundproof-rental/single-living-soundproof-rental-guide/) `防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸`
+
+### ja / 引き戸（2件）
+
+  - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [防音引き戸に交換できる？レール・枠・隙間の確認手順](/ja/soundproof-room/sliding-soundproof-door-replacement/) `防音ドア, 引き戸, 防音リフォーム`
 
 ### ja / 音楽大学（2件）
 
@@ -1330,10 +1401,20 @@
   - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
   - [冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
+### ja / 歌ってみた（2件）
+
+  - [宅録の防音は何から？歌ってみたの声漏れを確かめる順番](/ja/creator/home-vocal-recording-soundproofing/) `宅録, 歌ってみた, 防音対策, 音漏れ`
+  - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
+
 ### ja / 解体（2件）
 
   - [引越しで防音室を移設する費用は？専門業者の選び方と失敗しない手順](/ja/money/soundproof-room-moving/) `防音室, 引越し, 移設, 解体, 専門業者`
   - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
+
+### ja / 開き戸（2件）
+
+  - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [防音ドアの開き戸に交換できる？既存の枠を使う条件](/ja/soundproof-room/hinged-soundproof-door-replacement/) `防音ドア, 開き戸, 防音リフォーム`
 
 ### ja / 楽器OK（2件）
 
@@ -1354,6 +1435,11 @@
 
   - [サックスは賃貸で練習できる？アパートの現実解と防音室選び](/ja/soundproof-rental/saxophone-apartment-practice-guide/) `サックス, 防音賃貸, 管楽器, 楽器可物件, 防音室`
   - [防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ](/ja/soundproof-room/wind-string-instrument-booth-selection/) `防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU`
+
+### ja / 業者選び（2件）
+
+  - [防音ドアの交換は一人でできる？自分でできる作業と業者の選び方](/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/) `防音ドア, DIY防音, 業者選び`
+  - [防音リフォーム業者の選び方｜失敗しない相見積もりと契約前チェック](/ja/money/soundproof-contractor-selection-guide/) `防音リフォーム, 業者選び, 相見積もり, 子育て世代, 契約チェック`
 
 ### ja / 空調設備（2件）
 
@@ -1415,6 +1501,11 @@
   - [VRChatで使える防音マイクはある？mutalk 2の公称値と買う前に確かめること](/ja/creator/vrchat-soundproof-mic/) `VRChat, 防音マイク, mutalk, 声漏れ, ボイスチャット`
   - [VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番](/ja/creator/vrchat-voice-soundproof/) `VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ`
 
+### ja / 窓の防音（2件）
+
+  - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
+  - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
+
 ### ja / 騒音苦情（2件）
 
   - [騒音苦情の手紙の例文｜角を立てない5つの文例と出す前の確認](/ja/soundproof-rental/noise-complaint-letter-template/) `騒音トラブル, 騒音苦情, 管理会社, 賃貸マンション, ペット, 受忍限度`
@@ -1424,6 +1515,11 @@
 
   - [上の階の足音がドスドスうるさい｜なぜ響くのか、自分でできる対策と管理会社への伝え方](/ja/soundproof-rental/upstairs-footsteps-noise/) `足音, 床衝撃音, 騒音トラブル, 管理会社, 睡眠`
   - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
+
+### ja / 宅録（2件）
+
+  - [宅録の防音は何から？歌ってみたの声漏れを確かめる順番](/ja/creator/home-vocal-recording-soundproofing/) `宅録, 歌ってみた, 防音対策, 音漏れ`
+  - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
 
 ### ja / 聴覚過敏（2件）
 
@@ -1460,11 +1556,6 @@
   - [音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道](/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/) `防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠`
   - [注文住宅の書斎を防音するには？Web会議の声と家族の生活音](/ja/soundproof-room/custom-home-study-soundproofing/) `注文住宅, 書斎, 在宅ワーク, 間取り, 防音`
 
-### ja / 防音ドア（2件）
-
-  - [カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策](/ja/diy/karaoke-box-soundproof-performance-guide/) `カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音`
-  - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
-
 ### ja / 防音パネル（2件）
 
   - [データセンターは本当に静か？発電機・空調の騒音対策を「屋外」と「室内」に分けて解説](/ja/business/datacenter-soundproof-technology-facts/) `BtoB, データセンター, 防音パネル, 吸音材, 法人提案`
@@ -1474,11 +1565,6 @@
 
   - [鉄筋コンクリートの防音賃貸なら静か？RC・SRC・鉄骨・木造の音の違い](/ja/soundproof-rental/structure-rc-src-wood-soundproof-rental/) `防音賃貸, 防音マンション, 遮音性能, D値, 木造アパート`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
-
-### ja / 防音リフォーム（2件）
-
-  - [実家暮らし配信者の防音リフォーム交渉｜親に費用を出してもらう判断基準](/ja/creator/family-home-soundproof-reno-negotiation/) `実家暮らし, 家族交渉, 防音リフォーム, 資金計画, 配信環境`
-  - [防音リフォーム業者の選び方｜失敗しない相見積もりと契約前チェック](/ja/money/soundproof-contractor-selection-guide/) `防音リフォーム, 業者選び, 相見積もり, 子育て世代, 契約チェック`
 
 ### ja / 防音材（2件）
 
@@ -1504,9 +1590,4 @@
 
   - [鉄筋コンクリートの防音賃貸なら静か？RC・SRC・鉄骨・木造の音の違い](/ja/soundproof-rental/structure-rc-src-wood-soundproof-rental/) `防音賃貸, 防音マンション, 遮音性能, D値, 木造アパート`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
-
-### ja / 録音環境（2件）
-
-  - [エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方](/ja/creator/aircon-noise-mic/) `マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備`
-  - [暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ](/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/) `暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル`
 
