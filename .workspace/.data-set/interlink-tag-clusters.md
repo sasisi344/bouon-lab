@@ -49,7 +49,7 @@
   - [防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方](/ja/creator/soundproof-booth-cable-management/) `配信者, 防音室, ケーブル整理, 電源タップ, 配線`
   - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
 
-### ja / diy（36件）
+### ja / diy（38件）
 
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
   - [DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理](/ja/diy/diy-soundproofing-tips/) `DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計`
@@ -76,8 +76,10 @@
   - [電子ドラムの振動対策｜ふにゃふにゃシステムの効果と限界、キックの止め方](/ja/diy/electronic-drum-vibration-fuwafuwa-system/) `電子ドラム, 打楽器, 振動対策, 床衝撃音, 防振`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
   - [配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る](/ja/diy/diy-led-acoustic-panels/) `吸音材, LED, 配信・実況, DIY防音, インテリア`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
   - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
@@ -358,7 +360,7 @@
   - [防音賃貸への引っ越し、失敗しない判断基準｜子育て世代の住み替えガイド](/ja/money/quiet-space-relocation-decision-guide/) `防音賃貸, 引っ越し, 子育て世代, 住み替え, 内見チェック`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
 
-### ja / DIY防音（38件）
+### ja / DIY防音（40件）
 
   - [2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り](/ja/soundproof-room/soundproof-room-large-size/) `防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ`
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
@@ -387,8 +389,10 @@
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
   - [配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る](/ja/diy/diy-led-acoustic-panels/) `吸音材, LED, 配信・実況, DIY防音, インテリア`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
   - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
@@ -431,7 +435,7 @@
   - [防音室なしで配信を始める｜スマホ1台から収益化につなげる若年層のロードマップ](/ja/creator/young-streamer-smartphone-monetization-roadmap/) `配信・実況, 若年層, 収益化, スマホ配信, 防音室`
   - [防音室は経費にできる？減価償却・耐用年数と配信者の家事按分](/ja/money/streamer-tax-strategy/) `確定申告, 節税, 減価償却, 個人事業主, 青色申告, 配信・実況`
 
-### ja / 騒音対策（18件）
+### ja / 騒音対策（20件）
 
   - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
   - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
@@ -445,8 +449,10 @@
   - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
   - [配信者向け賃貸の選び方｜静かに配信できる部屋・回線・電源の内見チェックリスト](/ja/creator/streamer-rental-selection-guide/) `配信・実況, 防音賃貸, 騒音対策, ネット回線`
   - [配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ](/ja/creator/streamer-pet-noise-balance/) `配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
   - [防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル](/ja/soundproof-room/proofroom-soudmore-manual/) `防音室, 騒音対策, DIY防音, メンテナンス`
@@ -471,7 +477,7 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
-### ja / 遮音性能（14件）
+### ja / 遮音性能（16件）
 
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
@@ -481,8 +487,10 @@
   - [遮音性能の基準「D値」とは？楽器・用途別の目安](/ja/soundproof-room/bouon-dchiseinou-meyasu/) `遮音性能, D値, 防音賃貸, 楽器可物件, 物件選び`
   - [注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表](/ja/soundproof-room/custom-home-soundproof-room-quote-check/) `注文住宅, 防音室, 防音工事, 見積もり, 遮音性能`
   - [鉄筋コンクリートの防音賃貸なら静か？RC・SRC・鉄骨・木造の音の違い](/ja/soundproof-rental/structure-rc-src-wood-soundproof-rental/) `防音賃貸, 防音マンション, 遮音性能, D値, 木造アパート`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比](/ja/diy/diy-soundproof-room-failures-solutions/) `DIY防音, 遮音, 吸音, 遮音性能, 失敗談`
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
@@ -636,6 +644,17 @@
   - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
   - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
 
+### ja / 防音カーテン（8件）
+
+  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
+  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [聴覚過敏・ミソフォニアで家の音がつらい人へ｜遮音・マスキング・住まい選びの環境調整ガイド](/ja/knowledge/sound-sensitivity-misophonia-environment-guide/) `聴覚過敏, ミソフォニア, HSP, 環境調整, 防音カーテン`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+
 ### ja / 防音工事（8件）
 
   - [うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】](/ja/money/soundproof-subsidy-check-guide/) `防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪`
@@ -656,6 +675,16 @@
   - [マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方](/ja/diy/treadmill-apartment-soundproofing-layering/) `ランニングマシーン, マンション, 振動対策, 苦情回避`
   - [床の防音等級はL-45で足りる？L値・ΔLL表示の読み方と自宅の確かめ方](/ja/knowledge/floor-soundproof-rating/) `遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション`
   - [電子ピアノの打鍵音対策｜ヘッドホンでも下の階に響く振動とペダル音の止め方](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
+
+### ja / 隙間対策（7件）
+
+  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
+  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
 
 ### ja / 原状回復（7件）
 
@@ -742,15 +771,6 @@
   - [防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い](/ja/soundproof-rental/soundproof-rental-brand-comparison/) `防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸`
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
 
-### ja / 防音カーテン（6件）
-
-  - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
-  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [聴覚過敏・ミソフォニアで家の音がつらい人へ｜遮音・マスキング・住まい選びの環境調整ガイド](/ja/knowledge/sound-sensitivity-misophonia-environment-guide/) `聴覚過敏, ミソフォニア, HSP, 環境調整, 防音カーテン`
-  - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-
 ### ja / 防音室選び（6件）
 
   - [HSP・音過敏のための防音室の選び方｜D-40を目安にした遮音性能・換気・素材の確認ポイント](/ja/soundproof-room/hsp-soundproof-room-guide/) `HSP, 音過敏, 防音室選び, 感覚過敏, 防音室`
@@ -800,14 +820,6 @@
   - [配信のマイクノイズはPC本体が原因？ファン音・反響・外音の切り分けと直し方](/ja/creator/streaming-pc-fan-noise-mic/) `配信・実況, マイクノイズ, PC静音化, 防振対策, 吸音パネル, 音質改善`
   - [配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ](/ja/creator/streamer-pet-noise-balance/) `配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル`
 
-### ja / 隙間対策（5件）
-
-  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
-  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
-
 ### ja / 在宅ワーク（5件）
 
   - [キーボードの打鍵音対策｜下の階に響く振動を止める順番と静音化](/ja/diy/keyboard-typing-noise-vibration/) `キーボード騒音, 打鍵音, 防振, 床衝撃音, 在宅ワーク, DIY防音`
@@ -837,7 +849,7 @@
   - [窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果](/ja/diy/diy-internal-window-road-noise-reduction/) `内窓, DIY防音, 補助金, インプラス`
   - [内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方](/ja/soundproof-room/shanon-vs-bouon-window/) `内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
-  - [防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
+  - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
 
 ### ja / 防音リノベ（5件）
@@ -1009,6 +1021,12 @@
   - [2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り](/ja/soundproof-room/soundproof-room-large-size/) `防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ`
   - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
   - [新築のピアノ室は1階と2階どちら？搬入・床・音の確かめ方](/ja/soundproof-room/new-build-piano-room-floor-selection/) `ピアノ, グランドピアノ, 防音室, 新築, 間取り`
+
+### ja / ニトリ（3件）
+
+  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+  - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
+  - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
 
 ### ja / ペット（3件）
 
@@ -1197,11 +1215,6 @@
 
   - [自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性](/ja/soundproof-room/soundproof-performance-drum/) `ドラム防音, 振動対策, 個体伝搬音, 防音工事`
   - [防音室を庭に設置できる？プレハブ・離れの費用と建築確認の注意点](/ja/soundproof-room/outdoor-detached-soundproof-room/) `防音室, プレハブ, 離れ, 建築確認, 固定資産税, ドラム防音`
-
-### ja / ニトリ（2件）
-
-  - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-  - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
 
 ### ja / ノイズ対策（2件）
 

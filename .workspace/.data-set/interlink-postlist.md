@@ -73,13 +73,15 @@
 | ja | diy | `sound-insulation-sheet-compare` |  | 遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる | 遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-compare/` | false |
 | ja | diy | `sound-insulation-sheet-effect` |  | 遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因 | 遮音シート, DIY防音, 質量則, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-effect/` | false |
 | ja | diy | `sound-insulation-sheet-wall-install` |  | 遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順 | 遮音シート, DIY防音, 防音賃貸, 原状回復 | `/ja/diy/sound-insulation-sheet-wall-install/` | false |
-| ja | diy | `soundproof-curtain-effect` |  | 防音カーテンの効果はどのくらい？効く音・効かない音と買う前の確かめ方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-effect/` | false |
+| ja | diy | `soundproof-curtain-effect` |  | 防音カーテンの効果はある？効く音・効かない音と効果を出す付け方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-effect/` | false |
 | ja | diy | `soundproof-curtain-not-working` |  | 防音カーテンは意味ない？効果がない原因と買う前の確かめ方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-not-working/` | false |
 | ja | diy | `soundproof-curtain-recommend` |  | 防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較 | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-recommend/` | false |
+| ja | diy | `soundproof-curtain-store` |  | 防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方 | 防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/soundproof-curtain-store/` | false |
 | ja | diy | `soundproof-room-diy-cost` |  | 自作防音室の費用内訳｜材料費だけでいくらかかる？ | DIY防音, 費用 | `/ja/diy/soundproof-room-diy-cost/` | false |
 | ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
 | ja | diy | `treadmill-apartment-soundproofing-layering` |  | マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方 | ランニングマシーン, マンション, 振動対策, 苦情回避 | `/ja/diy/treadmill-apartment-soundproofing-layering/` | false |
+| ja | diy | `what-is-soundproof-curtain` |  | 防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/what-is-soundproof-curtain/` | false |
 | ja | diy | `wooden-apartment-soundproof-guide` |  | 木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策 | 木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置 | `/ja/diy/wooden-apartment-soundproof-guide/` | false |
 | ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と防音材の違いは？音漏れ・響きで選ぶ材料と施工の順番 | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
 | ja | knowledge | `biophilic-acoustics` |  | 苔の吸音効果はどのくらい？研究データで見る防音との違いと壁への取り入れ方 | 吸音材, 苔, 吸音パネル, インテリア, メンタルヘルス | `/ja/knowledge/biophilic-acoustics/` | false |
