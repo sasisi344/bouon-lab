@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="780" viewBox="0 0 1080 780" role="img" aria-label="1.5畳・Dr-35の床面の内寸比較">
+  <rect width="1080" height="780" fill="#17120e"/>
+  <g font-family="'BIZ UDPGothic','Yu Gothic','Meiryo',sans-serif" fill="#f7efe5">
+    <text x="52" y="80" fill="#d4af37" font-size="31">1.5畳・Dr-35</text>
+    <text x="52" y="147" font-size="52" font-weight="bold">床面の内寸を上から比べる</text>
+    <rect x="52" y="185" width="470" height="515" rx="18" fill="#241c15"/>
+    <rect x="558" y="185" width="470" height="515" rx="18" fill="#241c15"/>
+    <text x="287" y="231" text-anchor="middle" font-size="31" font-weight="bold">ヤマハ セフィーネNS</text>
+    <text x="793" y="231" text-anchor="middle" font-size="31" font-weight="bold">カワイ ナサール ライト</text>
+    <text x="287" y="266" text-anchor="middle" fill="#d9c7b6" font-size="25">標準壁</text>
+    <text x="793" y="266" text-anchor="middle" fill="#d9c7b6" font-size="25">標準高さ</text>
+    <rect x="154.5" y="282" width="265" height="353.2" fill="#514226" stroke="#d4af37" stroke-width="3"/>
+    <rect x="666.8" y="294.8" width="252.4" height="340.4" fill="#413729" stroke="#f4c986" stroke-width="3"/>
+    <text x="287" y="677" text-anchor="middle" font-size="31" font-weight="bold">1,325 × 1,766 mm</text>
+    <text x="793" y="677" text-anchor="middle" font-size="31" font-weight="bold">1,262 × 1,702 mm</text>
+    <text x="52" y="747" fill="#d9c7b6" font-size="26">幅 × 奥行。同じ縮尺で表示。出典は本文のメーカー公表仕様。</text>
+  </g>
+</svg>
