@@ -148,8 +148,8 @@
 | ja | money | `soundproof-room-loan-guide` |  | 防音室ローン・分割払い完全ガイド2026｜月々いくら？審査・無金利・節税を解説 | ローン, 分割払い, 費用, 減価償却, 節税, クラウドファンディング | `/ja/money/soundproof-room-loan-guide/` | false |
 | ja | money | `soundproof-room-moving` |  | 引越しで防音室を移設する費用は？専門業者の選び方と失敗しない手順 | 防音室, 引越し, 移設, 解体, 専門業者 | `/ja/money/soundproof-room-moving/` | false |
 | ja | money | `soundproof-room-price-market` |  | 防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較 | 費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ | `/ja/money/soundproof-room-price-market/` | false |
-| ja | money | `soundproof-room-rental-cost` |  | 防音室レンタルの初期費用と月額相場｜2026年最新・購入との損益分岐点 | 防音室, レンタル, 初期費用, 相場 | `/ja/money/soundproof-room-rental-cost/` | false |
-| ja | money | `soundproof-room-rental-lease` |  | 防音室はレンタル・リース可能？個人と法人の「一番賢い借り方」と料金比較 | 防音室, レンタル, リース, 経費 | `/ja/money/soundproof-room-rental-lease/` | false |
+| ja | money | `soundproof-room-rental-cost` |  | ヤマハ音レントの防音室はいくら？月額・初期費用・返却費用 | 防音室, レンタル, 初期費用, 相場 | `/ja/money/soundproof-room-rental-cost/` | false |
+| ja | money | `soundproof-room-rental-lease` |  | 防音室は購入・レンタル・リースのどれが得？使う期間と総額で比較 | 防音室, レンタル, リース, 経費 | `/ja/money/soundproof-room-rental-lease/` | false |
 | ja | money | `soundproof-subsidy-check-guide` |  | うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】 | 防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪 | `/ja/money/soundproof-subsidy-check-guide/` | false |
 | ja | money | `soundproof-subsidy-news-2025` |  | 防音室の補助金2026年最新版｜二重窓リノベで最大100万円を受け取る方法 | 補助金, 節税 | `/ja/money/soundproof-subsidy-news-2025/` | false |
 | ja | money | `streamer-tax-strategy` |  | 防音室は経費にできる？減価償却・耐用年数と配信者の家事按分 | 確定申告, 節税, 減価償却, 個人事業主, 青色申告, 配信・実況 | `/ja/money/streamer-tax-strategy/` | false |
@@ -253,14 +253,17 @@
 | ja | soundproof-room | `soundproof-room-demolition-guide` |  | 防音室の解体・処分費用はいくら？DIYのリスクと買取との比較 | 防音室, 解体, 処分, 廃棄, 費用, DIY防音 | `/ja/soundproof-room/soundproof-room-demolition-guide/` | false |
 | ja | soundproof-room | `soundproof-room-fire-alarm` |  | 防音室に火災報知器は要る？付け方・費用と連動型の選び方 | 防音室, 火災報知器, 住宅用火災警報器, 連動型, 消防法, 賃貸 | `/ja/soundproof-room/soundproof-room-fire-alarm/` | false |
 | ja | soundproof-room | `soundproof-room-large-size` |  | 2畳以上の広々防音室ガイド｜グランドピアノ・声楽・プロ仕様の空間作り | 防音室, 2畳, 3畳, グランドピアノ, DIY防音, 自宅スタジオ | `/ja/soundproof-room/soundproof-room-large-size/` | false |
+| ja | soundproof-room | `soundproof-room-maintenance` |  | ユニット防音室のメンテナンスは何をする？換気扇・ドア・結露の確認 | 防音室, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-maintenance/` | false |
 | ja | soundproof-room | `soundproof-room-oxygen-co2` |  | 防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意 | 防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター | `/ja/soundproof-room/soundproof-room-oxygen-co2/` | false |
 | ja | soundproof-room | `soundproof-room-pollen-protection` |  | 防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法 | 花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス | `/ja/soundproof-room/soundproof-room-pollen-protection/` | false |
+| ja | soundproof-room | `soundproof-room-relocation` |  | ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順 | 防音室, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-relocation/` | false |
 | ja | soundproof-room | `soundproof-room-size` |  | ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法 | 防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-size/` | false |
 | ja | soundproof-room | `soundproof-room-ventilation-fan` |  | 防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？ | 防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード | `/ja/soundproof-room/soundproof-room-ventilation-fan/` | false |
 | ja | soundproof-room | `unit-soundproof-room-guide` |  | ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方 | ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ | `/ja/soundproof-room/unit-soundproof-room-guide/` | false |
 | ja | soundproof-room | `violin-soundproof-room-size` |  | バイオリンの防音室は何畳必要？弓を振れる内寸の測り方 | バイオリン, 防音室, 弦楽器 | `/ja/soundproof-room/violin-soundproof-room-size/` | false |
 | ja | soundproof-room | `wifi-connection-guide` |  | 防音室でWi-Fiが途切れる？配信・オンラインゲームを安定させる接続方法 | Wi-Fi, 有線LAN, 通信環境, 配信 | `/ja/soundproof-room/wifi-connection-guide/` | false |
 | ja | soundproof-room | `wind-string-instrument-booth-selection` |  | 防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ | 防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU | `/ja/soundproof-room/wind-string-instrument-booth-selection/` | false |
+| ja | soundproof-room | `yamaha-kawai-showroom` |  | ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認 | 防音室, ヤマハ, カワイ | `/ja/soundproof-room/yamaha-kawai-showroom/` | false |
 | ja | soundproof-room | `yamaha-kawai-soundproof-room-musician` |  | 楽器練習に防音室を選ぶなら？ヤマハとカワイの演奏者事例 | 楽器練習, アビテックス, ナサール, ユニット型防音室 | `/ja/soundproof-room/yamaha-kawai-soundproof-room-musician/` | false |
 | ja | soundproof-room | `yamaha-soundproof-room-price` |  | ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格 | ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値 | `/ja/soundproof-room/yamaha-soundproof-room-price/` | false |
 | ja | soundproof-room | `yamaha-tabisuru-bouon-room` |  | ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点 | ヤマハ, 防音室体験, 移動展示, 防音室選び | `/ja/soundproof-room/yamaha-tabisuru-bouon-room/` | false |

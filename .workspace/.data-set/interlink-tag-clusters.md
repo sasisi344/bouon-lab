@@ -155,6 +155,7 @@
   - [うちの家は対象？防音工事の補助金エリアの調べ方【空港・基地・道路／東京・大阪の例つき】](/ja/money/soundproof-subsidy-check-guide/) `防音工事, 補助金, 対象エリア, 空港, 自衛隊, 幹線道路, 東京・大阪`
   - [ピアノと住宅ローン｜防音室・ピアノ室は組み込める、ピアノ本体は別が基本](/ja/money/piano-soundproof-mortgage-tax-guide/) `住宅ローン, ピアノ室, 注文住宅, 資金計画, 固定資産税, 家づくり`
   - [ヤマハ・カワイの中古防音室はいくら？搬入と組立までの価格の見方](/ja/money/yamaha-kawai-used-soundproof-room/) `中古防音室, アビテックス, ナサール, 防音室の費用`
+  - [ヤマハ音レントの防音室はいくら？月額・初期費用・返却費用](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
   - [引越しで防音室を移設する費用は？専門業者の選び方と失敗しない手順](/ja/money/soundproof-room-moving/) `防音室, 引越し, 移設, 解体, 専門業者`
   - [自宅に防音室がなくても「一人になれる空間」を作る4つの方法｜40〜60代の予算別ガイド](/ja/money/quiet-space-budget-decision-guide/) `防音室, 子育て世代, 趣味の時間, 予算別, DIY防音`
   - [中古防音室は予算10万円で何が買える？セフィーネより『だんぼっち・OTODASU』を探すべき理由](/ja/money/used-soundproof-room-buying-guide/) `中古防音室, 費用, 予算10万円, だんぼっち, OTODASU, ヤマハ`
@@ -163,11 +164,10 @@
   - [防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較](/ja/money/soundproof-room-price-market/) `費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ`
   - [防音室の買取で損しない方法｜買取できない条件・査定を下げない準備・個人売買の注意点【2026年版】](/ja/money/soundproof-room-buyback-guide/) `防音室, 買取, 売却, 高く売る, 費用`
   - [防音室の補助金2026年最新版｜二重窓リノベで最大100万円を受け取る方法](/ja/money/soundproof-subsidy-news-2025/) `補助金, 節税`
-  - [防音室はレンタル・リース可能？個人と法人の「一番賢い借り方」と料金比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は経費にできる？減価償却・耐用年数と配信者の家事按分](/ja/money/streamer-tax-strategy/) `確定申告, 節税, 減価償却, 個人事業主, 青色申告, 配信・実況`
+  - [防音室は購入・レンタル・リースのどれが得？使う期間と総額で比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は買う？借りる？売る？予算・期間で選ぶ入口ガイド｜中古・レンタル・買取](/ja/money/soundproof-room-buy-rent-sell-guide/) `防音室, 中古防音室, レンタル, 買取, 費用`
   - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
-  - [防音室レンタルの初期費用と月額相場｜2026年最新・購入との損益分岐点](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
   - [防音室ローン・分割払い完全ガイド2026｜月々いくら？審査・無金利・節税を解説](/ja/money/soundproof-room-loan-guide/) `ローン, 分割払い, 費用, 減価償却, 節税, クラウドファンディング`
   - [防音賃貸への引っ越し、失敗しない判断基準｜子育て世代の住み替えガイド](/ja/money/quiet-space-relocation-decision-guide/) `防音賃貸, 引っ越し, 子育て世代, 住み替え, 内見チェック`
 
@@ -214,7 +214,7 @@
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
-### ja / soundproof-room（70件）
+### ja / soundproof-room（73件）
 
   - [【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証](/ja/soundproof-room/sound-reduction-simulation/) `遮音性能, シミュレーション, 配信・実況, 楽器演奏`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
@@ -231,11 +231,14 @@
   - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
   - [フルートの防音室は何畳？右側の余白で選ぶ0.8畳と1.2畳](/ja/soundproof-room/flute-soundproof-room-width/) `フルート, 防音室, 管楽器`
   - [ホームセンターで防音ドアは買える？取り寄せと取付工事の頼み方](/ja/soundproof-room/soundproof-door-replacement-home-center/) `防音ドア, ホームセンター, 防音リフォーム`
+  - [ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認](/ja/soundproof-room/yamaha-kawai-showroom/) `防音室, ヤマハ, カワイ`
   - [ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点](/ja/soundproof-room/yamaha-tabisuru-bouon-room/) `ヤマハ, 防音室体験, 移動展示, 防音室選び`
   - [ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？](/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/) `ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室`
   - [ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格](/ja/soundproof-room/yamaha-soundproof-room-price/) `ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値`
   - [ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方](/ja/soundproof-room/unit-soundproof-room-guide/) `ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ`
   - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
+  - [ユニット防音室のメンテナンスは何をする？換気扇・ドア・結露の確認](/ja/soundproof-room/soundproof-room-maintenance/) `防音室, ヤマハ, カワイ`
+  - [ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順](/ja/soundproof-room/soundproof-room-relocation/) `防音室, ヤマハ, カワイ`
   - [ワンタッチ防音壁の評判は？口コミと自分の部屋で効く条件](/ja/soundproof-room/onetouch-soundproof-wall-review/) `ワンタッチ防音壁, 防音パネル, 賃貸DIY, 反響軽減, 口コミ`
   - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
   - [音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道](/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/) `防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠`
@@ -289,7 +292,7 @@
 
 ## タグ別クラスタ（2件以上のタグのみ）
 
-### ja / 防音室（66件）
+### ja / 防音室（69件）
 
   - [【2026年最新】防音賃貸の家賃相場とトレンド｜需要30倍の衝撃と狙い目エリア](/ja/soundproof-rental/bouonrental-market-research2025/) `防音賃貸, 市場トレンド, 家賃相場, 防音室, 市場分析`
   - [【配信部屋のレイアウト学】狭くても「映える」部屋は作れる！カメラ画角と防音室の配置ルール](/ja/creator/streaming-room-layout-guide/) `配信・実況, デスク周り, レイアウト, 防音室, カメラ写り`
@@ -315,7 +318,11 @@
   - [フルートの防音室は何畳？右側の余白で選ぶ0.8畳と1.2畳](/ja/soundproof-room/flute-soundproof-room-width/) `フルート, 防音室, 管楽器`
   - [ベーストラップ自作・設置ガイド｜材料と寸法、配置・測定の手順](/ja/diy/bass-trap-installation-guide/) `ベーストラップ, 低音, 音響補正, 吸音材, 防音室`
   - [ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別](/ja/creator/collab-streaming-soundproof-space/) `配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル`
+  - [ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認](/ja/soundproof-room/yamaha-kawai-showroom/) `防音室, ヤマハ, カワイ`
+  - [ヤマハ音レントの防音室はいくら？月額・初期費用・返却費用](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
   - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
+  - [ユニット防音室のメンテナンスは何をする？換気扇・ドア・結露の確認](/ja/soundproof-room/soundproof-room-maintenance/) `防音室, ヤマハ, カワイ`
+  - [ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順](/ja/soundproof-room/soundproof-room-relocation/) `防音室, ヤマハ, カワイ`
   - [暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ](/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/) `暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル`
   - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
   - [引越しで防音室を移設する費用は？専門業者の選び方と失敗しない手順](/ja/money/soundproof-room-moving/) `防音室, 引越し, 移設, 解体, 専門業者`
@@ -349,12 +356,11 @@
   - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
   - [防音室の買取で損しない方法｜買取できない条件・査定を下げない準備・個人売買の注意点【2026年版】](/ja/money/soundproof-room-buyback-guide/) `防音室, 買取, 売却, 高く売る, 費用`
-  - [防音室はレンタル・リース可能？個人と法人の「一番賢い借り方」と料金比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
+  - [防音室は購入・レンタル・リースのどれが得？使う期間と総額で比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
   - [防音室は買う？借りる？売る？予算・期間で選ぶ入口ガイド｜中古・レンタル・買取](/ja/money/soundproof-room-buy-rent-sell-guide/) `防音室, 中古防音室, レンタル, 買取, 費用`
   - [防音室リフォームの費用相場｜6畳・8畳・10畳の総額とユニットとの分かれ目](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
-  - [防音室レンタルの初期費用と月額相場｜2026年最新・購入との損益分岐点](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
   - [防音室を庭に設置できる？プレハブ・離れの費用と建築確認の注意点](/ja/soundproof-room/outdoor-detached-soundproof-room/) `防音室, プレハブ, 離れ, 建築確認, 固定資産税, ドラム防音`
   - [予算別防音室選び方ガイド｜50万円・100万円・200万円で選ぶ方法](/ja/soundproof-room/soundproof-room-budget-selection-guide/) `防音室, 費用, 予算, 50万円, 100万円, 200万円, 防音室選び`
 
@@ -540,6 +546,26 @@
   - [騒音苦情は管理会社に名乗っても相手には匿名にできる？伝え方と文例](/ja/soundproof-rental/noise-complaint-keep-identity-private/) `騒音トラブル, 騒音苦情`
   - [騒音苦情への正しい対応｜解決事例と判例から学ぶ受忍限度の境界線](/ja/knowledge/noise-complaint-legal-precedent-manual/) `騒音トラブル, 受忍限度, 判例, 解決事例`
 
+### ja / ヤマハ（17件）
+
+  - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
+  - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
+  - [マンションに防音室を置ける？床の耐荷重の確かめ方と、500kg級・だんぼっちの荷重分散](/ja/soundproof-rental/apartment-weight-limit-500kg/) `耐荷重, 床荷重計算, マンション, ヤマハ, 防音室導入, 木造戸建て`
+  - [ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認](/ja/soundproof-room/yamaha-kawai-showroom/) `防音室, ヤマハ, カワイ`
+  - [ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点](/ja/soundproof-room/yamaha-tabisuru-bouon-room/) `ヤマハ, 防音室体験, 移動展示, 防音室選び`
+  - [ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？](/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/) `ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室`
+  - [ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格](/ja/soundproof-room/yamaha-soundproof-room-price/) `ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値`
+  - [ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方](/ja/soundproof-room/unit-soundproof-room-guide/) `ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ`
+  - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
+  - [ユニット防音室のメンテナンスは何をする？換気扇・ドア・結露の確認](/ja/soundproof-room/soundproof-room-maintenance/) `防音室, ヤマハ, カワイ`
+  - [ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順](/ja/soundproof-room/soundproof-room-relocation/) `防音室, ヤマハ, カワイ`
+  - [中古防音室は予算10万円で何が買える？セフィーネより『だんぼっち・OTODASU』を探すべき理由](/ja/money/used-soundproof-room-buying-guide/) `中古防音室, 費用, 予算10万円, だんぼっち, OTODASU, ヤマハ`
+  - [防音室0.8畳で足りる？0.5〜1.5畳の小型でギター・歌・配信はできるか](/ja/soundproof-room/compact-booth-under-1-5-tatami/) `防音室, 小型防音室, 0.8畳, サイズ選び, ヤマハ`
+  - [防音室とは？仕組み・種類・価格帯と用途別のおすすめ比較](/ja/soundproof-room/bouon-osusume-hikaku/) `防音室, 防音室選び, ヤマハ, カワイ, 費用, 配信・実況`
+  - [防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較](/ja/money/soundproof-room-price-market/) `費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ`
+  - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
+  - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
+
 ### ja / 家賃相場（16件）
 
   - [【2026】地方都市の防音賃貸ガイド｜広島・神戸・札幌・金沢・岡山・熊本・新潟の選び方](/ja/local/regional-city-soundproof-rental-guide/) `防音賃貸, 地方都市, 金沢, 岡山, 熊本, 新潟, 家賃相場`
@@ -578,18 +604,17 @@
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
   - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
 
-### ja / ヤマハ（14件）
+### ja / カワイ（13件）
 
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
+  - [カワイ防音室ナサールの価格と選び方｜構造・Dr値・ヤマハとの比較](/ja/soundproof-room/kawai-nasal-soundproof-room-guide/) `カワイ`
   - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
-  - [マンションに防音室を置ける？床の耐荷重の確かめ方と、500kg級・だんぼっちの荷重分散](/ja/soundproof-rental/apartment-weight-limit-500kg/) `耐荷重, 床荷重計算, マンション, ヤマハ, 防音室導入, 木造戸建て`
-  - [ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点](/ja/soundproof-room/yamaha-tabisuru-bouon-room/) `ヤマハ, 防音室体験, 移動展示, 防音室選び`
+  - [ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認](/ja/soundproof-room/yamaha-kawai-showroom/) `防音室, ヤマハ, カワイ`
   - [ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？](/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/) `ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室`
-  - [ヤマハ防音室の価格｜セフィーネNSのサイズ別・Dr値別の本体価格](/ja/soundproof-room/yamaha-soundproof-room-price/) `ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値`
   - [ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方](/ja/soundproof-room/unit-soundproof-room-guide/) `ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ`
   - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
-  - [中古防音室は予算10万円で何が買える？セフィーネより『だんぼっち・OTODASU』を探すべき理由](/ja/money/used-soundproof-room-buying-guide/) `中古防音室, 費用, 予算10万円, だんぼっち, OTODASU, ヤマハ`
-  - [防音室0.8畳で足りる？0.5〜1.5畳の小型でギター・歌・配信はできるか](/ja/soundproof-room/compact-booth-under-1-5-tatami/) `防音室, 小型防音室, 0.8畳, サイズ選び, ヤマハ`
+  - [ユニット防音室のメンテナンスは何をする？換気扇・ドア・結露の確認](/ja/soundproof-room/soundproof-room-maintenance/) `防音室, ヤマハ, カワイ`
+  - [ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順](/ja/soundproof-room/soundproof-room-relocation/) `防音室, ヤマハ, カワイ`
   - [防音室とは？仕組み・種類・価格帯と用途別のおすすめ比較](/ja/soundproof-room/bouon-osusume-hikaku/) `防音室, 防音室選び, ヤマハ, カワイ, 費用, 配信・実況`
   - [防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較](/ja/money/soundproof-room-price-market/) `費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ`
   - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
@@ -665,19 +690,6 @@
   - [防音材スペック早見表｜面密度・TL値・D値の対応を一覧で比較できる資料](/ja/knowledge/soundproof-material-spec-chart/) `防音材, 面密度, 透過損失, D値, 質量則, データ集`
   - [防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表](/ja/knowledge/db-reduction-familiar-sound-scale/) `デシベル, D値, 騒音, 防音室, 体感比較`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
-  - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
-
-### ja / カワイ（10件）
-
-  - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
-  - [カワイ防音室ナサールの価格と選び方｜構造・Dr値・ヤマハとの比較](/ja/soundproof-room/kawai-nasal-soundproof-room-guide/) `カワイ`
-  - [ピアノ防音室ガイド｜アップライト・グランド別の費用とマンション設置の条件](/ja/soundproof-room/piano-room-guide/) `ピアノ, 防音室, アップライトピアノ, グランドピアノ, マンション, ヤマハ, カワイ`
-  - [ヤマハとカワイの防音室を比較｜価格・重さ・内寸でどっちを選ぶ？](/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/) `ヤマハ, カワイ, アビテックス, ナサール, ユニット型防音室`
-  - [ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方](/ja/soundproof-room/unit-soundproof-room-guide/) `ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ`
-  - [ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法](/ja/soundproof-room/soundproof-room-size/) `防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ`
-  - [防音室とは？仕組み・種類・価格帯と用途別のおすすめ比較](/ja/soundproof-room/bouon-osusume-hikaku/) `防音室, 防音室選び, ヤマハ, カワイ, 費用, 配信・実況`
-  - [防音室の値段・価格相場2026｜サイズ別の実勢価格と隠れコスト完全比較](/ja/money/soundproof-room-price-market/) `費用, 価格相場, ヤマハ, カワイ, ホームシアター, 自宅カラオケ`
-  - [防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方](/ja/soundproof-room/maker-comparison-daiken-panasonic-others/) `防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較`
   - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
 
 ### ja / 遮音シート（10件）
@@ -1237,9 +1249,9 @@
 
 ### ja / レンタル（3件）
 
-  - [防音室はレンタル・リース可能？個人と法人の「一番賢い借り方」と料金比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
+  - [ヤマハ音レントの防音室はいくら？月額・初期費用・返却費用](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
+  - [防音室は購入・レンタル・リースのどれが得？使う期間と総額で比較](/ja/money/soundproof-room-rental-lease/) `防音室, レンタル, リース, 経費`
   - [防音室は買う？借りる？売る？予算・期間で選ぶ入口ガイド｜中古・レンタル・買取](/ja/money/soundproof-room-buy-rent-sell-guide/) `防音室, 中古防音室, レンタル, 買取, 費用`
-  - [防音室レンタルの初期費用と月額相場｜2026年最新・購入との損益分岐点](/ja/money/soundproof-room-rental-cost/) `防音室, レンタル, 初期費用, 相場`
 
 ### ja / 引っ越し（3件）
 
