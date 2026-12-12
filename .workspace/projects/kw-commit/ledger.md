@@ -10,21 +10,21 @@
 
 | ID | 意図（メインKW） | サブKW | 語数 | GSC 表示/クリック | Bing 表示/クリック | 受け皿（順位） | 判定 | 次の手 | タスク |
 |---|---|---|---|---|---|---|---|---|---|
-| K-01 | 防音室 価格 | ヤマハ・kanade・ユニット・プレハブ・レンタル | 24 | 33/1 | 61/8 | `money/soundproof-room-moving`（18.7）。本来の受け皿は `money/soundproof-room-price-market` | 新規＋点検 | ヤマハの価格は T-71 N3。相場の記事に表示が出ない理由を見る | T-71・T-104 |
-| K-02 | 防音室 おすすめ | 比較・メーカー・用途別 | 3 | 18/0 | 7/0 | `housing-builder-soundproof-comparison`（43.4）。本来は `soundproof-room/bouon-osusume-hikaku` | 点検 | おすすめ比較の記事に表示が出ない理由 | T-104 |
+| K-01 | 防音室 価格 | ヤマハ・kanade・ユニット・プレハブ・レンタル | 24 | 33/1 | 61/8 | `money/soundproof-room-moving`（18.7）。本来の受け皿は `money/soundproof-room-price-market` | 保留 | 価格相場は 11/28 改稿を 12/11 に読まれた。ヤマハは T-71 N3。H-78（12/24）で着地を見る（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-71・H-78 |
+| K-02 | 防音室 おすすめ | 比較・メーカー・用途別 | 3 | 18/0 | 7/0 | `housing-builder-soundproof-comparison`（43.4）。本来は `soundproof-room/bouon-osusume-hikaku` | 保留 | 本来の受け皿は `assembly-type-comparison`（bouon-osusume-hikaku は「防音室とは」）。12/02 改稿の着地を H-79（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | H-79 |
 | K-03 | 防音室 自作・DIY | 段ボール・費用・失敗 | 1 | 22/0 | 31/6 | `diy/closet-diy-soundproof-room`（19.2） | 加筆 | 材料費の計算し直し | T-89 |
 | K-04 | 防音室を賃貸に置く | 床の耐荷重・原状回復 | 32 | 1/0 | 43/10 | `diy/closet-diy-soundproof-room`（18.0） | 保留 | 受け皿の候補は `apartment-weight-limit-500kg`。m11 で表示を見てから | — |
 | K-05 | 防音室 結露・換気 | d-room・暑い | 2 | 0/0 | 7/1 | — | 保留 | `proofroom-humidity-airconditionlist` で受ける | — |
 | K-06 | 防音 リフォーム 費用 | 部位別・マンション・トイレ | 15 | 51/1 | 3/0 | `money/custom-home-soundproof-price-guide`（2.6） | 新規 | 部位別の費用は T-72 | T-72 |
-| K-07 | 防音工事 種類 | 工事の種類と頼み先 | 0 | 52/0 | 0/0 | `soundproof-room/construction-types-cost-comparison`（48.1） | リライト | title と最初の H2 を「種類」に答える形へ | T-104 |
+| K-07 | 防音工事 種類 | 工事の種類と頼み先 | 0 | 52/0 | 0/0 | `soundproof-room/construction-types-cost-comparison`（48.1） | 保留 | 10/24 から表示0（登録あり）。12/02 改稿の結果を H-79（12/28）、0のままなら hb-audit（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | H-79 |
 | K-08 | 注文住宅 防音（ハウスメーカー） | 大和ハウス・間取り・書斎 | 3 | 333/0 | 6/2 | `daiwa-house-jiyuku-soundproof-review`（5.0） | リライト | 比較は 12/07 に依頼先選びへ統合（T-87 完了）。新規候補は hq の候補表 | T-87 |
 | K-09 | 壁 防音（賃貸・DIY） | シート・パネル・後付け・ニトリ | 37 | 0/0 | 1/0 | — | 新規 | 賃貸の壁のシート・パネルは T-72 | T-72 |
-| K-10 | 遮音シート | 貼り方・効果・床・メーカー | 410 | 0/0 | 6/1 | — （記事4本） | 点検 | 4本あるのに表示がない。食い合い・登録を見る | T-104 |
-| K-11 | 吸音材 | おすすめ・貼り方・天井・違い | 504 | 2/0 | 34/11 | — （記事4本） | 点検 | `sound-absorbing-material-recommend` の登録と表示 | T-104 |
+| K-10 | 遮音シート | 貼り方・効果・床・メーカー | 410 | 0/0 | 6/1 | — （記事4本） | 保留 | 新規3本は11月公開で登録済み、待つ。重さの記事（未登録）は effect と重なるので T-117（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-117・H-79 |
+| K-11 | 吸音材 | おすすめ・貼り方・天井・違い | 504 | 2/0 | 34/11 | — （記事4本） | 加筆 | おすすめは 15.6位で伸びている。違いの記事の title を T-116、LED パネル（未登録）は T-117（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-116・T-117 |
 | K-12 | ワンタッチ防音壁 | 評判・効果 | 1 | 193/12 | 8/0 | `onetouch-soundproof-wall-review`（10.3） | 足りる | — | — |
 | K-13 | 床 防音（マット・下の階） | マット・等級・賃貸・ニトリ | 79 | 0/0 | 11/3 | `diy/floor-soundproof-mat`（11/27 公開） | 新規（済） | 効果測定 | T-98 |
 | K-14 | 内窓 防音 | 効果・ガラス・DIY・ランキング | 42 | 2/0 | 9/1 | `diy/diy-internal-window-road-noise-reduction`・`soundproof-room/shanon-vs-bouon-window` | 公開＋次を調査 | 窓DIYハブと窓隙間テープ・ポリカ内窓DIYを 12/10 公開。防音シートと着脱式ボードを調べる | T-99・T-112・T-113・T-115 |
-| K-15 | ドア 防音（隙間・引き戸） | 隙間テープ・シート・100均・引き戸 | 301 | 0/0 | 0/0 | `diy/door-soundproof`・`soundproof-room/interior-soundproof-door-replacement` | 公開＋次を調査 | 既存ハブ、隙間対策2本、交換ハブと子5本を 12/10 公開。既設の純正パッキンと戸当たりの交換を調べる | T-104・T-112・T-114 |
+| K-15 | ドア 防音（隙間・引き戸） | 隙間テープ・シート・100均・引き戸 | 301 | 0/0 | 0/0 | `diy/door-soundproof`・`soundproof-room/interior-soundproof-door-replacement` | 公開＋次を調査 | 既存ハブ、隙間対策2本、交換ハブと子5本を 12/10 公開。既設の純正パッキンと戸当たりの交換を調べる。T-104 点検 12/13: `diy/door-soundproof` は登録済みで表示が出始め、防音室のドアとの食い合いなし。H-79 で再確認 | T-104・T-112・T-114・H-79 |
 | K-16 | 換気口 防音 | サイレンサー・カバー・100均 | 40 | 0/0 | 0/0 | — | 新規 | | T-106 |
 | K-17 | 防音カーテン | 効果・最強・ニトリ | 158 | 1/1 | 0/0 | `diy/soundproof-curtain-recommend`（2.0） | 足りる | — | — |
 | K-18 | 防音 賃貸（探し方・地域） | 東京・大阪・安い・探し方 | 125 | 18/2 | 73/21 | 地域の記事ほか | 加筆 | ラシクラスの評判（T-92）、統合（T-57） | T-92・T-57 |
@@ -43,7 +43,7 @@
 | ID | 意図（メインKW） | サブKW | 語数 | GSC 表示/クリック | Bing 表示/クリック | 受け皿（順位） | 判定 | 次の手 | タスク |
 |---|---|---|---|---|---|---|---|---|---|
 | K-23 | 上の階 足音 | ドスドス・子ども・夜中・仕返し・警察 | 140 | 3/0 | 1/0 | `soundproof-rental/upstairs-footsteps-noise`（69.0） | リライト | 「ドスドス なぜ」「うるさい」に答える形へ | T-105 |
-| K-24 | 騒音 苦情（言う・言われた） | 手紙・警察・管理会社・市役所 | 128 | 0/0 | 14/1 | — （記事4本） | 点検＋新規 | 4本の役割分けを見る。「言われたら」は T-72 | T-104・T-72 |
+| K-24 | 騒音 苦情（言う・言われた） | 手紙・警察・管理会社・市役所 | 128 | 0/0 | 14/1 | — （記事4本） | リライト | 相談先の記事が登録落ち→T-118。「言われたら」は新規でなく受忍限度の記事のリライト（T-72 を変更）（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-118・T-72 |
 | K-25 | 騒音 苦情 件数・統計 | 推移・季節 | 7 | 0/0 | 0/0 | `knowledge/neighborhood-noise-seasonal-pattern-statistics` | リライト | | T-63 |
 | K-26 | 引っ越し 騒音 | 費用請求・挨拶・お金がない | 29 | 2/1 | 0/0 | `soundproof-rental/noise-moving-cost-claim` | 保留 | m11 で表示を見る | — |
 | K-27 | 室外機 騒音 | 対策・dB・規制法・防音壁 | 82 | 1/0 | 0/0 | `knowledge/outdoor-ac-unit-noise`（57.0） | リライト | 「対策」「何dB」に答える形へ | T-105 |
@@ -69,8 +69,8 @@
 | K-42 | 宅録・歌ってみた 防音 | クローゼット・毛布・頭だけ | 21 | 0/0 | 0/0 | — | 新規 | | T-103 |
 | K-43 | 防音マスク・防音マイク | 作り方・自作・ゲーム | 44 | 112/6 | 0/0 | `diy/diy-vocal-soundproof-mask`（7.8） | 加筆済み（12/06） | VR・ゲームの節を足し、VR 記事3本と相互リンク | T-101 |
 | K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | — （カード `reflection-filter`） | 新規 | | T-106 |
-| K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 点検 | creator 23本の食い合い | T-104 |
-| K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | 点検 | DTM の節（旧 article-ideas C08、`outlines/C08-*`） | T-104 |
+| K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 保留 | 需要が小さい。総合ガイドを T-111 の分解の候補に（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-111 |
+| K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | リライト | 本来の受け皿が未登録→T-119（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-119 |
 
 ## VR（2026-11-30 から）
 
