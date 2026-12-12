@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="566" viewBox="0 0 1080 566" xml:lang="ja">
+  <defs>
+    <pattern id="rubber" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2" fill="#c9bda6" opacity=".42"/>
+      <circle cx="15" cy="15" r="2" fill="#c9bda6" opacity=".42"/>
+    </pattern>
+    <pattern id="floor" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0v16" stroke="#c9bda6" stroke-width="2" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="566" fill="#17120e"/>
+  <rect x="36" y="36" width="1008" height="494" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="2"/>
+  <!-- 上のマットから階下の天井までの断面。 -->
+  <g stroke="#c9bda6" stroke-width="2">
+    <rect x="132" y="145" width="816" height="75" rx="10" fill="#4a3b2a"/>
+    <rect x="132" y="220" width="816" height="86" fill="#2e241b"/>
+    <rect x="84" y="306" width="912" height="63" fill="#4a3b2a"/>
+    <rect x="84" y="369" width="912" height="63" fill="#17120e"/>
+    <rect x="84" y="432" width="912" height="54" fill="#2e241b"/>
+  </g>
+  <path d="M720 221h227v84H720z" fill="url(#rubber)"/>
+  <path d="M720 307h275v61H720z" fill="url(#floor)"/>
+  <!-- 衝撃の方向を各層に重ねる。 -->
+  <path d="M811 112v350m-20-23 20 23 20-23" fill="none" stroke="#17120e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M811 112v350m-20-23 20 23 20-23" fill="none" stroke="#e8d070" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-size="32" font-weight="700" fill="#f4ecdc">
+    <text x="173" y="194">厚手マット（上）</text>
+    <text x="173" y="275">防振ゴムマット 厚さ1cm以上（下）</text>
+    <text x="173" y="349">床</text>
+    <text x="173" y="470">階下の天井</text>
+    <text x="811" y="96" text-anchor="middle" fill="#e8d070">跳ぶ衝撃</text>
+  </g>
+</svg>

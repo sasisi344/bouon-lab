@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="448" viewBox="0 0 1080 448" xml:lang="ja">
+  <defs>
+    <pattern id="grid" width="66" height="66" patternUnits="userSpaceOnUse">
+      <path d="M66 0H0v66" fill="none" stroke="#c9bda6" stroke-width="2" opacity=".34"/>
+    </pattern>
+    <pattern id="range" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0v12" stroke="#c9bda6" stroke-width="2" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="448" fill="#17120e"/>
+  <g fill="#241c15" stroke="#4a3b2a" stroke-width="2">
+    <rect x="36" y="36" width="324" height="376" rx="24"/>
+    <rect x="378" y="36" width="324" height="376" rx="24"/>
+    <rect x="720" y="36" width="324" height="376" rx="24"/>
+  </g>
+  <!-- 共通縮尺は1mあたり132px。すべての図形を底辺でそろえる。 -->
+  <g transform="translate(66 64)">
+    <rect width="264" height="264" fill="#4a3b2a"/>
+    <rect width="264" height="264" fill="url(#grid)" stroke="#e8d070" stroke-width="3"/>
+  </g>
+  <g transform="translate(474 196)">
+    <rect width="132" height="132" fill="#2e241b"/>
+    <rect width="132" height="132" fill="url(#grid)" stroke="#e8d070" stroke-width="3"/>
+  </g>
+  <!-- 外枠は1畳（1.6m²）。実線の区切りまでが0.5畳（0.8m²）。 -->
+  <g transform="translate(776.4 196)">
+    <rect width="211.2" height="132" fill="#2e241b"/>
+    <rect x="105.6" width="105.6" height="132" fill="url(#range)"/>
+    <path d="M105.6 0H211.2V132H105.6" fill="none" stroke="#e8d070" stroke-width="3" stroke-dasharray="8 6"/>
+    <rect width="105.6" height="132" fill="none" stroke="#e8d070" stroke-width="3"/>
+  </g>
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#f4ecdc" xml:space="preserve">
+    <text x="198" y="366">ルームスケール <tspan x="198" y="397" fill="#e8d070">2m×2m（約2.5畳）</tspan></text>
+    <text x="540" y="366">スタンディング <tspan x="540" y="397" fill="#e8d070">1m×1m</tspan></text>
+    <text x="882" y="366">組み立て式防音室 <tspan x="882" y="397" fill="#e8d070">0.5〜1畳</tspan></text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 # 指示書の常設部（防音Lab）
 
-作成: 2026-11-16（CC）。書き手は**指示書の次に、毎回これを開く**。記事の書き手は Codex または CC のサブエージェント（`C:/Users/sasis/344blog/hq/.workspace/task/org/writer.md`）。CC のサブエージェントが書くときは、この文書の「Codex」を書き手と読み替える
+作成: 2026-11-16（CC）。書き手は**指示書の次に、毎回これを開く**。書き手は CC のサブエージェントか Codex のどちらでもよく、指示書はどちらが受けても同じ形（指示書に書き手の名前を書かない。2026-12-10 ユーザー決定）。役割ごとの共通ルールは、CC のサブエージェントが `C:/Users/sasis/344blog/hq/.workspace/task/org/writer.md`、Codex が `C:/Users/sasis/344blog/hq/.workspace/task/org/codex-worker.md` と `AGENTS.md`。画像・図解などマルチメディアの制作は Codex が受け持ち、記事の書き手はマーカーとプロンプトまで
 
 これまで指示書ごとに書いていた「読むルール」「書き方」「完了条件」「禁止事項」「検収で見る点」のうち、毎回同じ部分をここに集めた。指示書には、その回だけのこと（対象・材料・その回の指定）だけが書いてある。
 
@@ -22,7 +22,7 @@
 
 | 種別 | 足して読むもの |
 |---|---|
-| 新規記事（完成稿） | `bouon-writing/references/query-intent-match.md`（Step 1〜6）、`bouon-writing/references/article-elements.md`（§1・§3。商品の記事は §4）、`.workspace/.data-set/interlink-postlist.md`、`.workspace/codex/image-style.md` §5-2、指示書が指す担当のアウトライン（全部） |
+| 新規記事（完成稿） | `bouon-writing/references/qfo-writing-template.md`（骨組み・親と子に分けた記事の書き方）、`bouon-writing/references/query-intent-match.md`（Step 1〜6）、`bouon-writing/references/article-elements.md`（§1・§3。商品の記事は §4）、`.workspace/.data-set/interlink-postlist.md`、`.workspace/codex/image-style.md` §5-2、指示書が指す担当のアウトライン（全部） |
 | リライト（内容を直す） | `.claude/skills/bouon-rewrite-strategy/SKILL.md`、`query-intent-match.md`（Step 1〜6）、`article-elements.md` §2・§3、`.workspace/.data-set/interlink-postlist.md` |
 | リライト（語り手の置き換え） | `.workspace/projects/persona-rewrite/plan.md` §4「B4 の書き方」「見本で決まったこと」、指示書が指す見本の記事 |
 | タイトル・description の作り直し | `query-intent-match.md`（Step 1〜6） |

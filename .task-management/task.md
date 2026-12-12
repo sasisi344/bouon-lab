@@ -343,6 +343,8 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 決定（2026-12-10 ユーザー）: 素案の分け方で進める。テーマが共通なので重複とみなされる可能性はあるが、**GSC で重複が出た時点でクエリの範囲を変えて直す**。先回りで分割を止めない
 - 素案: `.workspace/codex/outlines/2026-12-10-未起票-long-article-split-music-student.md`（6000字以上の21本の一覧つき）
 - やること: ① 新規 C1 のサジェストと上位10記事（hb-collect）→アウトライン確定 ② C1 を書く ③ 楽器可賃貸の記事にピアノ可の相談の節を移す ④ 親を地図にリライト（title は C1 の着地を見てから）⑤ 公開前に基準値を HQ に渡す
+- 12/10: アウトライン確定（`.workspace/codex/outlines/2026-12-10-T-111-share-house-soundproof-room.md`）、テストの下書き（`draft: true`）。書き方は `qfo-writing-template.md` の「共通の骨組み」「記事の粒度」に統一（型ごとの3スキル・bouon-writing・AGENTS.md から指す）
+- 親の ④ で直す事実（2026-12-10 確認、knowledge `places/sharehouse-music-bouon.md`）: シェアクリップ東京の楽器OK特集 5件→4件と家賃の中央値、MUSIC HOUSE のドミトリー 3万円→32,000〜50,000円。「47.8%」「定期借家 3か月〜1年」は一次資料が未確認
 - 2テーマ目以降: GSC のデータが付いた長文から（候補 `diy/soundproof-curtain-effect`）
 - 完了条件: 1テーマ目の3本が公開され、HQ に公開日と URL を返した
 
