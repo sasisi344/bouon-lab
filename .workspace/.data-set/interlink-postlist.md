@@ -59,7 +59,6 @@
 | ja | diy | `diy-internal-window-road-noise-reduction` |  | 窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果 | 内窓, DIY防音, 補助金, インプラス | `/ja/diy/diy-internal-window-road-noise-reduction/` | false |
 | ja | diy | `diy-led-acoustic-panels` |  | 配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る | 吸音材, LED, 配信・実況, DIY防音, インテリア | `/ja/diy/diy-led-acoustic-panels/` | false |
 | ja | diy | `diy-refrigeration-noise-reduction` |  | 冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方 | 冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇 | `/ja/diy/diy-refrigeration-noise-reduction/` | false |
-| ja | diy | `diy-soundproof-room-failures-solutions` |  | 防音パネルの罠｜DIY失敗例から学ぶ『遮音と吸音』の物理学的黄金比 | DIY防音, 遮音, 吸音, 遮音性能, 失敗談 | `/ja/diy/diy-soundproof-room-failures-solutions/` | false |
 | ja | diy | `diy-soundproofing-tips` |  | DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理 | DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計 | `/ja/diy/diy-soundproofing-tips/` | false |
 | ja | diy | `diy-substitute-materials-daiso-plastic-board` |  | 防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定 | DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール | `/ja/diy/diy-substitute-materials-daiso-plastic-board/` | false |
 | ja | diy | `diy-vocal-soundproof-mask` |  | 防音マスク自作で声は抑えられる？作り方と密閉を避ける判断 | 防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気 | `/ja/diy/diy-vocal-soundproof-mask/` | false |
@@ -240,7 +239,6 @@
 | ja | soundproof-room | `roadside-custom-home-bedroom-noise` |  | 道路沿いの注文住宅で寝室を静かにするには？窓と部屋の位置 | 注文住宅, 寝室, 窓, 間取り, 騒音 | `/ja/soundproof-room/roadside-custom-home-bedroom-noise/` | false |
 | ja | soundproof-room | `saxophone-small-soundproof-room` |  | サックスに1畳の防音室は使える？立奏と音漏れの確かめ方 | サックス, 防音室, 管楽器 | `/ja/soundproof-room/saxophone-small-soundproof-room/` | false |
 | ja | soundproof-room | `shanon-vs-bouon-window` |  | 内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方 | 内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て | `/ja/soundproof-room/shanon-vs-bouon-window/` | false |
-| ja | soundproof-room | `shimamura-music-soundproof-room-guide` |  | 島村楽器の防音室はどこで試せる？展示店舗・試奏とS-OTODASU | 島村楽器, 防音室, ショールーム | `/ja/soundproof-room/shimamura-music-soundproof-room-guide/` | false |
 | ja | soundproof-room | `sleep-quality-soundproof-room` |  | 防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果 | 睡眠, 健康, 疲労回復, 防音室, バイオハック | `/ja/soundproof-room/sleep-quality-soundproof-room/` | false |
 | ja | soundproof-room | `sliding-soundproof-door-replacement` |  | 防音引き戸に交換できる？レール・枠・隙間の確認手順 | 防音ドア, 引き戸, 防音リフォーム | `/ja/soundproof-room/sliding-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `sound-reduction-simulation` |  | 【シミュレーション】防音室で音はどこまで消える？用途別の軽減率を徹底検証 | 遮音性能, シミュレーション, 配信・実況, 楽器演奏 | `/ja/soundproof-room/sound-reduction-simulation/` | false |
