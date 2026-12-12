@@ -3,7 +3,7 @@ id: bl-methods-vrchat-mic-settings
 title: VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto
 category: methods
 aliases: [VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定]
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 ## 事実
@@ -26,6 +26,8 @@ updated: 2026-12-06
 | F22 | MuAuto が切るのはマイクのデバイス | 「マイク自体のミュートをON/OFFするものでありVRChat内のミュート機能をON/OFFするものではありません。」同じマイクを使う他のアプリにも効く | https://booth.pm/en/items/4282491 | 2026-12-06 | 2027-03-06 |
 | F23 | MuAuto の免責 | 「いびきを聞かれなくなることを保証するものではありません。」 | https://booth.pm/en/items/4282491 | 2026-12-06 | 2027-03-06 |
 | F24 | MuAuto の価格（BOOTH） | 試用版 0円（6時間まで）／通常版 100円／支援版（アバター UI 付き）200円 | https://booth.pm/en/items/4282491 | 2026-12-06 | 2027-03-06 |
+| F25 | 「ミュート」のコミュニティ Wiki ページが示すマイクの出力音量の目安と、しきい値の上限の例外 | 「A good range for output volume is between 80% to 100%.」「Mic Output Volume, make sure it is not at 0%.」しきい値は「An average threshold is between 5-10%.」、30%を超えないのが一般的で「unless an external microphone is plugged in and very sensitive.」。最終編集 2026-01-18 | https://wiki.vrchat.com/wiki/Community:Mute | 2026-12-13 | 2027-03-13 |
+| F26 | 設定の Microphone の表にあるマイクの選択 | 「Change Device｜Microphone List｜Change your current audio input device」（Main Menu > Audio & Voice > Microphone） | https://wiki.vrchat.com/wiki/Settings | 2026-12-13 | 2027-03-13 |
 
 ## メモ（事実ではないこと: 経緯、出典どうしの食い違い、取れなかったこと）
 
