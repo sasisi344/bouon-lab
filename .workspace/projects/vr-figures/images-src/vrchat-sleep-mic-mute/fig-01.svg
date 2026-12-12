@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="434" viewBox="0 0 1080 434" xml:lang="ja">
+  <defs>
+    <marker id="arrow" markerWidth="20" markerHeight="20" refX="18" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2l16 8-16 8" fill="none" stroke="context-stroke" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="434" fill="#17120e"/>
+  <rect x="36" y="36" width="1008" height="362" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="2"/>
+  <g fill="#2e241b" stroke="#4a3b2a" stroke-width="2">
+    <rect x="64" y="77" width="206" height="72" rx="18"/>
+    <rect x="64" y="181" width="206" height="72" rx="18"/>
+    <rect x="64" y="285" width="206" height="72" rx="18"/>
+    <rect x="424" y="131" width="176" height="172" rx="22"/>
+    <rect x="817" y="131" width="199" height="172" rx="22"/>
+  </g>
+  <g fill="none" stroke="#e8d070" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 113h43l48 104M270 321h43l48-104"/>
+    <path d="M270 217h140" marker-end="url(#arrow)"/>
+    <path d="M600 217h63"/>
+  </g>
+  <circle cx="361" cy="217" r="6" fill="#e8d070"/>
+  <path d="M750 217h53" fill="none" stroke="#c9bda6" stroke-width="4" stroke-dasharray="7 9" stroke-linecap="round" opacity=".65" marker-end="url(#arrow)"/>
+  <g fill="none" stroke="#e6a56a" stroke-width="4" stroke-linecap="round">
+    <circle cx="706" cy="217" r="27" fill="#241c15"/>
+    <path d="m696 207 20 20m0-20-20 20"/>
+  </g>
+  <g fill="none" stroke="#e8d070" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="499" y="157" width="26" height="54" rx="13"/>
+    <path d="M488 197v3a24 24 0 0 0 48 0v-3m-24 27v17m-15 0h30"/>
+    <rect x="877" y="161" width="79" height="63" rx="6"/>
+    <path d="M877 178h79m-56 63h33m-16.5-17v17"/>
+  </g>
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f4ecdc">
+    <text x="167" y="125">いびき</text>
+    <text x="167" y="229">寝言</text>
+    <text x="167" y="333">家族の声</text>
+    <text x="512" y="278">マイク</text>
+    <text x="916.5" y="278">VRChat</text>
+    <text x="706" y="286" fill="#e6a56a">ミュート</text>
+  </g>
+</svg>

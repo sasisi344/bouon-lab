@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="548" viewBox="0 0 1080 548" xml:lang="ja">
+  <defs>
+    <marker id="arrow" markerWidth="20" markerHeight="20" refX="18" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2l16 8-16 8" fill="none" stroke="#e8d070" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="548" fill="#17120e"/>
+  <rect x="36" y="36" width="1008" height="476" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="2"/>
+  <!-- 正面から見た戸枠・扉。上と横の隙間、扉の下の隙間を残す。 -->
+  <path d="M408 437V163h264v274" fill="none" stroke="#c9bda6" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M352 438h376" stroke="#c9bda6" stroke-width="5" stroke-linecap="round"/>
+  <rect x="425" y="180" width="230" height="234" rx="3" fill="#2e241b" stroke="#c9bda6" stroke-width="2"/>
+  <path d="M579 334h42" stroke="#c9bda6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="621" cy="334" r="10" fill="#2e241b" stroke="#c9bda6" stroke-width="3"/>
+  <!-- 自分の声から戸枠、扉、床際の3経路へ分岐する。 -->
+  <g fill="none" stroke="#e8d070" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M259 287h40"/>
+    <path d="M299 287l75-115h332l75 95" marker-end="url(#arrow)"/>
+    <path d="M299 287h482" marker-end="url(#arrow)"/>
+    <path d="M299 287l75 139h332l75-119" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#e8d070">
+    <circle cx="299" cy="287" r="6"/>
+    <circle cx="540" cy="172" r="6"/>
+    <path d="M663 180v50" fill="none" stroke="#e8d070" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
+    <circle cx="540" cy="426" r="6"/>
+  </g>
+  <g fill="none" stroke="#c9bda6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 117v43"/>
+    <path d="M540 437v21"/>
+  </g>
+  <g fill="#2e241b" stroke="#4a3b2a" stroke-width="2">
+    <rect x="63" y="251" width="195" height="72" rx="18"/>
+    <rect x="793" y="251" width="225" height="72" rx="18"/>
+  </g>
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#f4ecdc">
+    <text x="160.5" y="298">自分の声</text>
+    <text x="540" y="109">戸当たりの上と横</text>
+    <text x="540" y="253">ドア本体</text>
+    <text x="540" y="490">ドア下の隙間</text>
+    <text x="905.5" y="298">家族・隣の部屋</text>
+  </g>
+</svg>
