@@ -40,7 +40,7 @@
 | ja | creator | `streamer-noise-complaint-response` |  | 配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで | 配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法 | `/ja/creator/streamer-noise-complaint-response/` | false |
 | ja | creator | `streamer-noise-quick-fix` |  | ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先 | 配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定 | `/ja/creator/streamer-noise-quick-fix/` | false |
 | ja | creator | `streamer-pet-noise-balance` |  | 配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ | 配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル | `/ja/creator/streamer-pet-noise-balance/` | false |
-| ja | creator | `streamer-rental-selection-guide` |  | 配信者向け賃貸の選び方｜静かに配信できる部屋・回線・電源の内見チェックリスト | 配信・実況, 防音賃貸, 騒音対策, ネット回線 | `/ja/creator/streamer-rental-selection-guide/` | false |
+| ja | creator | `streamer-rental-selection-guide` |  | 配信部屋の賃貸の選び方｜防音・回線・電源を内見で確かめるチェックリスト | 配信・実況, 防音賃貸, 騒音対策, ネット回線 | `/ja/creator/streamer-rental-selection-guide/` | false |
 | ja | creator | `streamer-soundproof-room-comprehensive-guide` |  | 配信者・VTuberのための防音対策｜ワンルームから防音室まで | 配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定 | `/ja/creator/streamer-soundproof-room-comprehensive-guide/` | false |
 | ja | creator | `streaming-audio-first-low-budget` |  | 配信初心者がカメラより先に直すべき音質｜0円でできる優先順位 | 配信・実況, 音質改善, マイク, 初心者向け, 予算別対策 | `/ja/creator/streaming-audio-first-low-budget/` | false |
 | ja | creator | `streaming-frog-calls` |  | 田んぼの近くで配信にカエルの鳴き声が入るときは？ | 配信・実況, 外音対策 | `/ja/creator/streaming-frog-calls/` | false |
@@ -101,7 +101,7 @@
 | ja | diy | `window-soundproof-gap-tape` |  | 窓の防音に隙間テープは効く？貼る場所と厚みの選び方 | 窓の防音, 隙間テープ, DIY防音, 賃貸 | `/ja/diy/window-soundproof-gap-tape/` | false |
 | ja | diy | `window-soundproof-sheet` |  | 窓の防音シートは効果がある？ガラス・窓枠・レールで選ぶ使い方 | 窓の防音, 防音シート, 遮音シート, 賃貸, DIY防音 | `/ja/diy/window-soundproof-sheet/` | false |
 | ja | diy | `wooden-apartment-soundproof-guide` |  | 木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策 | 木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置 | `/ja/diy/wooden-apartment-soundproof-guide/` | false |
-| ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と防音材の違いは？音漏れ・響きで選ぶ材料と施工の順番 | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
+| ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と遮音材の違いは？防音材との関係と、音漏れ・響きで選ぶ順番 | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
 | ja | knowledge | `biophilic-acoustics` |  | 苔の吸音効果はどのくらい？研究データで見る防音との違いと壁への取り入れ方 | 吸音材, 苔, 吸音パネル, インテリア, メンタルヘルス | `/ja/knowledge/biophilic-acoustics/` | false |
 | ja | knowledge | `building-fire-law-soundproof-room` |  | 防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点 | 防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税 | `/ja/knowledge/building-fire-law-soundproof-room/` | false |
 | ja | knowledge | `coincidence-effect-soundproofing` |  | 壁を厚くしたのに声だけ漏れる｜コインシデンス効果と質量則の限界 | コインシデンス効果, 質量則, 遮音理論, 技術解説 | `/ja/knowledge/coincidence-effect-soundproofing/` | false |
@@ -116,7 +116,7 @@
 | ja | knowledge | `mansion-instrument-practice-time-rules` |  | マンションで楽器は何時まで？管理規約と演奏時間の確かめ方 | 騒音トラブル, 受忍限度, 管理規約, マナー, 楽器別対策 | `/ja/knowledge/mansion-instrument-practice-time-rules/` | false |
 | ja | knowledge | `mental-health-benefits-of-silence` |  | 静寂の力：なぜ防音室はメンタルケアに役立つのか | メンタルヘルス, 集中力, 心理的安全性, 静寂, 脳科学 | `/ja/knowledge/mental-health-benefits-of-silence/` | false |
 | ja | knowledge | `neighborhood-noise-seasonal-pattern-statistics` |  | 近隣騒音トラブルが増える季節パターン｜最新統計から読み解く原因と先手対策 | 騒音トラブル, 季節パターン, 相談件数, 統計 | `/ja/knowledge/neighborhood-noise-seasonal-pattern-statistics/` | false |
-| ja | knowledge | `noise-complaint-legal-precedent-manual` |  | 騒音苦情への正しい対応｜解決事例と判例から学ぶ受忍限度の境界線 | 騒音トラブル, 受忍限度, 判例, 解決事例 | `/ja/knowledge/noise-complaint-legal-precedent-manual/` | false |
+| ja | knowledge | `noise-complaint-legal-precedent-manual` |  | 騒音の苦情を言われたら？最初にすることと受忍限度の考え方 | 騒音トラブル, 受忍限度, 苦情, 管理会社 | `/ja/knowledge/noise-complaint-legal-precedent-manual/` | false |
 | ja | knowledge | `noise-regulation-update-2025` |  | 2025-2026年騒音規制アップデート｜隣人の騒音に「法的エビデンス」で勝つための数値基準と対策 | 騒音トラブル, 受忍限度, 法的エビデンス | `/ja/knowledge/noise-regulation-update-2025/` | false |
 | ja | knowledge | `outdoor-ac-unit-noise` |  | 室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること | 騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音 | `/ja/knowledge/outdoor-ac-unit-noise/` | false |
 | ja | knowledge | `quiet-hotel-room` |  | ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる | 睡眠, 騒音対策, 耳栓 | `/ja/knowledge/quiet-hotel-room/` | false |
