@@ -78,6 +78,7 @@
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-commercial-facility-noise-control | `products/research-2026-11-27-commercial-facility-noise-control.md` | 商業施設の騒音対策｜設備の防音エンクロージャーと導入事例 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-musicus-b-free-2-0 | `products/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0｜組み立て式の簡易防音室 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
+| bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク | 事実の表（9行） | 2026-12-13 |
 | bl-products-shiftall-mutalk-2 | `products/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク SVP-OD2B）の仕様 | mutalk 2, mutalk2, ミュートーク, Shiftall 防音マイク, SVP-OD2B | 事実の表（11行） | 2026-12-06 |
 | bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（23行） | 2026-11-28 |
 | bl-products-soundproof-vent-hood-silencer-lossnay | `products/soundproof-vent-hood-silencer-lossnay.md` | 防音換気口・防音フード・消音ダクト・ロスナイ（ユニックス・三菱電機）の公表値 | 防音換気口, 防音フード, 消音ダクト, フレキサイレンサー, ロスナイ, 熱交換換気, 全熱交換, 自然給気ユニット, 防音 ベントキャップ, 換気扇 音漏れ | 事実の表（5行） | 2026-12-10 |

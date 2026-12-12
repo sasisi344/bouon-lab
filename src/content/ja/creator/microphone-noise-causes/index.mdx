@@ -3,12 +3,14 @@ title: "マイクのノイズの原因は？ブーン・サー・ガリッの直
 description: "マイクのノイズは、黙っている間にも聞こえるか、機器や入力を変えると音が変わるかで原因を絞れます。ブーン・サー・ガリッの聞き分けと、買い替える前に試す順番を整理します。"
 slug: "microphone-noise-causes"
 date: "2026-12-10T21:16:50+09:00"
-lastmod: "2026-12-10"
+lastmod: "2026-12-13"
 draft: false
 image: ./cover.png
 lang: "ja"
 category: "creator"
 tags: ["マイクノイズ", "配信・実況", "録音環境"]
+research:
+  - bl-methods-vrchat-mic-settings#F01,F04,F05,F06,F25
 ---
 
 <RegionBanner />
@@ -49,15 +51,34 @@ PCとオーディオインターフェースなどをつないだときに音が
 
 私なら、何を直すか決めてから配信ソフトの設定を変えます。機材を買う前の調整順は、[配信音質を0円から改善する方法](/ja/creator/streaming-audio-first-low-budget/)でも確認できます。
 
+## VRChatやQuest 3でノイズが入るとき
+
+VRChatで話しているときにノイズが入るなら、まずVRChatの設定の「Audio & Voice」の「Microphone」にある「Noise Suppression」（ノイズ抑制）がオンかを見ます。
+
+VRChatの開発者向けのお知らせでは、この機能は、パソコンのファンやエアコンのような背景の音をマイクの入力から取り除くためのものと説明されています。
+
+それでも周りの音が入るなら、「Mic Activation Threshold」（マイクが反応する音量）を見ます。
+
+VRChatのWikiの目安は5〜10%で、低すぎると小さな生活音まで拾います。
+
+- <strong>黙っていてもサーと鳴る</strong> : Noise Suppressionをオンにして、もう一度フレンドに聞いてもらう
+- <strong>キーボードや家族の声まで拾う</strong> : しきい値を少しずつ上げる。上げすぎると小声が届かなくなる
+- <strong>大きな声で割れる</strong> : 「Mic Output Volume」を下げて、同じ声で確かめる
+
+しきい値と音量の目安は、[VRChatのマイク音量の目安](/ja/creator/vrchat-mic-volume/)にまとめました。
+
 ## まとめ
 
 - 声と無音を続けて録ると、どこでノイズが出るかを聞き分けられる
 - 機器の運転や接続と連動する音は、一つずつ条件を変えて比べる
 - 大きな声だけ割れるなら入力、語尾が残るならマイクの位置から試す
+- VRChatでは、Noise Suppressionとしきい値を先に見る
 
 一度目の録音を残して聞き比べると、次に直すところが見つけやすくなります。
 
 ## 出典
 
 - [RØDEの背景雑音に関する解説](https://help.rode.com/hc/ja/articles/7927789799823)（背景音とマイク配置。2026年12月10日確認）
+- [VRChat Wiki「Settings」](https://wiki.vrchat.com/wiki/Settings)（Noise Suppression・Mic Activation Threshold。2026年12月13日確認）
+- [VRChat 開発者アップデート](https://ask.vrchat.com/t/developer-update-4-august-2022/11583)（ノイズ抑制の説明。2026年12月13日確認）
 - [OBSの音声ミキサーガイド](https://obsproject.com/kb/audio-mixer-guide)（入力レベルと音割れ。2026年12月10日確認）

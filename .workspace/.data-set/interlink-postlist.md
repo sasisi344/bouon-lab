@@ -31,8 +31,10 @@
 | ja | creator | `microphone-noise-causes` |  | マイクのノイズの原因は？ブーン・サー・ガリッの直し方 | マイクノイズ, 配信・実況, 録音環境 | `/ja/creator/microphone-noise-causes/` | false |
 | ja | creator | `one-room-streaming-soundproof` |  | ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ | 一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信 | `/ja/creator/one-room-streaming-soundproof/` | false |
 | ja | creator | `parenting-streamer-soundproof` |  | 同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整 | 配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策 | `/ja/creator/parenting-streamer-soundproof/` | false |
+| ja | creator | `quest-3-earphones` |  | Quest 3のイヤホンの選び方｜有線・USB-C・Bluetoothの遅延とマイク | Quest 3, イヤホン, VR, Bluetooth, マイク, 音漏れ | `/ja/creator/quest-3-earphones/` | false |
+| ja | creator | `quest-3-sound-leak` |  | Quest 3の音漏れは家族に聞こえる？スピーカーとイヤホンの差と確かめ方 | Quest 3, 音漏れ, VR, イヤホン, 深夜, 家族 | `/ja/creator/quest-3-sound-leak/` | false |
 | ja | creator | `recording-insect-noise` |  | 朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方 | 配信・実況, 外音対策 | `/ja/creator/recording-insect-noise/` | false |
-| ja | creator | `singer-instrumentalist-stream-soundproof` |  | ピアノ・ギター弾き語り・歌ってみた配信の防音設計｜楽器音と声を同時に処理する | 配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音 | `/ja/creator/singer-instrumentalist-stream-soundproof/` | false |
+| ja | creator | `singer-instrumentalist-stream-soundproof` |  | 歌ってみたの録音をきれいにするには？自宅の防音・吸音とマイク設定 | 配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音 | `/ja/creator/singer-instrumentalist-stream-soundproof/` | false |
 | ja | creator | `soundproof-booth-cable-management` |  | 防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方 | 配信者, 防音室, ケーブル整理, 電源タップ, 配線 | `/ja/creator/soundproof-booth-cable-management/` | false |
 | ja | creator | `soundproof-booth-food-odor-management` |  | 防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順 | 防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス | `/ja/creator/soundproof-booth-food-odor-management/` | false |
 | ja | creator | `streamer-noise-complaint-response` |  | 配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで | 配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法 | `/ja/creator/streamer-noise-complaint-response/` | false |
@@ -49,6 +51,8 @@
 | ja | creator | `streaming-wind-noise` |  | 風が強い日は配信できる？マイクのゴゴッという音の対策 | 配信・実況, 外音対策 | `/ja/creator/streaming-wind-noise/` | false |
 | ja | creator | `vr-game-footstep-soundproof` |  | VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方 | VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸 | `/ja/creator/vr-game-footstep-soundproof/` | false |
 | ja | creator | `vr-play-area-size` |  | VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方 | VR, プレイエリア, 広さ, 防音室, 賃貸 | `/ja/creator/vr-play-area-size/` | false |
+| ja | creator | `vrchat-mic-volume` |  | VRChatのマイク音量の目安｜夜に小声でも届く設定と確かめ方 | VRChat, マイク, 音量, ボイスチャット, 深夜, Quest 3 | `/ja/creator/vrchat-mic-volume/` | false |
+| ja | creator | `vrchat-quest-3-external-mic` |  | VRChat・Quest 3の外付けマイクはUSB-Cでつなぐ｜選び方と設定の確かめ方 | VRChat, Quest 3, 外付けマイク, USBマイク, ボイスチャット, 防音マイク | `/ja/creator/vrchat-quest-3-external-mic/` | false |
 | ja | creator | `vrchat-sleep-mic-mute` |  | VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認 | VRChat, V睡, 寝落ち, いびき, マイク, ミュート | `/ja/creator/vrchat-sleep-mic-mute/` | false |
 | ja | creator | `vrchat-soundproof-mic` |  | VRChatで使える防音マイクはある？mutalk 2の公称値と買う前に確かめること | VRChat, 防音マイク, mutalk, 声漏れ, ボイスチャット | `/ja/creator/vrchat-soundproof-mic/` | false |
 | ja | creator | `vrchat-voice-soundproof` |  | VRChatの声漏れ対策｜夜のボイチャを家族に聞かれない確かめ方と順番 | VRChat, 声漏れ, ボイスチャット, 深夜, 親フラ, 隙間テープ | `/ja/creator/vrchat-voice-soundproof/` | false |
@@ -107,7 +111,7 @@
 | ja | knowledge | `floor-soundproof-rating` |  | 床の防音等級はL-45で足りる？パタパタ音とドンドン響く足音の違い | 遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション | `/ja/knowledge/floor-soundproof-rating/` | false |
 | ja | knowledge | `future-ssi-silent-speech-interface-revolution` |  | 無声音声インターフェース（SSI）とは？声を出さずに話す技術の現在地と防音への影響 | 次世代技術, 無声音声, サイレントスピーチ, 配信テック, テレワーク | `/ja/knowledge/future-ssi-silent-speech-interface-revolution/` | false |
 | ja | knowledge | `glass-wool-sound-insulation` |  | グラスウールの遮音性能は？厚さ・密度別の吸音率と壁の試験値 | グラスウール, 防音材, 吸音材, 遮音性能, TLD値 | `/ja/knowledge/glass-wool-sound-insulation/` | false |
-| ja | knowledge | `ground-loop-noise-basics` |  | アース線でノイズは減る？つなぐと増える場合とグランドループ対策の順番 | アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況 | `/ja/knowledge/ground-loop-noise-basics/` | false |
+| ja | knowledge | `ground-loop-noise-basics` |  | アース線でノイズは減る？グランドループのハムノイズの見分け方 | アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況 | `/ja/knowledge/ground-loop-noise-basics/` | false |
 | ja | knowledge | `hsp-self-check-sound-sensitivity` |  | 音に敏感な人の特徴とHSPセルフチェックリスト｜聴覚過敏・ミソフォニアとの違いと対処法 | HSP, セルフチェック, 音過敏, 聴覚過敏, 環境調整 | `/ja/knowledge/hsp-self-check-sound-sensitivity/` | false |
 | ja | knowledge | `mansion-instrument-practice-time-rules` |  | マンションで楽器は何時まで？管理規約と演奏時間の確かめ方 | 騒音トラブル, 受忍限度, 管理規約, マナー, 楽器別対策 | `/ja/knowledge/mansion-instrument-practice-time-rules/` | false |
 | ja | knowledge | `mental-health-benefits-of-silence` |  | 静寂の力：なぜ防音室はメンタルケアに役立つのか | メンタルヘルス, 集中力, 心理的安全性, 静寂, 脳科学 | `/ja/knowledge/mental-health-benefits-of-silence/` | false |
