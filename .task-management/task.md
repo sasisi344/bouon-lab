@@ -44,6 +44,7 @@
 | T-86 | 着手可 | 3 | S | カード2枚（`reflection-filter`・`acoustic-panel-felmenon`）の文言・仕様・価格を現行品と数値に合わせる | Claude | — | — | inbox:I-18・I-44 | T-46 |
 | T-89 | 着手可 | 3 | M | `diy/soundproof-room-diy-cost` の材料費を、出典のある単価で計算し直す | 両方 | — | — | inbox:I-43 | records T-79・K-03 |
 | T-96 | 着手可 | 3 | M | 質量則の定数（−47 と −42.5）・段ボールの比と dB・spec-chart の出典のない値（合板・OSB・ALC の面密度、NRC、壁の Dr）をそろえる | Claude | — | — | inbox:I-40・I-41 | records T-70・K-22 |
+| T-121 | 着手可 | 2 | M | `soundproof-room/soundproof-room-budget-selection-guide` の出典のない数字（簡易ブースの D-15〜25、中古の価格と移設費、2.5畳の価格と総額、補助・ローンの例など）を公式と相場の記事に合わせて直すリライト | Claude | — | — | records T-97 | T-97・T-89・`money/soundproof-room-price-market` |
 | T-63 | 着手可 | 2 | M | 季節統計（`neighborhood-noise-seasonal-pattern-statistics`）を「騒音 苦情件数 推移」に答える記事へリライト（T-55 の noindex から変更） | 両方 | — | — | ユーザー | T-59・daily-post-2026-11・records T-55・records T-47・K-25 |
 | T-10 | ユーザー待ち | 2 | M | 住宅マッチング・注文住宅資料請求のCTA訴求（4本とも登録を確認済み。申請前の確認 → ユーザーが申請） | 両方 | — | — | ユーザー | T-33 |
 | T-04 | 着手可 | 3 | M | direct流入のbot疑い確認・除外、GA4の`purchase`の出どころ確認 | 両方 | — | — | 分析:2026-10 | T-31（旧W-19） |
@@ -244,6 +245,14 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - ②`free-cardboard-soundproof-tech:30` の「20分の1以下」→ 計算では約14〜28分の1。同32行の「5〜8dB程度」と `diy-substitute-materials` の約3dB（500Hz）
 - ③spec-chart の合板・OSB・ALC の面密度、32K・ロックウール・ウレタン・有孔ボードの NRC、壁構成の Dr は「目安」と明記済みで出典なし。一次情報が見つかれば差し替える
 - 完了条件: 定数がそろうか式が本文にあり、②が直って公開済み
+
+### T-121 予算別の防音室の記事の数字を出典にそろえる（2026-12-14 起票、T-97 の残り）
+
+- ゴール: `soundproof-room/soundproof-room-budget-selection-guide` の価格・遮音の数字を、すべて出典のある値か、相場の記事（`money/soundproof-room-price-market`）と同じ幅にする
+- 背景: T-97（2026-12-14）で OTODASU の遮音と2畳の価格だけを直した。ほかの段に出典のない数字が残り、相場の記事やほかの記事とずれている
+- 直す候補: ①簡易ブースの「D-15〜25程度」（表・50万円の段・用途別の3か所。簡易ブースは D 値を公表していない）②中古の「新品の40〜70%（60〜100万円）」「解体・運搬・再組立 30〜80万円」「総額 90〜180万円」（2か所）③1.5畳の「98〜130万円」「総額 120〜150万円」とカワイ ナサール「98万円〜」④2.5畳の「180〜200万円」「総額 230〜250万円」（ヤマハ公式の 2.5畳は Dr-35 標準壁 147万4千〜Dr-40 高壁 222万2千円）⑤導入の「追加費用 20〜50万円」と相場の記事の「約20万円」⑥ドラムの「防音工事 400〜800万円」、補助の「工事費の10〜30%・上限20〜50万円」、ローンの月々の例
+- やること: knowledge（`danbocchi-otodasu-size-ventilation`・`instrument-unit-guideline`・相場の記事の出典）を先に引き、足りない値はメーカー公式で調べて knowledge に足してから書く。title・description・導入の金額もそろえる。D値の目安は `bouon-dchiseinou-meyasu` と合わせる
+- 完了条件: 記事の数字がすべて出典つきか相場の記事と一致し、公開済み。直せない数字は消すか「公式で確かめる」に変え、理由を records に書く
 
 ### T-11 一戸建て騒音源別記事（保留）
 
