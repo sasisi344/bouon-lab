@@ -6,12 +6,12 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 19 | 6 |
+| data | 22 | 9 |
 | methods | 11 | 6 |
-| places | 2 | 2 |
+| places | 3 | 3 |
 | products | 23 | 16 |
 | reviews | 6 | 6 |
-| rules | 7 | 7 |
+| rules | 8 | 8 |
 | serp | 15 | 0 |
 
 期限切れの事実: 1件
@@ -28,6 +28,9 @@
 | bl-data-db-familiar-sound-scale | `data/db-familiar-sound-scale.md` | dBの大きさを身近な空間で例える基準（正本） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-instrument-unit-guideline | `data/instrument-unit-guideline.md` | 楽器別の防音室（ユニット）の目安 — 記事で使う数字の正本 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-musision-rent-props-2026-12 | `data/musision-rent-props-2026-12.md` | ミュージション公式の物件一覧の賃料レンジと、SUUMO の区市別の家賃相場（2026-12-14 確認） | ミュージション 家賃, ミュージション 川越, ミュージション 登戸, ミュージション 下北沢, 防音賃貸 家賃相場 一般賃貸, 防音プレミアム, SUUMO 家賃相場 | 事実の表（17行） | 2026-12-14 |
+| bl-data-regional-city-area-facts-2026-12 | `data/regional-city-area-facts-2026-12.md` | 地方都市の積雪・寒さ・震度と、新幹線などの所要時間（気象庁の平年値・過去の地震・JR の時刻表、2026-12-14 確認） | 金沢 積雪, 新潟 積雪, 札幌 積雪 最低気温, 熊本地震 震度7, 阪神淡路大震災 神戸 震度, 金沢 東京 新幹線 所要時間, 博多 熊本 新幹線 32分, 東京 新潟 1時間29分, 岡山 新大阪 新幹線 | 事実の表（8行） | 2026-12-14 |
+| bl-data-regional-city-portal-counts-2026-12 | `data/regional-city-portal-counts-2026-12.md` | 地方7都市の「防音」「楽器相談可」の賃貸の掲載件数（ニフティ不動産・エイブル、2026-12-14 確認） | 金沢 防音 賃貸 件数, 岡山 楽器相談可 件数, 熊本 楽器相談可, 広島 楽器可 賃貸 件数, 神戸 楽器相談可, 新潟 防音 賃貸 件数, 札幌 楽器相談可 賃貸, ニフティ不動産 防音, エイブル 楽器相談可 | 事実の表（15行） | 2026-12-14 |
+| bl-data-regional-city-rent-homes-2026-12 | `data/regional-city-rent-homes-2026-12.md` | 地方7都市（金沢・岡山・熊本・新潟・広島・神戸・札幌）の一般賃貸の家賃相場（LIFULL HOME'S、2026-12-14 確認） | 金沢 家賃相場, 岡山 家賃相場, 倉敷 家賃相場, 熊本 家賃相場, 新潟 家賃相場, 広島 家賃相場, 神戸 家賃相場, 札幌 家賃相場, 西宮 家賃相場, 地方都市 防音賃貸 家賃 | 事実の表（18行） | 2026-12-14 |
 | bl-data-research-2026-06-10-supplementary | `data/research-2026-06-10-supplementary.md` | 補足リサーチ（2026-06-10）— 権威性UP対象記事用データ収集 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-2026-11-27-jacres | `data/research-2026-11-27-jacres.md` | 日本住環境防音協会（JACReS）｜活動と住まい選びへの関係 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-research-2026-11-27-the-music-court-kyushu | `data/research-2026-11-27-the-music-court-kyushu.md` | 防音賃貸の物件記録｜THE MUSIC COURT（大阪）とリバーランドマーリエ（福岡） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
@@ -62,6 +65,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
+| bl-places-regional-city-music-spots-2026-12 | `places/regional-city-music-spots-2026-12.md` | 地方都市の音楽大学・練習場所・音楽イベント（広島・倉敷・札幌・金沢・新潟、2026-12-14 確認） | エリザベト音楽大学, くらしき作陽大学 音楽学部, 札幌大谷大学 音楽学科, 金沢市民芸術村 ミュージック工房, 島村楽器 かほく 練習室, 新潟ジャズストリート, 金沢 楽器 練習 24時間 | 事実の表（8行） | 2026-12-14 |
 | bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
 
@@ -110,6 +114,7 @@
 |---|---|---|---|---|---|
 | bl-rules-co2-oxygen-standards | `rules/co2-oxygen-standards.md` | 二酸化炭素・一酸化炭素・酸素の基準（建築物衛生法・事務所衛生基準規則・酸素欠乏症等防止規則・許容濃度） | CO2 1000ppm, 二酸化炭素 基準, 建築物衛生法 管理基準, 事務所衛生基準規則, 一酸化炭素 50ppm, 酸素欠乏 18%, 許容濃度 5000ppm, 防音室 酸欠 基準 | 事実の表（7行） | 2026-12-10 |
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
+| bl-rules-google-search-operators-2026-12 | `rules/google-search-operators-2026-12.md` | Google 検索の演算子（OR・-・site:・after:・intitle:・数値の範囲 ..・loc: ほか）の公式の説明 | Google 検索演算子, 検索演算子 OR 大文字, -site: 書き方, after: 日付, intitle:, 数値範囲 .., loc: location:, ウェブ検索の精度を高める, Google 検索の結果を絞り込む | 事実の表（11行） | 2026-12-14 |
 | bl-rules-noise-environmental-standard-and-tolerance | `rules/noise-environmental-standard-and-tolerance.md` | 騒音に係る環境基準（環境省）と「社会生活上受忍すべき限度」の言い方（最高裁 国道43号線訴訟） | 環境基準 騒音, 昼間55デシベル, 夜間45デシベル, 受忍限度, 社会生活上受忍すべき限度, 国道43号線 判決 | 事実の表（5行） | 2026-12-13 |
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
 | bl-rules-room-rental-start-checks | `rules/room-rental-start-checks.md` | 自分の部屋・防音室を時間貸しする前に確かめること（賃貸の転貸・予約サイトの手数料と責任・補償・確定申告） | レンタルスペース 転貸, 賃貸 時間貸し 承諾, スペースマーケット 手数料, インスタベース 手数料, レンタルスペース 保険, 副業 20万円 確定申告, 民法612条 | 事実の表（8行） | 2026-12-14 |
