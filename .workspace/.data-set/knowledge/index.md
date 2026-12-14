@@ -6,7 +6,7 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 15 | 2 |
+| data | 16 | 3 |
 | methods | 11 | 6 |
 | places | 2 | 2 |
 | products | 21 | 14 |
@@ -34,6 +34,7 @@
 | bl-data-sharehouse-canon | `data/sharehouse-canon.md` | シェアハウスの防音・楽器 — 記事で使う数字と言い方の正本 | シェアハウス 防音室, 楽器可 シェアハウス, シェアハウス 騒音, 音レント 契約期間 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-sharehouse-room-size-contract | `data/sharehouse-room-size-contract.md` | シェアハウスの個室の広さと契約期間（国交省の調査の引用） | シェアハウス 個室 広さ, シェアハウス 定期借家, 47.8%, シェアハウスに関する市場動向調査 | 事実の表（2行） | 2026-12-10 |
 | bl-data-soundproof-room-co2-canon | `data/soundproof-room-co2-canon.md` | 防音室の CO2・換気 — 記事で使う数字と試算の正本（案） | 防音室 酸欠, 防音室 CO2, 防音室 二酸化炭素, CO2 試算, 防音室 換気 計算, 有効換気量 23, 防音室 換気扇 能力 | 旧メモ（出典なし） | 2026-12-10 |
+| bl-data-streamer-rental-segments | `data/streamer-rental-segments.md` | 配信者向け賃貸の家賃・審査・入居者像（報道・取材記事の公表内容） | 配信者 賃貸 家賃, 配信者向け 防音賃貸 20万円, ゲーミングマンション, TRACK八丁堀, 配信者 賃貸 審査, VTuber 賃貸 審査, 配信者 多い マンション | 事実の表（5行） | 2026-12-14 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
 | bl-data-unit-room-canon | `data/unit-room-canon.md` | ユニット型防音室（ヤマハ・カワイ）— 記事で使う数字と言い方の正本 | ヤマハ カワイ 防音室 比較, セフィーネNS ナサール 価格, 音レント 料金, 防音室 ショールーム, 防音室 保証, ユニット型防音室 値段 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-vr-play-area | `data/vr-play-area.md` | VR のプレイエリアの広さ（Meta Quest・PS VR2 の公式値） | プレイエリア, ルームスケール, 静止モード, Quest 境界線, VR 何畳 | 事実の表（6行） | 2026-12-06 |
