@@ -9,10 +9,10 @@
 | data | 16 | 3 |
 | methods | 11 | 6 |
 | places | 2 | 2 |
-| products | 21 | 14 |
+| products | 22 | 15 |
 | reviews | 6 | 6 |
 | rules | 5 | 5 |
-| serp | 13 | 0 |
+| serp | 14 | 0 |
 
 期限切れの事実: 1件
 
@@ -34,7 +34,7 @@
 | bl-data-sharehouse-canon | `data/sharehouse-canon.md` | シェアハウスの防音・楽器 — 記事で使う数字と言い方の正本 | シェアハウス 防音室, 楽器可 シェアハウス, シェアハウス 騒音, 音レント 契約期間 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-sharehouse-room-size-contract | `data/sharehouse-room-size-contract.md` | シェアハウスの個室の広さと契約期間（国交省の調査の引用） | シェアハウス 個室 広さ, シェアハウス 定期借家, 47.8%, シェアハウスに関する市場動向調査 | 事実の表（2行） | 2026-12-10 |
 | bl-data-soundproof-room-co2-canon | `data/soundproof-room-co2-canon.md` | 防音室の CO2・換気 — 記事で使う数字と試算の正本（案） | 防音室 酸欠, 防音室 CO2, 防音室 二酸化炭素, CO2 試算, 防音室 換気 計算, 有効換気量 23, 防音室 換気扇 能力 | 旧メモ（出典なし） | 2026-12-10 |
-| bl-data-streamer-rental-segments | `data/streamer-rental-segments.md` | 配信者向け賃貸の家賃・審査・入居者像（報道・取材記事の公表内容） | 配信者 賃貸 家賃, 配信者向け 防音賃貸 20万円, ゲーミングマンション, TRACK八丁堀, 配信者 賃貸 審査, VTuber 賃貸 審査, 配信者 多い マンション | 事実の表（5行） | 2026-12-14 |
+| bl-data-streamer-rental-segments | `data/streamer-rental-segments.md` | 配信者向け賃貸の家賃・審査・入居者像（報道・取材記事の公表内容） | 配信者 賃貸 家賃, 配信者向け 防音賃貸 20万円, ゲーミングマンション, TRACK八丁堀, 配信者 賃貸 審査, VTuber 賃貸 審査, 配信者 多い マンション | 事実の表（11行） | 2026-12-14 |
 | bl-data-tower-mansion-sound-insulation-memo | `data/tower-mansion-sound-insulation-memo.md` | タワーマンションの防音性能：知見メモ |  | 旧メモ（出典なし） | 未確認 |
 | bl-data-unit-room-canon | `data/unit-room-canon.md` | ユニット型防音室（ヤマハ・カワイ）— 記事で使う数字と言い方の正本 | ヤマハ カワイ 防音室 比較, セフィーネNS ナサール 価格, 音レント 料金, 防音室 ショールーム, 防音室 保証, ユニット型防音室 値段 | 旧メモ（出典なし） | 2026-12-10 |
 | bl-data-vr-play-area | `data/vr-play-area.md` | VR のプレイエリアの広さ（Meta Quest・PS VR2 の公式値） | プレイエリア, ルームスケール, 静止モード, Quest 境界線, VR 何畳 | 事実の表（6行） | 2026-12-06 |
@@ -70,6 +70,7 @@
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（12行） | 2026-12-14 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
+| bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（26行） | 2026-12-10 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
@@ -115,6 +116,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
+| bl-serp-custom-home-housemaker-soundproof-intent-2026-12-14 | `serp/custom-home-housemaker-soundproof-intent-2026-12-14.md` | 「ハウスメーカー 防音」「大和ハウス 防音」「注文住宅 防音（室）」のサジェストと検索上位の意図（家の遮音か防音室か） | ハウスメーカー 防音 意図, 大和ハウス 防音 サジェスト, 注文住宅 防音室 サジェスト, 注文住宅 防音 サジェスト | 旧メモ（出典なし） | 2026-12-14 |
 | bl-serp-query-analysis-90days-20260324 | `serp/query-analysis-90days-20260324.md` | 90-Day Query Analysis Report (2025/12/22 - 2026/03/21) |  | 旧メモ（出典なし） | 未確認 |
 | — | `serp/search-console-20260315.csv` | search-console-20260315.csv |  | 生データ |  |
 | bl-serp-soundproof-rental-user-needs | `serp/soundproof-rental-user-needs.md` | 防音賃貸：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research |  | 旧メモ（出典なし） | 未確認 |
