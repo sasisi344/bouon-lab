@@ -37,9 +37,12 @@
 | ja | creator | `singer-instrumentalist-stream-soundproof` |  | 歌ってみたの録音をきれいにするには？自宅の防音・吸音とマイク設定 | 配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音 | `/ja/creator/singer-instrumentalist-stream-soundproof/` | false |
 | ja | creator | `soundproof-booth-cable-management` |  | 防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方 | 配信者, 防音室, ケーブル整理, 電源タップ, 配線 | `/ja/creator/soundproof-booth-cable-management/` | false |
 | ja | creator | `soundproof-booth-food-odor-management` |  | 防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順 | 防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス | `/ja/creator/soundproof-booth-food-odor-management/` | false |
+| ja | creator | `streamer-need-soundproof-rental` |  | 配信者に防音賃貸は必要？家賃の上乗せが見合う人と、一般賃貸＋ブースで足りる人 | 配信・実況, 防音賃貸, 騒音対策, 防音ブース | `/ja/creator/streamer-need-soundproof-rental/` | false |
 | ja | creator | `streamer-noise-complaint-response` |  | 配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで | 配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法 | `/ja/creator/streamer-noise-complaint-response/` | false |
 | ja | creator | `streamer-noise-quick-fix` |  | ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先 | 配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定 | `/ja/creator/streamer-noise-quick-fix/` | false |
 | ja | creator | `streamer-pet-noise-balance` |  | 配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ | 配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル | `/ja/creator/streamer-pet-noise-balance/` | false |
+| ja | creator | `streamer-rental-privacy-building` |  | 身バレが心配な配信者の賃貸選び｜「配信者向け」をうたう建物で確かめること | 配信・実況, 防音賃貸, 身バレ対策, VTuber | `/ja/creator/streamer-rental-privacy-building/` | false |
+| ja | creator | `streamer-rental-screening` |  | 配信者・VTuberの賃貸審査で聞かれること｜職業の伝え方と、申込み前に確かめる書類 | 配信・実況, 防音賃貸, VTuber, 賃貸審査 | `/ja/creator/streamer-rental-screening/` | false |
 | ja | creator | `streamer-rental-selection-guide` |  | 配信部屋の賃貸の選び方｜防音・回線・電源を内見で確かめるチェックリスト | 配信・実況, 防音賃貸, 騒音対策, ネット回線 | `/ja/creator/streamer-rental-selection-guide/` | false |
 | ja | creator | `streamer-soundproof-room-comprehensive-guide` |  | 配信者・VTuberのための防音対策｜ワンルームから防音室まで | 配信・実況, VTuber, ASMR, 防音室, キーボード騒音, 節税, マイク設定 | `/ja/creator/streamer-soundproof-room-comprehensive-guide/` | false |
 | ja | creator | `streaming-audio-first-low-budget` |  | 配信初心者がカメラより先に直すべき音質｜0円でできる優先順位 | 配信・実況, 音質改善, マイク, 初心者向け, 予算別対策 | `/ja/creator/streaming-audio-first-low-budget/` | false |
@@ -210,7 +213,7 @@
 | ja | soundproof-room | `clarinet-small-soundproof-room` |  | クラリネットは0.8畳の防音室で吹ける？ベルと譜面台の奥行きで判断 | クラリネット, 防音室, 管楽器 | `/ja/soundproof-room/clarinet-small-soundproof-room/` | false |
 | ja | soundproof-room | `compact-booth-under-1-5-tatami` |  | 防音室0.8畳で足りる？0.5〜1.5畳の小型でギター・歌・配信はできるか | 防音室, 小型防音室, 0.8畳, サイズ選び, ヤマハ | `/ja/soundproof-room/compact-booth-under-1-5-tatami/` | false |
 | ja | soundproof-room | `construction-types-cost-comparison` |  | 防音工事の種類と価格比較｜壁・床・開口部、業者の選び方まで | 防音工事, リフォーム, 価格比較, 防音壁 | `/ja/soundproof-room/construction-types-cost-comparison/` | false |
-| ja | soundproof-room | `custom-home-soundproof-builder-selection` |  | 注文住宅で防音室を作る依頼先｜ハウスメーカー4社の防音仕様と工務店・設計事務所の選び方 | 注文住宅, 防音室, ハウスメーカー, 工務店, 設計事務所, 家づくり | `/ja/soundproof-room/custom-home-soundproof-builder-selection/` | false |
+| ja | soundproof-room | `custom-home-soundproof-builder-selection` |  | 注文住宅で防音室を作る依頼先｜ハウスメーカー・工務店・設計事務所の選び方と契約前の確認 | 注文住宅, 防音室, ハウスメーカー, 工務店, 設計事務所, 家づくり | `/ja/soundproof-room/custom-home-soundproof-builder-selection/` | false |
 | ja | soundproof-room | `custom-home-soundproof-consultation-prep` |  | 注文住宅の家づくり相談で防音の要望を伝える方法｜防音室がなくても整理する5項目 | 注文住宅, 防音室, 家づくり, 相談窓口, 要望整理, 新築 | `/ja/soundproof-room/custom-home-soundproof-consultation-prep/` | false |
 | ja | soundproof-room | `custom-home-soundproof-room-layout` |  | 注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路 | 注文住宅, 間取り, 防音室, 新築, 戸建て, 換気 | `/ja/soundproof-room/custom-home-soundproof-room-layout/` | false |
 | ja | soundproof-room | `custom-home-soundproof-room-quote-check` |  | 注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表 | 注文住宅, 防音室, 防音工事, 見積もり, 遮音性能 | `/ja/soundproof-room/custom-home-soundproof-room-quote-check/` | false |
@@ -222,6 +225,7 @@
 | ja | soundproof-room | `hinged-soundproof-door-replacement` |  | 防音ドアの開き戸に交換できる？既存の枠を使う条件 | 防音ドア, 開き戸, 防音リフォーム | `/ja/soundproof-room/hinged-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `home-private-booth-guide` |  | 個室ブースを自宅に置くなら｜価格の目安と防音の限界、暑さ・設置の注意点 | 個室ブース, ワークブース, テレワーク, 在宅ワーク, Web会議, 防音ブース | `/ja/soundproof-room/home-private-booth-guide/` | false |
 | ja | soundproof-room | `home-theater-soundproof-room` |  | 防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用 | 防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室 | `/ja/soundproof-room/home-theater-soundproof-room/` | false |
+| ja | soundproof-room | `housemaker-soundproof-performance` |  | ハウスメーカーの家は防音性が高い？7社の公式の書き方と数値の読み方 | ハウスメーカー, 注文住宅, 遮音, 防音性能, 家づくり, 新築 | `/ja/soundproof-room/housemaker-soundproof-performance/` | false |
 | ja | soundproof-room | `hsp-soundproof-room-guide` |  | HSP・音過敏のための防音室の選び方｜D-40を目安にした遮音性能・換気・素材の確認ポイント | HSP, 音過敏, 防音室選び, 感覚過敏, 防音室 | `/ja/soundproof-room/hsp-soundproof-room-guide/` | false |
 | ja | soundproof-room | `interior-soundproof-door-replacement` |  | 室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方 | 防音ドア, 防音工事, 見積もり, 換気 | `/ja/soundproof-room/interior-soundproof-door-replacement/` | false |
 | ja | soundproof-room | `kawai-nasal-soundproof-room-guide` |  | カワイ防音室ナサールの価格と選び方｜構造・Dr値・ヤマハとの比較 | カワイ | `/ja/soundproof-room/kawai-nasal-soundproof-room-guide/` | false |
