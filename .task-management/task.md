@@ -44,7 +44,6 @@
 | T-86 | 着手可 | 3 | S | カード2枚（`reflection-filter`・`acoustic-panel-felmenon`）の文言・仕様・価格を現行品と数値に合わせる | Claude | — | — | inbox:I-18・I-44 | T-46 |
 | T-89 | 着手可 | 3 | M | `diy/soundproof-room-diy-cost` の材料費を、出典のある単価で計算し直す | 両方 | — | — | inbox:I-43 | records T-79・K-03 |
 | T-96 | 着手可 | 3 | M | 質量則の定数（−47 と −42.5）・段ボールの比と dB・spec-chart の出典のない値（合板・OSB・ALC の面密度、NRC、壁の Dr）をそろえる | Claude | — | — | inbox:I-40・I-41 | records T-70・K-22 |
-| T-97 | 着手可 | 3 | S | OTODASU II の「平均-20dB」と送料の表記、ピアノの音量（80〜90dB と 90〜100dB）、2畳の価格の範囲（130〜180万と140〜190万円）をそろえる | Claude | — | — | inbox:I-42 | records T-70 |
 | T-63 | 着手可 | 2 | M | 季節統計（`neighborhood-noise-seasonal-pattern-statistics`）を「騒音 苦情件数 推移」に答える記事へリライト（T-55 の noindex から変更） | 両方 | — | — | ユーザー | T-59・daily-post-2026-11・records T-55・records T-47・K-25 |
 | T-10 | ユーザー待ち | 2 | M | 住宅マッチング・注文住宅資料請求のCTA訴求（4本とも登録を確認済み。申請前の確認 → ユーザーが申請） | 両方 | — | — | ユーザー | T-33 |
 | T-04 | 着手可 | 3 | M | direct流入のbot疑い確認・除外、GA4の`purchase`の出どころ確認 | 両方 | — | — | 分析:2026-10 | T-31（旧W-19） |
@@ -245,12 +244,6 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - ②`free-cardboard-soundproof-tech:30` の「20分の1以下」→ 計算では約14〜28分の1。同32行の「5〜8dB程度」と `diy-substitute-materials` の約3dB（500Hz）
 - ③spec-chart の合板・OSB・ALC の面密度、32K・ロックウール・ウレタン・有孔ボードの NRC、壁構成の Dr は「目安」と明記済みで出典なし。一次情報が見つかれば差し替える
 - 完了条件: 定数がそろうか式が本文にあり、②が直って公開済み
-
-### T-97 OTODASU II・ピアノの音量・2畳の価格の食い違い（2026-11-26 起票、I-42）
-
-- ①OTODASU II の「平均-20dB（吸音材なし）」は公式で見つからない（-30dB は FAQ にあり）。`wind-string-instrument-booth-selection`・`streamer-soundproof-room-comprehensive-guide`・`soundproof-room-budget-selection-guide`。吸音材ありの「22.8万円」（計算は22.7万円）も直す ②送料の表記が公式の中で食い違う（記事では断定しない）
-- ③`bouon-dchiseinou-meyasu` の中でピアノの音量が 80〜90dB（正面1m）と 90〜100dB ④`soundproof-room-price-market` のセフィーネNS 77万円は、ヤマハ公式の 0.8畳の仕様ページで税込770,000円（本体）を 2026-11-26 に確認済み（T-93 の B11）。出典を公式に差し替え、107.8万円も公式で確かめる ⑤2畳の価格 `budget-selection-guide` 130〜180万円と `price-market` 140万〜190万円
-- 完了条件: 5点が直るか、直せない理由を書いて公開済み
 
 ### T-11 一戸建て騒音源別記事（保留）
 

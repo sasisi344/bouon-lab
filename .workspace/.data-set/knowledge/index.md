@@ -67,7 +67,7 @@
 |---|---|---|---|---|---|
 | bl-products-analysis-b2b-manufacturer-materials | `products/analysis-b2b-manufacturer-materials.md` | Research Analysis: B2B Soundproofing Materials & Global Manufacturers |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
-| bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（9行） | 2026-12-06 |
+| bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（12行） | 2026-12-14 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（26行） | 2026-12-10 |
