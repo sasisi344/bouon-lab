@@ -72,7 +72,7 @@
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（26行） | 2026-12-10 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
-| bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-10 |
+| bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-14 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
