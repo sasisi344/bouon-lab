@@ -112,7 +112,7 @@
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-noise-environmental-standard-and-tolerance | `rules/noise-environmental-standard-and-tolerance.md` | 騒音に係る環境基準（環境省）と「社会生活上受忍すべき限度」の言い方（最高裁 国道43号線訴訟） | 環境基準 騒音, 昼間55デシベル, 夜間45デシベル, 受忍限度, 社会生活上受忍すべき限度, 国道43号線 判決 | 事実の表（5行） | 2026-12-13 |
 | bl-rules-rental-restoration-floor | `rules/rental-restoration-floor.md` | 賃貸の原状回復と、床に敷く物（家具・カーペット）の扱い | 原状回復, 原状回復ガイドライン, 賃貸 床 敷物 | 事実の表（3行） | 2026-11-27 |
-| bl-rules-room-rental-start-checks | `rules/room-rental-start-checks.md` | 自分の部屋・防音室を時間貸しする前に確かめること（賃貸の転貸・予約サイトの手数料と責任・補償・確定申告） | レンタルスペース 転貸, 賃貸 時間貸し 承諾, スペースマーケット 手数料, インスタベース 手数料, レンタルスペース 保険, 副業 20万円 確定申告, 民法612条 | 事実の表（7行） | 2026-12-14 |
+| bl-rules-room-rental-start-checks | `rules/room-rental-start-checks.md` | 自分の部屋・防音室を時間貸しする前に確かめること（賃貸の転貸・予約サイトの手数料と責任・補償・確定申告） | レンタルスペース 転貸, 賃貸 時間貸し 承諾, スペースマーケット 手数料, インスタベース 手数料, レンタルスペース 保険, 副業 20万円 確定申告, 民法612条 | 事実の表（8行） | 2026-12-14 |
 | bl-rules-soundproof-room-fire-alarm | `rules/soundproof-room-fire-alarm.md` | 防音室と住宅用火災警報器（義務の範囲・メーカーの案内・単独型と連動型・マンションの自動火災報知設備） | 防音室 火災報知器, 防音室 火災警報器, 住宅用火災警報器 防音室, 連動型 火災警報器, 住警器, 防音室 消防法 | 事実の表（18行） | 2026-12-10 |
 | bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行）・期限切れ1 | 2026-11-30 |
 

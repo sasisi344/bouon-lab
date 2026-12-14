@@ -15,7 +15,7 @@
 | ja | business | `japan-bouonproof-marketnextasia` |  | 日本の防音技術はアジアのどこへ？中国・韓国・ベトナムへの展開 | アジア展開, 防音市場, 国際戦略, 配信・実況, 市場分析 | `/ja/business/japan-bouonproof-marketnextasia/` | false |
 | ja | business | `japan-soundproof-market-size` |  | 日本の防音市場の規模は？防音材約5.7億米ドルの対象と出典 | 市場規模, 防音業界, 配信者経済, テレワーク, シェアリングエコノミー, 副業 | `/ja/business/japan-soundproof-market-size/` | false |
 | ja | business | `privacy-pod-market-growth` |  | プライバシーポッド市場が伸びる背景 \| 企業・公共設置の実態と課題 | プライバシーポッド, ワーキングスペース, フリーアドレス, 防音室, オフィス設計 | `/ja/business/privacy-pod-market-growth/` | false |
-| ja | business | `shared-streaming-studio-growth-pricing-utilization` |  | シェア型配信スタジオが急成長｜利用料金の相場と稼働率の最新データ | 配信・実況, 利用料金, 稼働率 | `/ja/business/shared-streaming-studio-growth-pricing-utilization/` | false |
+| ja | business | `shared-streaming-studio-growth-pricing-utilization` |  | 防音室・空き部屋を時間貸しするには？貸す前の確認と公開事例 | 防音室, 防音賃貸, 費用 | `/ja/business/shared-streaming-studio-growth-pricing-utilization/` | false |
 | ja | business | `soundproof-market-esg-trend` |  | 防音市場にESGの波｜省エネ構造・循環素材がもたらす新トレンド | ESG, 省エネ, 循環素材, 防音市場, サステナビリティ | `/ja/business/soundproof-market-esg-trend/` | false |
 | ja | creator | `aircon-noise-mic` |  | エアコンの音がマイクに入るときの対策｜録音・ASMR・配信で変わる消し方 | マイクノイズ, 配信・実況, ASMR, ノイズ対策, 録音環境, 空調設備 | `/ja/creator/aircon-noise-mic/` | false |
 | ja | creator | `asmr-external-noise-elimination` |  | ASMR収録の部屋づくり｜外音の消し方と防音ブースの選び方 | ASMR, VTuber, 配信・実況, 外音対策, 防音室, 防音対策 | `/ja/creator/asmr-external-noise-elimination/` | false |
