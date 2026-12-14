@@ -197,7 +197,7 @@
 | ja | soundproof-rental | `share-house-soundproof-room` |  | シェアハウスの防音室｜防音室付き・楽器OKの物件はどれくらいある？ | シェアハウス, 防音室, 楽器可賃貸, 防音賃貸, 楽器OK | `/ja/soundproof-rental/share-house-soundproof-room/` | false |
 | ja | soundproof-rental | `single-living-soundproof-rental-guide` |  | 防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル | 防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸 | `/ja/soundproof-rental/single-living-soundproof-rental-guide/` | false |
 | ja | soundproof-rental | `soundproof-rental-brand-comparison` |  | 防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い | 防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸 | `/ja/soundproof-rental/soundproof-rental-brand-comparison/` | false |
-| ja | soundproof-rental | `soundproof-rental-cost-performance-guide` |  | 防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる | 防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し | `/ja/soundproof-rental/soundproof-rental-cost-performance-guide/` | false |
+| ja | soundproof-rental | `soundproof-rental-cost-performance-guide` |  | 防音賃貸の家賃相場は？首都圏1Kの中央値は約10万円、通勤も含めて比べる方法 | 防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し | `/ja/soundproof-rental/soundproof-rental-cost-performance-guide/` | false |
 | ja | soundproof-rental | `soundproof-space-rental-guide` |  | 防音スペースのレンタルとは？5種類の料金の目安と用途別の選び方・探し方 | 防音スペース, レンタルスペース, 音楽スタジオ, 個室ブース, 楽器練習, 配信・実況, Web会議 | `/ja/soundproof-rental/soundproof-space-rental-guide/` | false |
 | ja | soundproof-rental | `structure-rc-src-wood-soundproof-rental` |  | 鉄筋コンクリートの防音賃貸なら静か？RC・SRC・鉄骨・木造の音の違い | 防音賃貸, 防音マンション, 遮音性能, D値, 木造アパート | `/ja/soundproof-rental/structure-rc-src-wood-soundproof-rental/` | false |
 | ja | soundproof-rental | `upstairs-footsteps-noise` |  | 上の階の足音がドスドスうるさい｜なぜ響くのか、自分でできる対策と管理会社への伝え方 | 足音, 床衝撃音, 騒音トラブル, 管理会社, 睡眠 | `/ja/soundproof-rental/upstairs-footsteps-noise/` | false |
