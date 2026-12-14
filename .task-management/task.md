@@ -26,7 +26,7 @@
 | T-103 | 着手可 | 2 | M | 配信音質の既存記事リライト。新規のマイクノイズ・反響／生活音・宅録の3本は 2026-12-10 公開済み | 両方 | 12/08〜 | — | ユーザー | K-35〜K-38・K-42・K-50（反響） |
 | T-105 | 着手可 | 2 | M | 騒音の受け皿3本のリライト（上の階の足音 69位・室外機 57位・耳栓 16位） | 両方 | 12/10〜 | — | ユーザー | K-23・K-27・K-30 |
 | T-111 | 着手可 | 2 | L | 長文記事を検索意図ごとに分ける。シェアハウス・耳と換気・外の音・カーテン、ヤマハ／カワイ第1段を公開済み。次はユニット型防音室の第2段 | 両方 | 12/11〜 | — | ユーザー | T-105・QFOクラスタ棚卸し |
-| T-112 | 着手可 | 1 | M | QFO 改善｜ドア・窓クラスタへ既存記事から案内を足す | Codex | — | — | ユーザー | K-14・K-15・T-104・T-111 |
+| T-112 | 公開待ち | 1 | M | QFO 改善｜ドア・窓クラスタへ既存記事から案内を足す | Codex | — | — | ユーザー | K-14・K-15・T-104・T-111 |
 | T-113 | 着手可 | 1 | M | QFO 新規｜窓の防音シートはどこに使い、何に効くか | Codex | — | — | ユーザー | K-14・K-10・T-112 |
 | T-114 | 着手可 | 2 | M | QFO 新規｜防音ドアのパッキン・戸当たりの交換判断 | Codex | — | — | ユーザー | K-15・T-104・T-112 |
 | T-115 | 着手可 | 2 | M | QFO 新規｜取り外せる窓の防音ボードを自作できるか | Codex | — | — | ユーザー | K-14・T-113 |
@@ -45,6 +45,7 @@
 | T-89 | 着手可 | 3 | M | `diy/soundproof-room-diy-cost` の材料費を、出典のある単価で計算し直す | 両方 | — | — | inbox:I-43 | records T-79・K-03 |
 | T-96 | 着手可 | 3 | M | 質量則の定数（−47 と −42.5）・段ボールの比と dB・spec-chart の出典のない値（合板・OSB・ALC の面密度、NRC、壁の Dr）をそろえる | Claude | — | — | inbox:I-40・I-41 | records T-70・K-22 |
 | T-121 | 着手可 | 2 | M | `soundproof-room/soundproof-room-budget-selection-guide` の出典のない数字（簡易ブースの D-15〜25、中古の価格と移設費、2.5畳の価格と総額、補助・ローンの例など）を公式と相場の記事に合わせて直すリライト | Claude | — | — | records T-97 | T-97・T-89・`money/soundproof-room-price-market` |
+| T-122 | 着手可 | 3 | M | `business/shared-streaming-studio-growth-pricing-utilization` を「間借り（自分の防音室・部屋を時間貸しする）」の入口に作り直す。出典は成功例（実在の事業者の公開事例）を重視し、出典のない稼働率・市場予測を入れ替える | 両方 | — | — | ユーザー | T-111・QFO 点検 2026-12-14 §2.3 |
 | T-63 | 着手可 | 2 | M | 季節統計（`neighborhood-noise-seasonal-pattern-statistics`）を「騒音 苦情件数 推移」に答える記事へリライト（T-55 の noindex から変更） | 両方 | — | — | ユーザー | T-59・daily-post-2026-11・records T-55・records T-47・K-25 |
 | T-10 | ユーザー待ち | 2 | M | 住宅マッチング・注文住宅資料請求のCTA訴求（4本とも登録を確認済み。申請前の確認 → ユーザーが申請） | 両方 | — | — | ユーザー | T-33 |
 | T-04 | 着手可 | 3 | M | direct流入のbot疑い確認・除外、GA4の`purchase`の出どころ確認 | 両方 | — | — | 分析:2026-10 | T-31（旧W-19） |
@@ -254,6 +255,13 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - やること: knowledge（`danbocchi-otodasu-size-ventilation`・`instrument-unit-guideline`・相場の記事の出典）を先に引き、足りない値はメーカー公式で調べて knowledge に足してから書く。title・description・導入の金額もそろえる。D値の目安は `bouon-dchiseinou-meyasu` と合わせる
 - 完了条件: 記事の数字がすべて出典つきか相場の記事と一致し、公開済み。直せない数字は消すか「公式で確かめる」に変え、理由を records に書く
 
+### T-122 配信スタジオの記事を間借りの入口に作り直す（2026-12-14 起票）
+
+- ゴール: 表示0の `business/shared-streaming-studio-growth-pricing-utilization` を、需要を細かく分けた「間借り」（自分の防音室や部屋を配信・練習に時間貸しする）の入口にする
+- 背景: 2026-12-14 の QFO 点検（`.workspace/harness/audit/2026-12-14-QFO-all.md` §2.3）で、稼働率・ユーザー層・都市別・市場予測の5節が出典のない推定と分かった。ユーザー判断で、その回は作り直さず既存記事と相互リンクだけにした（`75beb83`）。ユーザー: 「需要を細分化すれば間借りビジネスに発展できる」「出典で重視したいのは成功例」
+- やること: hb-collect でサジェスト（間借り・時間貸し・防音室 貸す・スペース 貸し出し 防音 等）と上位10件 → hb-research で実在の事業者・貸し手の公開事例（部屋の広さ・料金・稼働・掲載サイト）を出典つきで knowledge に → アウトラインで「どんな条件の部屋なら貸せたか」を読者が当てはめられる形に。推定の5節は成功例の数字に入れ替えるか削る
+- 完了条件: 公開と、HQ への公開日・URL の連絡（測定は公開14日後）
+
 ### T-11 一戸建て騒音源別記事（保留）
 
 - [ ] 一戸建て騒音源別記事（ピアノ／室外機／ペット）、`japan-soundproof-housing` カテゴリの賃貸文化記事は実需データ待ちのため保留
@@ -339,6 +347,7 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 12/10: 4本目を公開（`8bd4909`、deploy 成功）。親 `diy/soundproof-curtain-effect` を効く音・付け方の地図に、新規 `diy/soundproof-curtain-not-working`（意味ない・効果ない）・`diy/nitori-soundproof-curtain`（ニトリ3商品。価格は 12/10 確認、RD120 は期間限定 12/13 まで）。「遮音カーテン 違い」は親の FAQ（業界の定義なし）。knowledge `products/nitori-soundproof-curtain.md`・`methods/curtain-sound-terms-and-claims.md`。HQ の測定は H-76（2026-12-24）。次は計画の5本目 `yamaha-soundproof-room-price`。**RD120 の 12/14 以降の価格を C に反映する**
 - 12/10: ユーザー指示で防音カーテンの記事群を組み直し（v2、`4f373f9`、執筆は Codex）。新規 `diy/what-is-soundproof-curtain`（とは）・`diy/soundproof-curtain-store`（店で見て買える。ニトリ・カインズ・コーナン、島忠・DCM オンラインは見つからず、無印・しまむら・ドンキは未確認なので書いていない）。親の title を効く音と付け方に。おすすめは通販の比較に絞った。重なり11件を正の記事1本に寄せた（設計 `.workspace/codex/outlines/2026-12-10-T-111-curtain-cluster-v2.md`）。`hsp-soundproof-curtain-guide` は別セッションで `hsp-soundproof-room-guide` へ統合・301 済みのため触れていない
 - 12/10: ヤマハ・カワイの計画（`.workspace/codex/outlines/2026-12-10-T-111-unit-room-plan.md`、新規8本＋既存6本の直し、4段）をユーザーが承認。第1段を公開（`c56be83`）: 新規 `soundproof-room/unit-soundproof-room-guide`（地図）・`soundproof-room/yamaha-vs-kawai-soundproof-room`（比較）、ヤマハ価格・カワイ・メーカー比較の直し。数字の正本 `knowledge/data/unit-room-canon.md`（価格はメーカー発表が正。ヤマハ18型番の仕様と音レント・MC プランを CC が公式で確認。MC の新品は受付停止中）。HQ の測定は H-78。地図と比較には N2〜N7 の `{/* LINK: … */}` を置いた（公開したら差し替える）。次は第2段（購入・レンタル・リースの判断、音レントの料金、N6 中古）
+- 12/14: 計画の「縮める」4本のうち、reform-cost-by-tatami・soundproof-rental-cost-performance-guide・soundproof-subsidy-check-guide を縮めた。shared-streaming-studio はユーザー判断でリンクだけ（作り直しは T-122）。8本目 `creator/streamer-rental-selection-guide` は、ユーザー方針（予算・収入別、プライバシーの観点でセグメントの入口に分ける）でアウトライン作成中（`.workspace/codex/outlines/2026-12-14-T-111-streamer-rental-split.md`）。6000字以上は 12/14 時点で260本中20本（親がまだ長い6本は 12/24〜26 の測定のあとに再点検）
 - 完了条件: 計画の「分ける」8本が公開され、HQ に公開日と URL を返した（1テーマ目は 12/10 に済み）
 
 ### T-112 QFO 改善｜ドア・窓クラスタへ既存記事から案内を足す（2026-12-10 起票）
