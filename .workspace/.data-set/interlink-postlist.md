@@ -93,7 +93,7 @@
 | ja | diy | `soundproof-curtain-recommend` |  | 防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較 | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-recommend/` | false |
 | ja | diy | `soundproof-curtain-store` |  | 防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方 | 防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/soundproof-curtain-store/` | false |
 | ja | diy | `soundproof-room-diy-cost` |  | 自作防音室の費用内訳｜材料費だけでいくらかかる？ | DIY防音, 費用 | `/ja/diy/soundproof-room-diy-cost/` | false |
-| ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
+| ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
 | ja | diy | `treadmill-apartment-soundproofing-layering` |  | マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方 | ランニングマシーン, マンション, 振動対策, 苦情回避 | `/ja/diy/treadmill-apartment-soundproofing-layering/` | false |
 | ja | diy | `what-is-soundproof-curtain` |  | 防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/what-is-soundproof-curtain/` | false |
@@ -194,7 +194,7 @@
 | ja | soundproof-rental | `share-house-soundproof-room` |  | シェアハウスの防音室｜防音室付き・楽器OKの物件はどれくらいある？ | シェアハウス, 防音室, 楽器可賃貸, 防音賃貸, 楽器OK | `/ja/soundproof-rental/share-house-soundproof-room/` | false |
 | ja | soundproof-rental | `single-living-soundproof-rental-guide` |  | 防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル | 防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸 | `/ja/soundproof-rental/single-living-soundproof-rental-guide/` | false |
 | ja | soundproof-rental | `soundproof-rental-brand-comparison` |  | 防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い | 防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸 | `/ja/soundproof-rental/soundproof-rental-brand-comparison/` | false |
-| ja | soundproof-rental | `soundproof-rental-cost-performance-guide` |  | 防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】 | 防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し | `/ja/soundproof-rental/soundproof-rental-cost-performance-guide/` | false |
+| ja | soundproof-rental | `soundproof-rental-cost-performance-guide` |  | 防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる | 防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し | `/ja/soundproof-rental/soundproof-rental-cost-performance-guide/` | false |
 | ja | soundproof-rental | `soundproof-space-rental-guide` |  | 防音スペースのレンタルとは？5種類の料金の目安と用途別の選び方・探し方 | 防音スペース, レンタルスペース, 音楽スタジオ, 個室ブース, 楽器練習, 配信・実況, Web会議 | `/ja/soundproof-rental/soundproof-space-rental-guide/` | false |
 | ja | soundproof-rental | `structure-rc-src-wood-soundproof-rental` |  | 鉄筋コンクリートの防音賃貸なら静か？RC・SRC・鉄骨・木造の音の違い | 防音賃貸, 防音マンション, 遮音性能, D値, 木造アパート | `/ja/soundproof-rental/structure-rc-src-wood-soundproof-rental/` | false |
 | ja | soundproof-rental | `upstairs-footsteps-noise` |  | 上の階の足音がドスドスうるさい｜なぜ響くのか、自分でできる対策と管理会社への伝え方 | 足音, 床衝撃音, 騒音トラブル, 管理会社, 睡眠 | `/ja/soundproof-rental/upstairs-footsteps-noise/` | false |

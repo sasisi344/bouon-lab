@@ -9,7 +9,7 @@
 | data | 15 | 2 |
 | methods | 11 | 6 |
 | places | 2 | 2 |
-| products | 20 | 13 |
+| products | 21 | 14 |
 | reviews | 6 | 6 |
 | rules | 5 | 5 |
 | serp | 13 | 0 |
@@ -85,6 +85,7 @@
 | bl-products-store-soundproof-curtains | `products/store-soundproof-curtains.md` | 店で見て買える防音・遮音カーテン（カインズ・コーナン・島忠/ホームズ・IKEA・無印良品・DCM・しまむら・ドン・キホーテ）の商品・価格・遮音の説明・返品・店頭の仕組み | 防音カーテン 店頭, 遮音カーテン ホームセンター, カインズ 遮音カーテン, ニューコスモ, ノブレス, まどか, コーナン LIFELEX 遮音, リポス, ブレゾ, IKEA 吸音カーテン, 無印 カーテン 遮音, 量販店 防音カーテン | 事実の表（26行） | 2026-12-10 |
 | bl-products-unit-soundproof-room-ventilation | `products/unit-soundproof-room-ventilation.md` | ユニット防音室の換気扇（ヤマハ アビテックス セフィーネNS・カワイ ナサール）の標準・オプションと換気量 | 防音室 換気扇, セフィーネNS 換気扇, 有効換気量 23, ナサール 換気扇, カワイ 防音室 換気, 防音フード, 換気フード, 防音室 換気扇 標準 | 事実の表（10行） | 2026-12-10 |
 | bl-products-vr-floor-mat-candidates | `products/vr-floor-mat-candidates.md` | VR のプレイエリアに敷くマットの候補（防振ゴムマット・防音マット・VR 用プレイマット） | VR マット, 防振ゴムマット, ゴムマット 10mm, 防音マットZS, VR プレイマット, DEVASO VR マット | 事実の表（9行） | 2026-12-06 |
+| bl-products-window-work-scope | `products/window-work-scope.md` | 窓の工事の3種類（内窓を足す・ガラスだけ交換・外窓交換のカバー工法）の呼び方・工事の範囲・工期の目安（YKK AP・LIXIL 公式） | 内窓 ガラス交換 外窓交換 違い, カバー工法, かんたんマドリモ, リプラス, インプラス, ウチリモ, アタッチメント付複層ガラス, 窓リフォーム 工事 範囲, 窓 工期 | 事実の表（11行） | 2026-12-14 |
 | bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（69行） | 2026-12-10 |
 
 ## reviews

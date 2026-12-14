@@ -81,6 +81,7 @@
   - [吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント](/ja/diy/gamer-acoustic-placement/) `吸音材, ルームアコースティック, 配信・実況, DIY防音`
   - [自作防音室の費用内訳｜材料費だけでいくらかかる？](/ja/diy/soundproof-room-diy-cost/) `DIY防音, 費用`
   - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
+  - [遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
   - [遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる](/ja/diy/sound-insulation-sheet-compare/) `遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸`
   - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
   - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
@@ -101,7 +102,6 @@
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
   - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
   - [防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定](/ja/diy/diy-substitute-materials-daiso-plastic-board/) `DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール`
   - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
@@ -212,7 +212,7 @@
   - [防音スペースのレンタルとは？5種類の料金の目安と用途別の選び方・探し方](/ja/soundproof-rental/soundproof-space-rental-guide/) `防音スペース, レンタルスペース, 音楽スタジオ, 個室ブース, 楽器練習, 配信・実況, Web会議`
   - [防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル](/ja/soundproof-rental/single-living-soundproof-rental-guide/) `防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸`
   - [防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い](/ja/soundproof-rental/soundproof-rental-brand-comparison/) `防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸`
-  - [防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
+  - [防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
   - [防音賃貸の家賃相場はどう決まる？13都市統計の読み方](/ja/soundproof-rental/rental-price-index-13cities-soundproof/) `防音賃貸, 家賃相場, 賃貸統計, 相場調査`
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
@@ -388,6 +388,7 @@
   - [自作防音室の費用内訳｜材料費だけでいくらかかる？](/ja/diy/soundproof-room-diy-cost/) `DIY防音, 費用`
   - [自宅に防音室がなくても「一人になれる空間」を作る4つの方法｜40〜60代の予算別ガイド](/ja/money/quiet-space-budget-decision-guide/) `防音室, 子育て世代, 趣味の時間, 予算別, DIY防音`
   - [自分の部屋を防音室にしたい？DIYの壁防音と専門工事の現実的な選択肢](/ja/diy/diy-wall-soundproofing-room-guide/) `DIY防音, 壁防音, 防音賃貸, 防音工事`
+  - [遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
   - [遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる](/ja/diy/sound-insulation-sheet-compare/) `遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸`
   - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
   - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
@@ -407,7 +408,6 @@
   - [防音ドアの交換は一人でできる？自分でできる作業と業者の選び方](/ja/soundproof-room/soundproof-door-replacement-diy-or-contractor/) `防音ドア, DIY防音, 業者選び`
   - [防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順](/ja/diy/window-soundproof-diy-inner-window/) `窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸`
   - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
   - [防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル](/ja/soundproof-room/proofroom-soudmore-manual/) `防音室, 騒音対策, DIY防音, メンテナンス`
   - [防音室の解体・処分費用はいくら？DIYのリスクと買取との比較](/ja/soundproof-room/soundproof-room-demolition-guide/) `防音室, 解体, 処分, 廃棄, 費用, DIY防音`
   - [防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定](/ja/diy/diy-substitute-materials-daiso-plastic-board/) `DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール`
@@ -455,7 +455,7 @@
   - [防音室 賃貸 神奈川の相場・人気エリア・選び方【2026年最新】](/ja/local/kanagawa-soundproof-rental-guide/) `防音賃貸, 神奈川, 横浜, 川崎, 家賃相場`
   - [防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル](/ja/soundproof-rental/single-living-soundproof-rental-guide/) `防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸`
   - [防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い](/ja/soundproof-rental/soundproof-rental-brand-comparison/) `防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸`
-  - [防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
+  - [防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
   - [防音賃貸の家賃相場はどう決まる？13都市統計の読み方](/ja/soundproof-rental/rental-price-index-13cities-soundproof/) `防音賃貸, 家賃相場, 賃貸統計, 相場調査`
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
@@ -580,7 +580,7 @@
   - [防音室 賃貸 埼玉の相場・人気エリア・選び方【2025年最新】](/ja/local/saitama-soundproof-rental-guide/) `防音賃貸, 埼玉, さいたま, 川口, 家賃相場`
   - [防音室 賃貸 神奈川の相場・人気エリア・選び方【2026年最新】](/ja/local/kanagawa-soundproof-rental-guide/) `防音賃貸, 神奈川, 横浜, 川崎, 家賃相場`
   - [防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル](/ja/soundproof-rental/single-living-soundproof-rental-guide/) `防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸`
-  - [防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
+  - [防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
   - [防音賃貸の家賃相場はどう決まる？13都市統計の読み方](/ja/soundproof-rental/rental-price-index-13cities-soundproof/) `防音賃貸, 家賃相場, 賃貸統計, 相場調査`
   - [防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件](/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/) `防音賃貸, 子育て, 生活音, 家賃相場, 物件探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
@@ -697,12 +697,12 @@
   - [DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理](/ja/diy/diy-soundproofing-tips/) `DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計`
   - [ドアの防音対策は隙間から｜隙間テープ・防音シート・カーテンを賃貸で試す順番](/ja/diy/door-soundproof/) `DIY防音, 隙間テープ, 遮音シート, 防音カーテン, 原状回復`
   - [階下から足音の苦情が来たら？ジョイントマットで防げない理由と正しい対策](/ja/knowledge/vibration-reduction-science/) `重量床衝撃音, L等級, 防振構造, 遮音シート`
+  - [遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
   - [遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる](/ja/diy/sound-insulation-sheet-compare/) `遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸`
   - [遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因](/ja/diy/sound-insulation-sheet-effect/) `遮音シート, DIY防音, 質量則, 面密度, 防音賃貸`
   - [遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順](/ja/diy/sound-insulation-sheet-wall-install/) `遮音シート, DIY防音, 防音賃貸, 原状回復`
   - [窓の防音シートは効果がある？ガラス・窓枠・レールで選ぶ使い方](/ja/diy/window-soundproof-sheet/) `窓の防音, 防音シート, 遮音シート, 賃貸, DIY防音`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
-  - [防音室DIYの落とし穴。「遮音シート」の重さで自作ブースが崩壊しないためのフレーム補強術](/ja/diy/soundproof-sheet-heavy-diy-tips/) `遮音シート, DIY防音, フレーム補強, 失敗しないコツ`
 
 ### ja / 床衝撃音（10件）
 
@@ -882,7 +882,7 @@
   - [ミュージションの家賃は？6.9万円〜の掲載例と入居審査の流れ](/ja/soundproof-rental/musision-comprehensive-guide/) `ミュージション, 防音賃貸, 24時間演奏, 配信・実況, 評判`
   - [防音賃貸で一人暮らし｜1K・1LDKの家賃目安と予算別に選べる防音レベル](/ja/soundproof-rental/single-living-soundproof-rental-guide/) `防音賃貸, 一人暮らし, 家賃相場, ミュージション, 楽器可賃貸`
   - [防音賃貸のおすすめブランド比較｜ミュージション・ラシクラスほかの違い](/ja/soundproof-rental/soundproof-rental-brand-comparison/) `防音賃貸, ミュージション, ラシクラス, 物件探し, 楽器可賃貸`
-  - [防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
+  - [防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
 
 ### ja / 外音対策（6件）
@@ -1709,7 +1709,7 @@
 ### ja / 部屋探し（2件）
 
   - [【調査報告】首都圏における高性能防音賃貸市場の定量的分析（2025-2026）](/ja/soundproof-rental/report-japan-soundproof-rental-market-needs/) `防音賃貸, 市場調査, ミュージション, リブラン, 部屋探し`
-  - [防音賃貸の家賃相場はいくら？コスパ・通勤・実用性で選ぶ完全ガイド【2026】](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
+  - [防音賃貸の家賃相場は？首都圏1Kの中央値は10.3万円、通勤込みの実質コストで比べる](/ja/soundproof-rental/soundproof-rental-cost-performance-guide/) `防音賃貸, 家賃相場, コスパ, 通勤, ミュージション, 部屋探し`
 
 ### ja / 防音（2件）
 
