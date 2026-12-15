@@ -112,7 +112,6 @@
 | ja | knowledge | `biophilic-acoustics` |  | 苔の吸音効果はどのくらい？研究データで見る防音との違いと壁への取り入れ方 | 吸音材, 苔, 吸音パネル, インテリア, メンタルヘルス | `/ja/knowledge/biophilic-acoustics/` | false |
 | ja | knowledge | `building-fire-law-soundproof-room` |  | 防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点 | 防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税 | `/ja/knowledge/building-fire-law-soundproof-room/` | false |
 | ja | knowledge | `coincidence-effect-soundproofing` |  | 壁を厚くしたのに声だけ漏れる｜コインシデンス効果と質量則の限界 | コインシデンス効果, 質量則, 遮音理論, 技術解説 | `/ja/knowledge/coincidence-effect-soundproofing/` | false |
-| ja | knowledge | `d-value-truth-and-myths` |  | D値の嘘と本当｜dBとの違いとカタログ値の落とし穴、防音室選びで失敗しない見方 | D値, 遮音等級, 遮音性能, 防音室, 技術解説 | `/ja/knowledge/d-value-truth-and-myths/` | false |
 | ja | knowledge | `d-value-vs-rw-value-confusion` |  | D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由 | D値, Rw値, 遮音等級, 技術解説, 海外製品 | `/ja/knowledge/d-value-vs-rw-value-confusion/` | false |
 | ja | knowledge | `db-reduction-familiar-sound-scale` |  | 防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表 | デシベル, D値, 騒音, 防音室, 体感比較 | `/ja/knowledge/db-reduction-familiar-sound-scale/` | false |
 | ja | knowledge | `floor-soundproof-rating` |  | 床の防音等級はL-45で足りる？パタパタ音とドンドン響く足音の違い | 遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション | `/ja/knowledge/floor-soundproof-rating/` | false |

@@ -79,6 +79,7 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 2026-12-15 整理: T-44・T-45 は 12/05 の m11 で「継続」と判定され（HQ `seo/analysis/2026-11-bouon-lab-m11.md` §3）、バッチ4は始めてよい（inbox I-56）。ただし T-45 バッチ1の4本（`soundproof-room-loan-guide`・`sound-reduction-simulation`・`wooden-apartment-soundproof-guide`・`soundproof-sheet-heavy-diy-tips`）が未登録なので、バッチ4は公開から1か月後に対象の登録を確かめる（inbox I-60）。loan-guide は T-131、simulation の1文は T-125
 - 完了条件: フェーズごとに計画書の「状態」を更新。フェーズ3を終えたら直した日付を書き、翌々月の月次解析で表示・CTR・順位を前月と比べる
 - 2026-12-15 要否の確認（ユーザー指示）: 「私」のない97本のうち67本は 11/14 以降の分解・出典そろえ・QFO で書き直し済み。手つかず30本は3か月の表示が合わせて28（サイトの約0.7%）で、20本は0。バッチ4として一括ではやらず、QFO の点検（`.workspace/harness/audit/2026-12-15-T-43-untouched-qfo.md`）の判定で1本ずつ扱う。統合の候補3本のユーザー判断: ゲーム実況の音の種類は配信の記事があるので回避、防音賃貸の市場調査は地域まとめがあるので回避、D値は専用の記事（bouon-dchiseinou-meyasu）へ
+- 2026-12-15 実施: `creator/game-streamer-sound-types` を音の種類（届く先と効く手段）に絞って語り手ごと書き直し、`knowledge/d-value-truth-and-myths` を `soundproof-room/bouon-dchiseinou-meyasu` に統合して301（H2「D値とdBの違いと、防音室のカタログ値を確かめる項目」、リンク14本付け替え）。`bouonrental-market-research2025` はそのまま。残りの判定は audit の表で1本ずつ
 
 ### T-48 文体のトーン変更と Bing の順位改善（2026-11-02）
 

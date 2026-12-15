@@ -7,9 +7,9 @@
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 24 | 11 |
-| methods | 17 | 12 |
+| methods | 19 | 14 |
 | places | 7 | 7 |
-| products | 31 | 25 |
+| products | 32 | 26 |
 | reviews | 9 | 9 |
 | rules | 9 | 9 |
 | serp | 15 | 0 |
@@ -57,9 +57,11 @@
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-co2-ventilation-calculation | `methods/co2-ventilation-calculation.md` | 防音室の CO2 試算に使う前提（外気の濃度・1人の呼出量・換気量の考え方） | CO2 試算, 呼出量, 0.022, 必要換気量 30㎥, 外気 420ppm, 防音室 酸欠 計算 | 事実の表（2行） | 2026-12-10 |
 | bl-methods-curtain-sound-terms-and-claims | `methods/curtain-sound-terms-and-claims.md` | カーテンの「遮音」「防音」の言葉と、遮音性能の表示（○dB・○％）の根拠・試験方法 | 遮音カーテン 防音カーテン 違い, 遮音 防音 吸音 違い, カーテン ○%カット, カーテン 遮音 試験方法, JIS L 1055, JIS A 1416 カーテン, 遮光1級 基準 | 事実の表（11行） | 2026-12-10 |
+| bl-methods-d-value-db-basics | `methods/d-value-db-basics.md` | D値（遮音等級）と dB（音圧レベル）の違い・室間音圧レベル差の決まり方 | D値 dB 違い, D値とは, 遮音等級, 室間音圧レベル差, 空気音遮断性能, 音圧レベル, デシベル, 音響透過損失 違い, Dr値 カタログ値 | 事実の表（5行） | 2026-12-15 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-mass-law | `methods/mass-law.md` | 質量則の式（垂直入射と実際に近い入射条件） | 質量則, マスの法則, 透過損失の計算, 垂直入射, 音場入射, ランダム入射, 42.5, 47 | 事実の表（5行） | 2026-12-15 |
+| bl-methods-mic-cardioid-polar-pattern | `methods/mic-cardioid-polar-pattern.md` | 単一指向性（カーディオイド）マイクの感度の向きとピックアップ角度 | カーディオイド, 単一指向性, 指向性 背面, マイク 背面 感度, ピックアップ角度, ポーラーパターン | 事実の表（2行） | 2026-12-15 |
 | bl-methods-podcast-dynamic-vs-condenser-mic | `methods/podcast-dynamic-vs-condenser-mic.md` | ダイナミックマイクとコンデンサーマイクの選び分け（防音していない部屋での収録）とファンタム電源 | ダイナミックマイク 理由, コンデンサーマイク ファンタム電源, ポッドキャスト マイク 2人, 部屋 反響 ダイナミック, ファンタム電源 とは | 事実の表（2行） | 2026-12-15 |
 | bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（10行） | 2026-12-15 |
 | bl-methods-room-acoustics-sources | `methods/room-acoustics-sources.md` | 部屋の音響の一次の出典の要旨（QSC・GIK・Violet Recording・PHILE WEB・農林水産省の音速） | 定在波, 吸音しすぎ, 拡散, ベーストラップ, 音速 340, 壁 隅 低音 6dB 18dB, 柏手, デッドな部屋 | 事実の表（7行） | 2026-12-15 |
@@ -97,6 +99,7 @@
 | bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（27行） | 2026-12-15 |
+| bl-products-logicool-m240-silent | `products/logicool-m240-silent.md` | ロジクール M240 Silent（静音マウス、SilentTouch）のクリック音の公表値と価格 | 静音マウス, M240, M240 Silent, SilentTouch, サイレントタッチ, ロジクール 静音マウス, クリック音 90% | 事実の表（2行） | 2026-12-15 |
 | bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク, メタクエスト3 音 | 事実の表（9行） | 2026-12-13 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-14 |
