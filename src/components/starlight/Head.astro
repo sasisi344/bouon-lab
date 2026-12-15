@@ -30,7 +30,7 @@ const noindex = false; // 個別ページの noindex は frontmatter.head で制
 
   // 既存コンポーネント（次のステップ・関連記事・ハブ導線・検索結果等）に
   // 埋め込み済みの data-track-* 属性を拾って GA4 イベントとして送信する委譲リスナー
-  document.addEventListener('click', function (e) {
+  function sendTrackEvent(e) {
     var el = e.target.closest('[data-track-event]');
     if (!el || typeof gtag !== 'function') return;
 
@@ -46,6 +46,11 @@ const noindex = false; // 個別ページの noindex は frontmatter.head で制
       }
     }
     gtag('event', eventName, params);
+  }
+  document.addEventListener('click', sendTrackEvent);
+  // 中クリック（新しいタブで開く）は click ではなく auxclick になる。右クリックは数えない
+  document.addEventListener('auxclick', function (e) {
+    if (e.button === 1) sendTrackEvent(e);
   });
 </script>
 <!-- Google AdSense（自動広告: 管理画面でアンカー広告を ON にするとスマホ下部に表示） -->
