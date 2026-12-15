@@ -24,7 +24,6 @@
 | T-96 | 着手可 | 3 | M | 質量則の定数（−47 と −42.5）・段ボールの比と dB・spec-chart の出典のない値（合板・OSB・ALC の面密度、NRC、壁の Dr）をそろえる | Claude | — | — | inbox:I-40・I-41 | records T-70・K-22 |
 | T-121 | 着手可 | 2 | M | `soundproof-room/soundproof-room-budget-selection-guide` の出典のない数字（簡易ブースの D-15〜25、中古の価格と移設費、2.5畳の価格と総額、補助・ローンの例など）を公式と相場の記事に合わせて直すリライト | Claude | — | — | records T-97 | T-97・T-89・`money/soundproof-room-price-market` |
 | T-124 | 時期待ち | 2 | M | 入口の不足の提案のうち未着手（B1 アース線の手順の加筆は T-102 の14日後、ほかは新規5件・加筆6件・食い合い4件・title 4件をユーザーが選ぶ）。一覧 `.workspace/harness/check/2026-12-14-entry-gap-proposals.md` | 両方 | — | ユーザーの選択 | ユーザー | A1・C1・C2 は 12/14 に済み |
-| T-127 | 着手可 | 3 | S | deploy の短縮の確認: 何も変えずに2回ビルドして `diff -rq dist` の件数を数え、hq:H-56 に返す（改修は承認が要る） | Claude | — | — | hq:H-56 | inbox:I-48 |
 | T-63 | 着手可 | 2 | M | 季節統計（`neighborhood-noise-seasonal-pattern-statistics`）を「騒音 苦情件数 推移」に答える記事へリライト（T-55 の noindex から変更） | 両方 | — | — | ユーザー | T-59・daily-post-2026-11・records T-55・records T-47・K-25 |
 | T-10 | ユーザー待ち | 2 | M | 住宅マッチング・注文住宅資料請求のCTA訴求（4本とも登録を確認済み。申請前の確認 → ユーザーが申請） | 両方 | — | — | ユーザー | T-33 |
 | T-04 | 着手可 | 3 | M | direct流入のbot疑い確認・除外、GA4の`purchase`の出どころ確認 | 両方 | — | — | 分析:2026-10 | T-31（旧W-19） |
@@ -162,12 +161,6 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 済み: 遮音シートの重さの記事は title どおり自作ブースのフレームに絞り、試算は `sound-insulation-sheet-effect` へリンクした（`75beb83`、公開 12/14、records T-112）
 - 残り: LED 吸音パネルの記事を `diy/gamer-acoustic-placement` へ統合するか作り直すかを、中身を比べて決める。統合して301にするならユーザーの承認を取る（`.htaccess` は転送を重ねない）
 - 完了条件: 統合または作り直しを公開し、HQ に公開日と URL を返す（登録の申請はユーザー）
-
-### T-127 deploy の短縮の確認（2026-11-26 依頼、2026-12-15 起票。hq:H-56）
-
-- 依頼（inbox I-48 の 11/26 の行）: 何も変えずに2回ビルドして `diff -rq dist` の件数を見る。直近の deploy は184件（追加・削除とも 1.27MB、ハッシュ付きアセットの差し替えが中心か）。手順はレファレンス `namagomi-techo/.workspace/projects/build-speedup/reference.md` §2
-- 12/15 時点で防音Lab の分は未実施（records・git に結果なし）
-- 完了条件: 0件なら完了を hq:H-56 に返す。差分があれば原因の部品と改修案を返す（`src/`・`astro.config.*`・`.github/workflows/` の改修は承認が要る）
 
 ### T-130 先進的窓リノベの 2027年度の発表を反映する（2026-12-15 起票、inbox I-57）
 

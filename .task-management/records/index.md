@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-127 | 2026-12-15 | 調査 | deploy の短縮（hq:H-56） | ビルド出力 | origin/main `0993b3c` を別の作業フォルダで何も変えずに2回ビルドし、`diff -rq` の差は0件。ビルドは再現する | — | [2026-12-15-T-127-build-reproducible.md](2026-12-15-T-127-build-reproducible.md) |
 | T-103 | 2026-12-15 | リライト | 配信 音質 | `creator/streaming-audio-first-low-budget` | title・冒頭を「配信の音質を上げるには」に。出典のない数値（8割・70〜80%・50cm・価格）を外し Shure・OBS・Microsoft・YouTube の公式に | knowledge の各行 | [2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md](2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md) |
 | T-76 | 2026-12-15 | リライト | 騒音規制法 | `knowledge/noise-regulation-update-2025` | 「騒音規制法とは」に答える構成へ。規制基準・特定建設作業85dB・改正の有無を環境省・e-Gov で。騒音計カードの位置は据え置き | knowledge の各行 | [2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md](2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md) |
 | T-126 | 2026-12-15 | リライト | 組み立て式の出典 | `soundproof-room/assembly-type-comparison` | 簡易型の価格を公式値に（だんぼっち 83,500円〜、OTODASU 158,840〜287,870円）。ISOVOX・簡易型の中古相場を外した。B-Free は一般販売前で入れず | knowledge の各行 | [2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md](2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md) |
