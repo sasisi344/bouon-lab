@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-111 | 2026-12-15 | 新規・リライト | 長文の分解 | 第1弾・第2弾の親と子 | 分ける予定の記事をすべて公開してユーザー指示で完了。測定は hq:H-73〜H-91 | hq qfo ledger/BL.md | [2026-12-15-T-111-long-article-split.md](2026-12-15-T-111-long-article-split.md) |
 | T-121 | 2026-12-15 | リライト | 予算別の防音室 | `soundproof-room/soundproof-room-budget-selection-guide` | 数字を knowledge・相場の記事にそろえた。消したもの: 簡易ブースの D-15〜25（D値の公表なし）、中古の総額 90〜180万・移設 30〜80万（ヤマハ札幌の例に）、ISOVOX・GAMEBOX・VOICEBOX の価格（knowledge になし）、ドラムの工事 400〜800万（見積もりで確かめる）、補助の率（購入の補助は見つからない）、提携ローン 年2〜5%（島村楽器の公開条件に） | knowledge の各行 | [2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md](2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md) |
 | T-89 | 2026-12-15 | リライト | 自作費用の単価 | `diy/soundproof-room-diy-cost`・`diy/three-tatami-booth-100k` | カインズの表示価格で単価をそろえた。1.5畳は約18万→86,702円（ドア別）、3畳は1枚張り 88,506円・2枚張り 116,214円。fig-01 のグラフは作り直しを Codex に | knowledge の各行 | [2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md](2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md) |
 | T-96 | 2026-12-15 | リライト | 質量則の定数 | 5本（daiso・home-theater・reform-cost-by-tatami・free-cardboard・spec-chart） | 日建連の垂直入射の式（−42.5）にそろえ、式と条件を本文に。−47 は出典なし。段ボールは約14〜28分の1・500Hzで約1〜7dB。spec-chart の目安4か所を出典つきに（ALC・ウレタン・有孔ボード・壁の Dr は目安のまま） | knowledge の各行 | [2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md](2026-12-15-T-121-T-89-T-96-T-63-numbers-sources.md) |
