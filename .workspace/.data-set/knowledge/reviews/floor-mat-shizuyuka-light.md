@@ -25,3 +25,4 @@ updated: 2026-11-28
 | 記事 slug | 使った行 | 日付 |
 |---|---|---|
 | floor-soundproof-mat | R01・R10・R11・R30 | 2026-11-28 |
+| floor-soundproof-underlay | R01・R10・R30 | 2026-12-16 |

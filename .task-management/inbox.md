@@ -8,3 +8,4 @@
 |---|---|---|---|---|
 | I-21 | 11/11 | Claude | site-admin の admin-lint が、図解マーカー（MDX コメント）内の `alt:` 行を段落90字超の WARN に数える（T-62 で8件すべて誤検知。11/25 の T-82 でも1件）。`{/* IMAGE: ... */}` の中を除外する。ツールは hq のものなので、サイトでは直せない | → hq（起票の判断待ち） |
 | I-85 | 12/16 | Claude | `soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy` に出典のない断定が多い（Dr-40 で「叫び声を完全遮断」、賃料+4〜6万円、回収4〜5年など）。直すか、統合・削除するかを決める（T-88 で発見） | 未処置 |
+| I-86 | 12/16 | Claude | 商品カードのクリックの一部が GA4 の `affiliate_click` に入らない（11/16〜12/15 の Amazon への遷移は `click` で9件、`affiliate_click` で5件）。`Head.astro` の計測が `click` だけを聞いていて、中クリック（`auxclick`）を拾わないのが候補（未確認）。コードの変更は承認が要る。それまで物販の測定は `click` の linkUrl（amazon.co.jp）で見る | 未処置 |
