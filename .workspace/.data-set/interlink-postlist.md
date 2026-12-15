@@ -22,6 +22,7 @@
 | ja | creator | `collab-streaming-soundproof-space` |  | ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別 | 配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル | `/ja/creator/collab-streaming-soundproof-space/` | false |
 | ja | creator | `cramped-booth-gaming-chair-health` |  | 防音ブースの椅子はどう選ぶ？内寸・足元・出入りで確かめる基準 | 防音ブース, 椅子, ゲーミングチェア, 配信環境, 狭小空間 | `/ja/creator/cramped-booth-gaming-chair-health/` | false |
 | ja | creator | `family-home-soundproof-reno-negotiation` |  | 実家暮らし配信者の防音リフォーム交渉｜親に費用を出してもらう判断基準 | 実家暮らし, 家族交渉, 防音リフォーム, 資金計画, 配信環境 | `/ja/creator/family-home-soundproof-reno-negotiation/` | false |
+| ja | creator | `farmland-prefab-streaming-room-legal` |  | 休耕地・畑にプレハブで配信部屋は作れる？農地転用・建築基準法と、古民家・地方移住の選択肢 | 配信・実況, 農地転用, プレハブ, オフグリッド, 土地活用, 地方移住, 古民家 | `/ja/creator/farmland-prefab-streaming-room-legal/` | false |
 | ja | creator | `female-streamer-privacy-soundproof` |  | 配信者の身バレ・親フラ対策｜声・生活音・環境音から特定されないための防音 | 女性配信者, VTuber, 防犯対策, プライバシー保護, 親フラ, 実家暮らし, 配信環境 | `/ja/creator/female-streamer-privacy-soundproof/` | false |
 | ja | creator | `game-streamer-sound-types` |  | ゲーム実況の騒音対策｜打鍵音・マウス音・叫び声・台パンを音の種類で振り分ける | 配信・実況, ゲーム実況, キーボード騒音, 打鍵音, 防音対策 | `/ja/creator/game-streamer-sound-types/` | false |
 | ja | creator | `gaming-floor-impact-noise-fix` |  | 台パンの衝撃吸収・防振対策｜下の階に響く仕組みと2,000円で防ぐ方法 | 台パン, 足音対策, 床衝撃音, 防振, 衝撃吸収 | `/ja/creator/gaming-floor-impact-noise-fix/` | false |
@@ -37,6 +38,7 @@
 | ja | creator | `soundproof-booth-cable-management` |  | 防音室のケーブル配線術｜配信機材が増えても散らからない整理と電源の考え方 | 配信者, 防音室, ケーブル整理, 電源タップ, 配線 | `/ja/creator/soundproof-booth-cable-management/` | false |
 | ja | creator | `soundproof-booth-food-odor-management` |  | 防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順 | 防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス | `/ja/creator/soundproof-booth-food-odor-management/` | false |
 | ja | creator | `streamer-need-soundproof-rental` |  | 配信者に防音賃貸は必要？家賃の上乗せが見合う人と、一般賃貸＋ブースで足りる人 | 配信・実況, 防音賃貸, 騒音対策, 防音ブース | `/ja/creator/streamer-need-soundproof-rental/` | false |
+| ja | creator | `streamer-noise-complaint-response` |  | 配信中に「苦情が来た」ときの対処フロー｜謝罪・改善・再発防止まで | 配信・実況, 騒音苦情, 近隣トラブル, 賃貸, 対処法 | `/ja/creator/streamer-noise-complaint-response/` | false |
 | ja | creator | `streamer-noise-quick-fix` |  | ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先 | 配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定 | `/ja/creator/streamer-noise-quick-fix/` | false |
 | ja | creator | `streamer-pet-noise-balance` |  | 配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ | 配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル | `/ja/creator/streamer-pet-noise-balance/` | false |
 | ja | creator | `streamer-rental-privacy-building` |  | 身バレが心配な配信者の賃貸選び｜「配信者向け」をうたう建物で確かめること | 配信・実況, 防音賃貸, 身バレ対策, VTuber | `/ja/creator/streamer-rental-privacy-building/` | false |

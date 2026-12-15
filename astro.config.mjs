@@ -171,7 +171,7 @@ export default defineConfig({
     '/ja/column/news/yamaha-tabisuru-bouon-room/':                         '/ja/soundproof-room/yamaha-tabisuru-bouon-room/',
     // 1-E: column/others → creator / knowledge / business / money
     '/ja/column/others/asmr-vtuber-booth-guide/':                '/ja/creator/asmr-external-noise-elimination/',
-    '/ja/column/others/kominka-renovation-streaming-room/':      '/ja/soundproof-room/outdoor-detached-soundproof-room/',
+    '/ja/column/others/kominka-renovation-streaming-room/':      '/ja/creator/farmland-prefab-streaming-room-legal/',
     '/ja/column/others/streaming-room-layout-guide/':            '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
     '/ja/column/others/soundproof-culture-japan-vs-america/':    '/ja/knowledge/soundproof-culture-japan-vs-america/',
     '/ja/column/others/vibration-isolation-technology-trend/':   '/ja/knowledge/vibration-isolation-technology-trend/',
@@ -365,7 +365,7 @@ export default defineConfig({
     '/posts/asmr-proofroom-guide/':                     '/ja/creator/asmr-external-noise-elimination/',
     '/posts/keyboard-sound-streaming-soundproof-guide/':'/ja/diy/keyboard-typing-noise-vibration/',
     '/posts/streamer-proofroom-choicetech/':            '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
-    '/posts/streamer-trouble-rule/':                    '/ja/knowledge/noise-complaint-legal-precedent-manual/',
+    '/posts/streamer-trouble-rule/':                    '/ja/creator/streamer-noise-complaint-response/',
     '/posts/rental-game-soundproof-booth-3man/':        '/ja/diy/closet-diy-soundproof-room/',
     '/posts/cable-noise-ground-loop-prevention/':       '/ja/knowledge/ground-loop-noise-basics/',
     '/posts/gamer-bouon-room-select/':                  '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
@@ -717,7 +717,7 @@ export default defineConfig({
     '/ja/creator/streamer-soundproof-budget-roadmap/': '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
     '/ja/creator/streamer-soundproof-timing/': '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
     '/ja/creator/streamer-soundproof-rental-share/': '/ja/money/soundproof-room-rental-cost/',
-    '/ja/creator/kominka-renovation-streaming-room/': '/ja/soundproof-room/outdoor-detached-soundproof-room/',
+    '/ja/creator/kominka-renovation-streaming-room/': '/ja/creator/farmland-prefab-streaming-room-legal/',
     '/ja/creator/dance-fitness-streamer-soundproof/': '/ja/diy/treadmill-apartment-soundproofing-layering/',
     '/ja/creator/utaite-vs-streamer-soundproof/': '/ja/creator/singer-instrumentalist-stream-soundproof/',
     // 配信者クラスタの統合・第2弾（2026-10-13、cluster-streamer.md §11 グループ1・2・8）
@@ -735,7 +735,7 @@ export default defineConfig({
     // 配信者クラスタの統合・第3弾（グループ6）
     '/ja/creator/podcast-collab-recording-acoustics/': '/ja/creator/collab-streaming-soundproof-space/',
     // 配信者クラスタの統合・第3弾（グループ9・4）
-    '/ja/creator/streamer-regional-studio-move/': '/ja/soundproof-room/outdoor-detached-soundproof-room/',
+    '/ja/creator/streamer-regional-studio-move/': '/ja/creator/farmland-prefab-streaming-room-legal/',
     '/ja/creator/vtuber-family-privacy-rules/': '/ja/creator/female-streamer-privacy-soundproof/',
     // ── T-56 未登録記事の統合（2026-11-14）。旧URLからの転送も統合先へ付け替え済み ──
     '/ja/soundproof-rental/noise-canceling-headphones-sleep/': '/ja/soundproof-rental/earplugs-for-sleep/',
@@ -761,9 +761,7 @@ export default defineConfig({
     // 2026-12-15 GSC 20位より下の7本を整理（削除→近い記事へ301）。旧URLからの転送も転送先へ付け替え済み
     '/ja/creator/one-room-streaming-soundproof/': '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
     '/ja/creator/parenting-streamer-soundproof/': '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
-    '/ja/creator/streamer-noise-complaint-response/': '/ja/knowledge/noise-complaint-legal-precedent-manual/',
     '/ja/creator/streaming-room-layout-guide/': '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
-    '/ja/creator/farmland-prefab-streaming-room-legal/': '/ja/soundproof-room/outdoor-detached-soundproof-room/',
     '/ja/money/soundproof-subsidy-news-2025/': '/ja/money/soundproof-subsidy-check-guide/',
     '/ja/soundproof-room/bouon-setti-checkpoint/': '/ja/soundproof-rental/apartment-weight-limit-500kg/',
   },

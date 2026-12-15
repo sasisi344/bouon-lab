@@ -62,7 +62,7 @@ RewriteRule ^ja/column/news/future-ssi-silent-speech-interface-revolution/$ /ja/
 RewriteRule ^ja/column/news/proofroom-maker-2025productcheck/$ /ja/soundproof-room/bouon-osusume-hikaku/ [R=301,L]
 RewriteRule ^ja/column/news/yamaha-tabisuru-bouon-room/$ /ja/soundproof-room/yamaha-tabisuru-bouon-room/ [R=301,L]
 RewriteRule ^ja/column/others/asmr-vtuber-booth-guide/$ /ja/creator/asmr-external-noise-elimination/ [R=301,L]
-RewriteRule ^ja/column/others/kominka-renovation-streaming-room/$ /ja/soundproof-room/outdoor-detached-soundproof-room/ [R=301,L]
+RewriteRule ^ja/column/others/kominka-renovation-streaming-room/$ /ja/creator/farmland-prefab-streaming-room-legal/ [R=301,L]
 RewriteRule ^ja/column/others/streaming-room-layout-guide/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
 RewriteRule ^ja/column/others/soundproof-culture-japan-vs-america/$ /ja/knowledge/soundproof-culture-japan-vs-america/ [R=301,L]
 RewriteRule ^ja/column/others/vibration-isolation-technology-trend/$ /ja/knowledge/vibration-isolation-technology-trend/ [R=301,L]
@@ -225,7 +225,7 @@ RewriteRule ^posts/yamaha-avitecs-cefine-ns-guide/$ /ja/soundproof-room/kawai-na
 RewriteRule ^posts/asmr-proofroom-guide/$ /ja/creator/asmr-external-noise-elimination/ [R=301,L]
 RewriteRule ^posts/keyboard-sound-streaming-soundproof-guide/$ /ja/diy/keyboard-typing-noise-vibration/ [R=301,L]
 RewriteRule ^posts/streamer-proofroom-choicetech/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
-RewriteRule ^posts/streamer-trouble-rule/$ /ja/knowledge/noise-complaint-legal-precedent-manual/ [R=301,L]
+RewriteRule ^posts/streamer-trouble-rule/$ /ja/creator/streamer-noise-complaint-response/ [R=301,L]
 RewriteRule ^posts/rental-game-soundproof-booth-3man/$ /ja/diy/closet-diy-soundproof-room/ [R=301,L]
 RewriteRule ^posts/cable-noise-ground-loop-prevention/$ /ja/knowledge/ground-loop-noise-basics/ [R=301,L]
 RewriteRule ^posts/gamer-bouon-room-select/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
@@ -533,7 +533,7 @@ RewriteRule ^ja/creator/streamer-rental-preview-checklist/$ /ja/creator/streamer
 RewriteRule ^ja/creator/streamer-soundproof-budget-roadmap/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
 RewriteRule ^ja/creator/streamer-soundproof-timing/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
 RewriteRule ^ja/creator/streamer-soundproof-rental-share/$ /ja/money/soundproof-room-rental-cost/ [R=301,L]
-RewriteRule ^ja/creator/kominka-renovation-streaming-room/$ /ja/soundproof-room/outdoor-detached-soundproof-room/ [R=301,L]
+RewriteRule ^ja/creator/kominka-renovation-streaming-room/$ /ja/creator/farmland-prefab-streaming-room-legal/ [R=301,L]
 RewriteRule ^ja/creator/dance-fitness-streamer-soundproof/$ /ja/diy/treadmill-apartment-soundproofing-layering/ [R=301,L]
 RewriteRule ^ja/creator/utaite-vs-streamer-soundproof/$ /ja/creator/singer-instrumentalist-stream-soundproof/ [R=301,L]
 # ── 配信者クラスタの統合・第2弾（2026-10-13、グループ1・2・8）─────────────
@@ -551,7 +551,7 @@ RewriteRule ^ja/creator/sleeping-parent-game-streaming-guide/$ /ja/creator/strea
 # ── 配信者クラスタの統合・第3弾（グループ6） ─────────────
 RewriteRule ^ja/creator/podcast-collab-recording-acoustics/$ /ja/creator/collab-streaming-soundproof-space/ [R=301,L]
 # ── 配信者クラスタの統合・第3弾（グループ9・4） ─────────────
-RewriteRule ^ja/creator/streamer-regional-studio-move/$ /ja/soundproof-room/outdoor-detached-soundproof-room/ [R=301,L]
+RewriteRule ^ja/creator/streamer-regional-studio-move/$ /ja/creator/farmland-prefab-streaming-room-legal/ [R=301,L]
 RewriteRule ^ja/creator/vtuber-family-privacy-rules/$ /ja/creator/female-streamer-privacy-soundproof/ [R=301,L]
 # ── T-56 未登録記事の統合（2026-11-14）。旧URLからの転送も統合先へ付け替え済み ─────────────
 RewriteRule ^ja/soundproof-rental/noise-canceling-headphones-sleep/$ /ja/soundproof-rental/earplugs-for-sleep/ [R=301,L]
@@ -579,9 +579,7 @@ RewriteRule ^ja/knowledge/d-value-truth-and-myths/$ /ja/soundproof-room/bouon-dc
 # ── 2026-12-15 GSC 20位より下の7本を整理（削除→近い記事へ301）。旧URLからの転送も転送先へ付け替え済み ─────────────
 RewriteRule ^ja/creator/one-room-streaming-soundproof/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
 RewriteRule ^ja/creator/parenting-streamer-soundproof/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
-RewriteRule ^ja/creator/streamer-noise-complaint-response/$ /ja/knowledge/noise-complaint-legal-precedent-manual/ [R=301,L]
 RewriteRule ^ja/creator/streaming-room-layout-guide/$ /ja/creator/streamer-soundproof-room-comprehensive-guide/ [R=301,L]
-RewriteRule ^ja/creator/farmland-prefab-streaming-room-legal/$ /ja/soundproof-room/outdoor-detached-soundproof-room/ [R=301,L]
 RewriteRule ^ja/money/soundproof-subsidy-news-2025/$ /ja/money/soundproof-subsidy-check-guide/ [R=301,L]
 RewriteRule ^ja/soundproof-room/bouon-setti-checkpoint/$ /ja/soundproof-rental/apartment-weight-limit-500kg/ [R=301,L]
 
