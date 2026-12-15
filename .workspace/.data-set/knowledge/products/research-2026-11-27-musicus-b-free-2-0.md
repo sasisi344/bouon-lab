@@ -2,9 +2,9 @@
 id: bl-products-research-2026-11-27-musicus-b-free-2-0
 title: "MUSICUS B-Free 2.0｜組み立て式の簡易防音室"
 category: products
-aliases: []
-status: legacy
+aliases: [ミュージクス, B-free 2.0, B-Free, DIY防音ブース]
 moved: 2026-12-06
+updated: 2026-12-15
 ---
 
 # MUSICUS B-Free 2.0｜組み立て式の簡易防音室
@@ -12,6 +12,15 @@ moved: 2026-12-06
 - 作成日 2026-11-27
 - 目的　MUSICUSのDIY防音ブースを製品比較に使えるよう、仕様と想定ユーザーのニーズを記録する。
 - 反映先記事（slug）未定。参照候補は `budget-soundproof-booth-comparison` と `home-private-booth-guide`。
+
+## 事実
+
+| ID | 主張 | 値 | 出典 URL | 確認日 | 期限 |
+|---|---|---|---|---|---|
+| F01 | B-Free 2.0 の CAMPFIRE アンコール募集の期間と状態 | 2026-10-23〜11-05 に実施し、終了（「2026/11/05に募集を終了しました」）。ページに一般販売・正式販売の時期の記載なし | https://camp-fire.jp/projects/990482/view ・ https://prtimes.jp/main/html/rd/p/000000003.000191976.html | 2026-12-15 | 2027-01-31 |
+| F02 | アンコール募集のリターンのお届け時期（活動報告） | 2026-12-07 の活動報告で「12月9〜12日頃に日本へ向けて出港予定」。11-23 の報告では 12-29 までに全支援者へ届け終える予定。リターン一覧のお届け予定は「2027年01月」 | https://camp-fire.jp/projects/990482/view | 2026-12-15 | 2027-01-31 |
+| F03 | 日本向けサイトの行き先 | musicus-funding.com は /campfire を経て、終了した最初の CAMPFIRE プロジェクト（2026-09-11〜10-11）へ転送される。購入ボタンのある一般販売のページは見つからない | https://musicus-funding.com/ ・ https://camp-fire.jp/projects/946671/view | 2026-12-15 | 2027-01-31 |
+| F04 | 2026-12-15 時点の日本での一般販売 | 始まっていない（F01〜F03。日本語の公式・プレスリリースに一般販売の価格・販売先の記載なし。英語圏では米国の販売店が扱う） | https://camp-fire.jp/projects/990482/view | 2026-12-15 | 2027-01-31 |
 
 ## 製品分類
 

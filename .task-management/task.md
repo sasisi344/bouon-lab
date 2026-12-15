@@ -10,10 +10,7 @@
 
 | ID | 状態 | 優先 | 規模 | タスク | 担当 | 予定日 | 基準 | 起票元 | 関連 |
 |---|---|---|---|---|---|---|---|---|---|
-| T-76 | 着手可 | 2 | M | `knowledge/noise-regulation-update-2025` を「騒音規制法」に答える構成に直す（T-59 の判定は 12/05 に済み、待ちは解けた。inbox I-59） | 両方 | — | — | hq:H-51 | K-28・inbox:I-59 |
-| T-103 | 着手可 | 2 | M | 配信音質の既存記事 `creator/streaming-audio-first-low-budget` の残り（title・最初の H2 を「配信 音質 上げる」の答えに、出典のない数値を直す）。新規3本は 12/10 公開、導入の場面別の表は 12/11 公開済み | Claude | — | — | ユーザー | K-35 |
 | T-117 | 着手可 | 2 | M | 未登録の古い2本の残り: `diy/diy-led-acoustic-panels` を `diy/gamer-acoustic-placement` へ統合（301 はユーザー承認）か作り直しか決めて直す。遮音シートの重さの記事は 12/14 に済み | Claude | — | — | inbox:I-69 | records T-112・hq:H-82 |
-| T-131 | 着手可 | 2 | M | `money/soundproof-room-loan-guide`（クロール済み・未登録が続く）を作り直す。テレワークの記事は 12/07 に在宅ワークの記事へ統合済み | Claude | — | — | inbox:I-60 | records T-57・T-87・hq:H-82 |
 | T-111 | 着手可 | 2 | L | 長文記事を検索意図ごとに分ける。第1弾（8本）と第2弾（10本。12/15 に第1波・第2波・地方都市）を公開済み。残りはヤマハ・カワイの第2段以降と、6000字超の親の再点検（12/24〜の測定のあと） | 両方 | 12/11〜 | — | ユーザー | T-105・QFOクラスタ棚卸し |
 | T-88 | 時期待ち | 3 | S | 本文の被リンクが1本の10本にリンクを足す・4〜15位の4本を見直す | Claude | 12/10 | 再開 2026-12 | inbox:I-33 | records T-77・hq:H-54 |
 | T-74 | 時期待ち | 3 | M | 新規 子ども用イヤーマフ。引き戸の防音は 2026-12-10 公開済み | 両方 | 12/14〜 | 再開 T-39 の判定後 | hq:H-51 | T-39・T-67・records T-69・K-32・K-15 |
@@ -27,10 +24,7 @@
 | T-96 | 着手可 | 3 | M | 質量則の定数（−47 と −42.5）・段ボールの比と dB・spec-chart の出典のない値（合板・OSB・ALC の面密度、NRC、壁の Dr）をそろえる | Claude | — | — | inbox:I-40・I-41 | records T-70・K-22 |
 | T-121 | 着手可 | 2 | M | `soundproof-room/soundproof-room-budget-selection-guide` の出典のない数字（簡易ブースの D-15〜25、中古の価格と移設費、2.5畳の価格と総額、補助・ローンの例など）を公式と相場の記事に合わせて直すリライト | Claude | — | — | records T-97 | T-97・T-89・`money/soundproof-room-price-market` |
 | T-124 | 時期待ち | 2 | M | 入口の不足の提案のうち未着手（B1 アース線の手順の加筆は T-102 の14日後、ほかは新規5件・加筆6件・食い合い4件・title 4件をユーザーが選ぶ）。一覧 `.workspace/harness/check/2026-12-14-entry-gap-proposals.md` | 両方 | — | ユーザーの選択 | ユーザー | A1・C1・C2 は 12/14 に済み |
-| T-126 | 着手可 | 3 | M | `soundproof-room/assembly-type-comparison` の簡易型の製品（だんぼっち・OTODASU II・DX110・ISOVOX 2）と値段比較表に、公式の出典と測定条件を補う | Claude | — | — | inbox:I-47 | T-83・T-121 |
-| T-129 | 着手可 | 3 | M | 10月施策の見直し候補4本の title の語順と記事の約束を見る（`home-private-booth-guide`・`electronic-piano-key-noise-vibration`・`rental-caution-cello`・`piano-room-guide`） | Claude | — | — | inbox:I-57 | records T-22・T-24・T-25・T-27 |
 | T-127 | 着手可 | 3 | S | deploy の短縮の確認: 何も変えずに2回ビルドして `diff -rq dist` の件数を数え、hq:H-56 に返す（改修は承認が要る） | Claude | — | — | hq:H-56 | inbox:I-48 |
-| T-128 | 着手可 | 3 | S | 旧 data-set に残る `01_防音室/research-2026-11-27-custom-home-soundproof-case-daikyo.md` を `knowledge/places/` へ移し、`knowledge/index.md` に行を足す | Claude | — | — | inbox:I-49 | — |
 | T-63 | 着手可 | 2 | M | 季節統計（`neighborhood-noise-seasonal-pattern-statistics`）を「騒音 苦情件数 推移」に答える記事へリライト（T-55 の noindex から変更） | 両方 | — | — | ユーザー | T-59・daily-post-2026-11・records T-55・records T-47・K-25 |
 | T-10 | ユーザー待ち | 2 | M | 住宅マッチング・注文住宅資料請求のCTA訴求（4本とも登録を確認済み。申請前の確認 → ユーザーが申請） | 両方 | — | — | ユーザー | T-33 |
 | T-04 | 着手可 | 3 | M | direct流入のbot疑い確認・除外、GA4の`purchase`の出どころ確認 | 両方 | — | — | 分析:2026-10 | T-31（旧W-19） |
@@ -169,42 +163,17 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 残り: LED 吸音パネルの記事を `diy/gamer-acoustic-placement` へ統合するか作り直すかを、中身を比べて決める。統合して301にするならユーザーの承認を取る（`.htaccess` は転送を重ねない）
 - 完了条件: 統合または作り直しを公開し、HQ に公開日と URL を返す（登録の申請はユーザー）
 
-### T-126 組み立て式の比較の簡易型に出典を補う（2026-12-15 起票、inbox I-47）
-
-- 背景: T-93（11/26）の B11 で、`soundproof-room/assembly-type-comparison` の簡易型の製品に外部の出典がなく採用できなかった（Codex の報告 `.workspace/codex/reports/2026-11-26-T-93-a.md`）。12/02 の QFO 改稿のあとも、簡易型の節・用途別の表・値段比較表（新品と中古の価格帯）に出典がない
-- やること: knowledge（だんぼっち・OTODASU の事実）を先に引き、足りない値はメーカー公式で調べて knowledge に足す。遮音は公表値と測定条件、価格は確認日つき。中古の相場は出典がなければ相場の記事へのリンクに替える
-- 完了条件: 簡易型の製品と価格に出典がつき、公開済み。T-83 ②（MUSICUS B-Free）と同じ記事なので、販売が始まっていれば同じ回に入れる
-
 ### T-127 deploy の短縮の確認（2026-11-26 依頼、2026-12-15 起票。hq:H-56）
 
 - 依頼（inbox I-48 の 11/26 の行）: 何も変えずに2回ビルドして `diff -rq dist` の件数を見る。直近の deploy は184件（追加・削除とも 1.27MB、ハッシュ付きアセットの差し替えが中心か）。手順はレファレンス `namagomi-techo/.workspace/projects/build-speedup/reference.md` §2
 - 12/15 時点で防音Lab の分は未実施（records・git に結果なし）
 - 完了条件: 0件なら完了を hq:H-56 に返す。差分があれば原因の部品と改修案を返す（`src/`・`astro.config.*`・`.github/workflows/` の改修は承認が要る）
 
-### T-128 旧 data-set に残る調べもの1本を knowledge へ（2026-12-15 起票、inbox I-49）
-
-- 背景: 11/27 に調べものを `knowledge/<カテゴリ>/` へ移した（`eb52a3d`）。作業ブランチ `t65-new-articles-3` の未コミット分は 12/06 に main へ入り（`0c7ec3c`・`ec84fab`）、private-booth・JACReS・THE MUSIC COURT・商業施設・MUSICUS B-Free は knowledge と索引にある。注文住宅の事例 `research-2026-11-27-custom-home-soundproof-case-daikyo.md` だけが旧 `.workspace/.data-set/01_防音室/` に残り、索引にない
-- やること: `knowledge/places/` へ移し、`knowledge/index.md` に1行足す（書き方は `knowledge/CLAUDE.md`）。空になった `01_防音室/` は消す
-- 完了条件: 旧フォルダが空になり、索引から引ける
-
-### T-129 10月施策の見直し候補4本（2026-12-15 起票、inbox I-57）
-
-- 根拠: HQ の m11 §5（`hq/.workspace/seo/analysis/2026-11-bouon-lab-m11.md`）。件数が小さいので急がない
-- 対象: `soundproof-room/home-private-booth-guide`（T-22、表示 3→4）、`diy/electronic-piano-key-noise-vibration`（T-25 枝B、1→2）、`soundproof-rental/rental-caution-cello`（T-27、11→0）、`soundproof-room/piano-room-guide`（T-24、79位。12/11 の QFO で一部変更あり）
-- やること: title の語順と、冒頭で約束した答えが本文にあるかだけを見る。直すなら1本のタスクとしてまとめて公開
-- 完了条件: 4本に「直した／直さない（理由）」を書き、直したものは公開して HQ に返す
-
 ### T-130 先進的窓リノベの 2027年度の発表を反映する（2026-12-15 起票、inbox I-57）
 
 - 背景: T-16（2026-10-18）で `money/soundproof-subsidy-news-2025` を窓リノベ2026 に合わせた。2026年度は交付申請が 2026-12-31 まで（予算上限で終了）
 - やること: 2027年度の事業の発表が出たら、公式で上限・期間・対象を確かめて記事を更新する。発表がないうちは「2026年度は終了」とだけ直すかを 2027-01 に決める
 - 完了条件: 発表を反映して公開（または見送りの理由を records へ）
-
-### T-131 防音室ローンの記事の作り直し（2026-12-15 起票、inbox I-60）
-
-- 背景: `money/soundproof-room-loan-guide` は 11/07 に作り直した（T-58）が、12/05・12/13 の URL 検査でもクロール済み・未登録（最終クロール 11/28）。I-60 で T-57 の「テレワークのローン」からの統合を止め、テレワークの記事は 12/07 に在宅ワークの記事へ統合した（ユーザー決定）
-- やること: 検索語（防音室 ローン 等）のサジェストと上位10件を見て、冒頭で答える問いを1つに絞って作り直す。数字はローンの公式資料で出典をつける
-- 完了条件: 公開と、HQ への公開日・URL の連絡（登録の申請はユーザー）
 
 ### T-121 予算別の防音室の記事の数字を出典にそろえる（2026-12-14 起票、T-97 の残り）
 
@@ -236,15 +205,7 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - T-74（N11〜N12）: N11・N12 は T-69・T-65 の判定後。N13（ハムノイズ）は 2026-11-30 に T-102 へ移した
 - T-75（K3）: 窓の補助金の期限（12/31 とされる）は公式で確かめてから書く
   - 11/30 完了: 期限は公式と一致（交付申請は遅くとも 2026-12-31、予算上限で終了。予約は 11/16 で終了）。元の記事の「入居者は申請できない」は誤りだった（賃借人も対象、事業者が申請）。事実は knowledge 3ファイル（window-sound-insulation・inner-window-makers・window-renovation-2026）。remote-work-family-harmony-soundproof のメモ画像（memo-numbers）の内窓の行も 11/30 に公表値へ描き直した（Sonnet の係、ユーザー指示）。騒音計カード `sound-level-meter-pro` の説明文の「必須ツール」とバッジ OWNER-TOOL も直した。内窓の見積もり案件の有無はユーザーが ASP で確認（Notion）
-- T-76（K2）: T-59 の判定は 2026-12-05 に済み、待ちは解けた（inbox I-59。12/05 の URL 検査でも申請後に読まれて未登録）。騒音規制法の改正の有無は環境省の一次情報で確かめる。Bing で騒音計のカードが押されているので、カードの位置は変えない。公開後に URL 検査で申請（ユーザー）
-
-### T-103 配信音質の既存記事のリライト（2026-11-30 起票、2026-12-15 に残りだけに絞った）
-
-- 根拠: 「配信 音質」57語がサジェストにあるのに GSC の表示がない（台帳 K-35）。受け皿は `creator/streaming-audio-first-low-budget`
-- 済み: 新規3本（マイクノイズ `microphone-noise-causes`・反響／生活音 `microphone-echo-background-noise`（VRChat の反響の節あり）・宅録 `home-vocal-recording-soundproofing`）を 2026-12-10 に公開（`4b97cf2`、K-36〜K-38・K-42・K-50）。既存記事の導入と「音質が悪いと言われた場面で、最初に何を直す？」の表は 2026-12-11 に公開（`e5510de`）
-- 残り: ① title が「配信初心者がカメラより先に直すべき音質」のままで、「配信 音質 上げる」に答えていない ② 出典のない数値（「口とマイクの距離が音質の8割」、Windows のマイク感度「70〜80%以下」など）を直すか外す（QFO 棚卸し `.workspace/projects/qfo-clusters/README.md` の「定量表現の出典確認が残る」）
-- やること: `hb-workflow` §2。新規3本へのリンクは保つ
-- 完了条件: 公開と、HQ への公開日・URL の連絡（測定は HQ）
+- T-76（K2）: 2026-12-15 に公開して完了（records `2026-12-15-T-103-T-76-T-126-T-128-T-129-T-131-front-loaded.md`）
 
 ### T-106 新規 小さな入口3本（2026-11-30 起票）
 
