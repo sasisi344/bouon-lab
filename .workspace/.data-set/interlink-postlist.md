@@ -31,6 +31,8 @@
 | ja | creator | `microphone-noise-causes` |  | マイクのノイズの原因は？ブーン・サー・ガリッの直し方 | マイクノイズ, 配信・実況, 録音環境 | `/ja/creator/microphone-noise-causes/` | false |
 | ja | creator | `one-room-streaming-soundproof` |  | ワンルーム配信の防音ハック｜1万円以下で夜の声漏れと隣人の壁ドンを防ぐ | 一人暮らし, 低予算, 配信・実況, DIY防音, 騒音トラブル, 深夜配信 | `/ja/creator/one-room-streaming-soundproof/` | false |
 | ja | creator | `parenting-streamer-soundproof` |  | 同居人がいる家で配信する｜子ども・親・ルームシェアの防音と生活音調整 | 配信・実況, 子育て, 実家暮らし, ルームシェア, 生活音, 防音対策 | `/ja/creator/parenting-streamer-soundproof/` | false |
+| ja | creator | `podcast-remote-recording-delay-echo` |  | ポッドキャストを遠隔で2人収録するには？遅延とエコーを防ぐ設定と各自録り | 配信・実況, ポッドキャスト, コラボ配信, 遠隔収録, マイク設定, 防音室 | `/ja/creator/podcast-remote-recording-delay-echo/` | false |
+| ja | creator | `podcast-two-person-microphone-audio-interface` |  | ポッドキャストの2人収録のマイクは1本か2本か？オーディオインターフェースの選び方 | 配信・実況, ポッドキャスト, コラボ配信, マイク設定, オーディオインターフェース, マルチトラック | `/ja/creator/podcast-two-person-microphone-audio-interface/` | false |
 | ja | creator | `quest-3-earphones` |  | Quest 3のイヤホンの選び方｜有線・USB-C・Bluetoothの遅延とマイク | Quest 3, イヤホン, VR, Bluetooth, マイク, 音漏れ | `/ja/creator/quest-3-earphones/` | false |
 | ja | creator | `quest-3-sound-leak` |  | Quest 3の音漏れは家族に聞こえる？スピーカーとイヤホンの差と確かめ方 | Quest 3, 音漏れ, VR, イヤホン, 深夜, 家族 | `/ja/creator/quest-3-sound-leak/` | false |
 | ja | creator | `recording-insect-noise` |  | 朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方 | 配信・実況, 外音対策 | `/ja/creator/recording-insect-noise/` | false |
@@ -85,11 +87,14 @@
 | ja | diy | `parenting-generation-quiet-corner-diy` |  | 夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法 | 子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策 | `/ja/diy/parenting-generation-quiet-corner-diy/` | false |
 | ja | diy | `removable-window-soundproof-board` |  | 窓の防音ボードは自作できる？外せる板が向く窓の見分け方 | 窓の防音, 防音ボード, DIY防音, 賃貸 | `/ja/diy/removable-window-soundproof-board/` | false |
 | ja | diy | `renter-parent-house-soundproofing` |  | 賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】 | 防音賃貸, 原状回復, DIY防音, 遮音シート | `/ja/diy/renter-parent-house-soundproofing/` | false |
+| ja | diy | `room-acoustic-diffuser-over-absorption` |  | 吸音しすぎた部屋の直し方｜音響拡散体は6畳に要る？本棚で代わりになるか | 音響拡散体, ルームチューニング, ルームアコースティック, 吸音材, DIY防音 | `/ja/diy/room-acoustic-diffuser-over-absorption/` | false |
+| ja | diy | `room-standing-wave-calculation` |  | 6畳の定在波は何Hz？壁の間隔から低音のこもる周波数を計算する早見表 | 定在波, ルームチューニング, 低音, 音響補正, ベーストラップ, DIY防音 | `/ja/diy/room-standing-wave-calculation/` | false |
 | ja | diy | `room-tuning-basics` |  | ルームチューニングのやり方｜お金をかける前に置き方と反射を確かめる | ルームチューニング, ルームアコースティック, 音響補正, 低音, 吸音材, DIY防音 | `/ja/diy/room-tuning-basics/` | false |
 | ja | diy | `sliding-door-soundproofing` |  | 引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認 | 引き戸, DIY防音, 隙間テープ, 防音賃貸 | `/ja/diy/sliding-door-soundproofing/` | false |
 | ja | diy | `sound-absorbing-material-recommend` |  | 吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安 | 吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸 | `/ja/diy/sound-absorbing-material-recommend/` | false |
 | ja | diy | `sound-insulation-sheet-compare` |  | 遮音シートの選び方｜ダイケンとサンダムを面密度と価格で比べる | 遮音シート, 遮音シート 比較, DIY防音, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-compare/` | false |
 | ja | diy | `sound-insulation-sheet-effect` |  | 遮音シートは効果ある？6畳の壁1面で試算した改善量と効かない原因 | 遮音シート, DIY防音, 質量則, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-effect/` | false |
+| ja | diy | `sound-insulation-sheet-partial-coverage` |  | 遮音シートは壁の一部だけ貼っても効果ある？貼る面積と改善量の関係 | 遮音シート, DIY防音, 質量則, 面密度, 防音賃貸 | `/ja/diy/sound-insulation-sheet-partial-coverage/` | false |
 | ja | diy | `sound-insulation-sheet-wall-install` |  | 遮音シートを壁に貼る方法｜6畳1面の材料表と、すき間を残さない手順 | 遮音シート, DIY防音, 防音賃貸, 原状回復 | `/ja/diy/sound-insulation-sheet-wall-install/` | false |
 | ja | diy | `soundproof-curtain-effect` |  | 防音カーテンの効果はある？効く音・効かない音と効果を出す付け方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-effect/` | false |
 | ja | diy | `soundproof-curtain-not-working` |  | 防音カーテンは意味ない？効果がない原因と買う前の確かめ方 | 防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-not-working/` | false |
@@ -279,6 +284,7 @@
 | ja | soundproof-room | `soundproof-room-relocation` |  | ユニット防音室は移設できる？アビテックス・ナサールの見積もりと手順 | 防音室, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-relocation/` | false |
 | ja | soundproof-room | `soundproof-room-size` |  | ユニット防音室のサイズと選び方：演奏スタイルに合わせた内寸確認法 | 防音室, サイズ選び, 0.8畳, 1.5畳, ヤマハ, カワイ | `/ja/soundproof-room/soundproof-room-size/` | false |
 | ja | soundproof-room | `soundproof-room-ventilation-fan` |  | 防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？ | 防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード | `/ja/soundproof-room/soundproof-room-ventilation-fan/` | false |
+| ja | soundproof-room | `streaming-gaming-booth-size` |  | 配信・ゲーム用の防音室は何畳？机とPCを入れる内寸の測り方 | 防音室, 配信, ゲーム配信, サイズ選び, ヤマハ | `/ja/soundproof-room/streaming-gaming-booth-size/` | false |
 | ja | soundproof-room | `unit-soundproof-room-guide` |  | ユニット型防音室とは？組み立て式の種類・値段・重さと用途別の選び方 | ユニット型防音室, 組み立て式, 防音室選び, ヤマハ, カワイ | `/ja/soundproof-room/unit-soundproof-room-guide/` | false |
 | ja | soundproof-room | `used-home-soundproof-check-viewing` |  | 中古マンション・中古住宅の防音性は内見で分かる？構造・床・窓・隣戸との壁の確かめ方 | 中古マンション, 中古戸建て, 内見, 物件探し, 遮音, 窓の防音, 住宅購入 | `/ja/soundproof-room/used-home-soundproof-check-viewing/` | false |
 | ja | soundproof-room | `used-with-booth-vs-used-plus-construction-cost` |  | 防音室付きの中古と、中古＋防音工事はどちらが安い？総額で比べる | 防音室付き物件, 中古マンション, 防音リフォーム, 費用, ユニット防音室, 住宅購入 | `/ja/soundproof-room/used-with-booth-vs-used-plus-construction-cost/` | false |

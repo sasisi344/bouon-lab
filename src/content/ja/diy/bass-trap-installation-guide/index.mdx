@@ -3,7 +3,7 @@ title: "ベーストラップ自作・設置ガイド｜材料と寸法、配置
 description: "ベーストラップ自作は、厚みのある吸音材を枠に収め、部屋の角で設置前後を比べる方法から検討できます。メーカー公表のグラスウール規格と自作寸法例、保護具、組み立て・配置・効果測定の手順をまとめました。"
 slug: "bass-trap-installation-guide"
 date: "2025-11-02T13:00:00+09:00"
-lastmod: "2026-11-08"
+lastmod: "2026-12-15"
 draft: false
 lang: "ja"
 category: "diy"
@@ -158,6 +158,8 @@ GIK Acousticsも、多孔質吸音材の厚みと設置面積を重視し、壁�
 | 方法 | 用意するもの | 使いどころ・限界 |
 |---|---|---|
 | スマホでの録音・周波数表示 | 同じスマホと固定台 | 大まかな前後比較。内蔵マイクや自動音量調整の影響があり、低音の正確な評価には限界がある |
+| Spectroid（Android） | Androidスマホ | 無料。開発者はCarl Reinke。Google Playの最終更新は2022年9月7日。音の大きさはdBFS（満点を0とした値）で表示し、開発者のFAQは「校正された計測器にならない」と説明 |
+| AudioTools（iPhone） | iPhone | App Storeの日本の表示は3,000円。iOS 15.0以降。1/3・1オクターブ帯域のRTAを含む。業務用の測定には、校正済みのiTestMicなどの別売マイクが案内されている。内蔵マイクでの値は目安 |
 | REWと測定マイク | PC、REW、校正ファイル付きの測定マイク | 周波数特性と、ウォーターフォール等で低音の減衰を比較する |
 
 スマホから試すなら、[騒音計アプリの選び方と同じ条件で測る手順](/ja/knowledge/soundproof-app-review-2026/)を参考にしてください。
@@ -166,7 +168,7 @@ REWは無料の音響測定ソフトです。
 
 USB測定マイクの例では、miniDSPのUMIK-1に個体別の校正ファイルがあります。
 
-出典: [REW公式サイト](https://www.roomeqwizard.com/)、[miniDSP・UMIKの校正ファイル案内](https://support.minidsp.com/support/solutions/articles/47000681537-where-is-my-umik-1-2-calibration-file-)（2026年11月8日確認）。
+出典: [REW公式サイト](https://www.roomeqwizard.com/)、[Spectroid（Google Play）](https://play.google.com/store/apps/details?id=org.intoorbit.spectrum)、[AudioTools（App Store 日本）](https://apps.apple.com/jp/app/audiotools/id325307477)（Spectroid・AudioToolsは2026年11月10日確認）、[miniDSP・UMIKの校正ファイル案内](https://support.minidsp.com/support/solutions/articles/47000681537-where-is-my-umik-1-2-calibration-file-)（2026年11月8日確認）。
 
 ### 設置前後を比べる手順
 
@@ -177,6 +179,8 @@ USB測定マイクの例では、miniDSPのUMIK-1に個体別の校正ファイ�
 5. <strong>音とグラフの両方で判断する</strong> : 気になっていた低音のピークと鳴り残り、普段の音源の聞こえ方を比べます。
 
 小さな部屋の低音は、定在波の影響が強いため、RT60だけで評価しないようにします。
+
+隅に置く前に、自分の部屋で低音がこもる周波数を出しておきたいときは、[6畳の定在波は何Hz？壁の間隔から低音のこもる周波数を計算する早見表](/ja/diy/room-standing-wave-calculation/)で計算できます。
 
 REW公式ヘルプも、住宅サイズの部屋の低音にはウォーターフォールや減衰表示などの確認を案内しています。
 

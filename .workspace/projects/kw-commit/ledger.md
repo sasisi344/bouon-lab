@@ -37,6 +37,10 @@
 | K-53 | 防音室の電源・照明・コンセント | LAN | — | 9 | — | `soundproof-room/wifi-connection-guide` | 保留 | `outlines/C02-*` | — |
 | K-54 | 防音室の虫・湿気・手入れ | | — | 0 | — | `proofroom-humidity-airconditionlist` | 保留 | `outlines/C03-*` | — |
 | K-55 | 防音賃貸はなぜ高い | ペット可×防音賃貸 | — | 0 | — | `rental-price-index-13cities-soundproof` | 保留 | `outlines/C06-*`・`C07-*` | — |
+| K-63 | 遮音シートを壁の一部だけ貼る | 一部・部分貼り | 1 | — | — | `diy/sound-insulation-sheet-partial-coverage` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `sound-insulation-sheet-effect`） | T-111 |
+| K-64 | 定在波の計算（6畳） | 定在波 計算・6畳 定在波 | 2 | — | — | `diy/room-standing-wave-calculation` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `room-tuning-basics`。K-21 の「定在波」を分けた。「ベース トラップ」は K-21 のまま） | T-111 |
+| K-65 | 音響拡散体・吸音しすぎ | 音響拡散体 オトノハ・音響パネル | 1 | — | — | `diy/room-acoustic-diffuser-over-absorption` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `room-tuning-basics`） | T-111 |
+| K-66 | 配信・ゲーム用の防音室の広さ | 配信 防音室 広さ・防音室 0.8畳 | 2 | — | — | `soundproof-room/streaming-gaming-booth-size` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `compact-booth-under-1-5-tatami`。「防音室 0.8畳」は親のまま） | T-111 |
 
 ## 騒音（暮らしの音の悩み）
 
@@ -71,6 +75,8 @@
 | K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | — （カード `reflection-filter`） | 新規 | | T-106 |
 | K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 保留 | 需要が小さい。総合ガイドを T-111 の分解の候補に（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-111 |
 | K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | リライト | 本来の受け皿が未登録→T-119（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-119 |
+| K-67 | ポッドキャストの遠隔収録 | 遠隔 収録・遅延・エコー | 1 | — | — | `creator/podcast-remote-recording-delay-echo` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `collab-streaming-soundproof-space`） | T-111 |
+| K-68 | ポッドキャスト 2人のマイク | マイク 2人・オーディオインターフェース | 1 | — | — | `creator/podcast-two-person-microphone-audio-interface` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `collab-streaming-soundproof-space`） | T-111 |
 
 ## VR（2026-11-30 から）
 

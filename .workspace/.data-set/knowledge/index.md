@@ -7,9 +7,9 @@
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 22 | 9 |
-| methods | 11 | 6 |
+| methods | 13 | 8 |
 | places | 3 | 3 |
-| products | 23 | 16 |
+| products | 24 | 17 |
 | reviews | 6 | 6 |
 | rules | 8 | 8 |
 | serp | 15 | 0 |
@@ -57,6 +57,8 @@
 | bl-methods-curtain-sound-terms-and-claims | `methods/curtain-sound-terms-and-claims.md` | カーテンの「遮音」「防音」の言葉と、遮音性能の表示（○dB・○％）の根拠・試験方法 | 遮音カーテン 防音カーテン 違い, 遮音 防音 吸音 違い, カーテン ○%カット, カーテン 遮音 試験方法, JIS L 1055, JIS A 1416 カーテン, 遮光1級 基準 | 事実の表（11行） | 2026-12-10 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
+| bl-methods-podcast-dynamic-vs-condenser-mic | `methods/podcast-dynamic-vs-condenser-mic.md` | ダイナミックマイクとコンデンサーマイクの選び分け（防音していない部屋での収録）とファンタム電源 | ダイナミックマイク 理由, コンデンサーマイク ファンタム電源, ポッドキャスト マイク 2人, 部屋 反響 ダイナミック, ファンタム電源 とは | 事実の表（2行） | 2026-12-15 |
+| bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（6行） | 2026-12-15 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-vrchat-mic-settings | `methods/vrchat-mic-settings.md` | VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto | VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定 | 事実の表（18行） | 2026-12-13 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
@@ -83,6 +85,7 @@
 | bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク, メタクエスト3 音 | 事実の表（9行） | 2026-12-13 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-14 |
+| bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（7行） | 2026-12-15 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |

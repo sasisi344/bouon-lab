@@ -25,7 +25,7 @@
 | T-104 | 着手可 | 2 | M | 記事はあるのに表示がない語群の点検（遮音シート・吸音材・ドア・苦情・防音室の価格とおすすめ・工事の種類・配信の防音） | Claude | 12/05（T-39 のあと） | — | ユーザー | K-01・K-02・K-07・K-10・K-11・K-15・K-24・K-45・K-46 |
 | T-103 | 着手可 | 2 | M | 配信音質の既存記事リライト。新規のマイクノイズ・反響／生活音・宅録の3本は 2026-12-10 公開済み | 両方 | 12/08〜 | — | ユーザー | K-35〜K-38・K-42・K-50（反響） |
 | T-105 | 着手可 | 2 | M | 騒音の受け皿3本のリライト（上の階の足音 69位・室外機 57位・耳栓 16位） | 両方 | 12/10〜 | — | ユーザー | K-23・K-27・K-30 |
-| T-111 | 着手可 | 2 | L | 長文記事を検索意図ごとに分ける。シェアハウス・耳と換気・外の音・カーテン、ヤマハ／カワイ第1段を公開済み。次はユニット型防音室の第2段 | 両方 | 12/11〜 | — | ユーザー | T-105・QFOクラスタ棚卸し |
+| T-111 | 着手可 | 2 | L | 長文記事を検索意図ごとに分ける。第1弾（8本）と第2弾（10本。12/15 に第1波・第2波・地方都市）を公開済み。残りはヤマハ・カワイの第2段以降と、6000字超の親の再点検（12/24〜の測定のあと） | 両方 | 12/11〜 | — | ユーザー | T-105・QFOクラスタ棚卸し |
 | T-113 | 着手可 | 1 | M | QFO 新規｜窓の防音シートはどこに使い、何に効くか | Codex | — | — | ユーザー | K-14・K-10・T-112 |
 | T-114 | 着手可 | 2 | M | QFO 新規｜防音ドアのパッキン・戸当たりの交換判断 | Codex | — | — | ユーザー | K-15・T-104・T-112 |
 | T-115 | 着手可 | 2 | M | QFO 新規｜取り外せる窓の防音ボードを自作できるか | Codex | — | — | ユーザー | K-14・T-113 |
@@ -349,6 +349,7 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - 12/10: ヤマハ・カワイの計画（`.workspace/codex/outlines/2026-12-10-T-111-unit-room-plan.md`、新規8本＋既存6本の直し、4段）をユーザーが承認。第1段を公開（`c56be83`）: 新規 `soundproof-room/unit-soundproof-room-guide`（地図）・`soundproof-room/yamaha-vs-kawai-soundproof-room`（比較）、ヤマハ価格・カワイ・メーカー比較の直し。数字の正本 `knowledge/data/unit-room-canon.md`（価格はメーカー発表が正。ヤマハ18型番の仕様と音レント・MC プランを CC が公式で確認。MC の新品は受付停止中）。HQ の測定は H-78。地図と比較には N2〜N7 の `{/* LINK: … */}` を置いた（公開したら差し替える）。次は第2段（購入・レンタル・リースの判断、音レントの料金、N6 中古）
 - 12/14: 計画の「縮める」4本のうち、reform-cost-by-tatami・soundproof-rental-cost-performance-guide・soundproof-subsidy-check-guide を縮めた。shared-streaming-studio はユーザー判断でリンクだけ（作り直しは T-122）。8本目 `creator/streamer-rental-selection-guide` は、ユーザー方針（予算・収入別、プライバシーの観点でセグメントの入口に分ける）でアウトライン作成中（`.workspace/codex/outlines/2026-12-14-T-111-streamer-rental-split.md`）。6000字以上は 12/14 時点で260本中20本（親がまだ長い6本は 12/24〜26 の測定のあとに再点検）
 - 12/14 公開（`82ad8ea`。記録 `records/2026-12-14-T-112-QFO-all-rewrite.md`）: 配信者向け賃貸を地図＋子3本（予算・収入／身元／審査）に分けた。計画の「分ける」は残りなし。残りは親がまだ6000字超の6本の再点検（12/24〜12/26 の測定のあと）と、新しく6000字を超えた2本（`regional-city-soundproof-rental-guide`・`remote-work-family-harmony`）の判定。注文住宅の依頼先選びは 12/14 に約3,350字へ
+- 12/15 第2弾・第2波（司令の決定: 12/14 のサジェストで語のある子だけ作る）: 遮音シートの比較は子なしで縮めた（S1 口コミはサジェストなし、口コミは親に残す）、遮音シートの効果→子 `diy/sound-insulation-sheet-partial-coverage`（E2 は作らず親に）、ルームチューニング→子 `diy/room-standing-wave-calculation`・`diy/room-acoustic-diffuser-over-absorption`、1.5畳以下→子 `soundproof-room/streaming-gaming-booth-size`、コラボ配信→子 `creator/podcast-remote-recording-delay-echo`・`creator/podcast-two-person-microphone-audio-interface`（C2・C3 は作らず親に）。G.114 の旧版の150msを直した。台帳 K-63〜K-68。指示書 `.workspace/codex/orders/archive/2026-12-15-split-round2-wave2.md`、検収 `.workspace/admin-review/2026-12-15-split-round2-wave2.md`、残りは I-80・I-81。HQ の測定は公開から14日後（2026-12-29）
 - 完了条件: 計画の「分ける」8本が公開され、HQ に公開日と URL を返した（1テーマ目は 12/10 に済み）
 
 ### T-113 QFO 新規｜窓の防音シートはどこに使い、何に効くか（2026-12-10 起票）
