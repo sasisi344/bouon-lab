@@ -7,9 +7,9 @@
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 22 | 9 |
-| methods | 13 | 8 |
+| methods | 14 | 9 |
 | places | 3 | 3 |
-| products | 25 | 18 |
+| products | 26 | 19 |
 | reviews | 8 | 8 |
 | rules | 8 | 8 |
 | serp | 15 | 0 |
@@ -58,7 +58,8 @@
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-podcast-dynamic-vs-condenser-mic | `methods/podcast-dynamic-vs-condenser-mic.md` | ダイナミックマイクとコンデンサーマイクの選び分け（防音していない部屋での収録）とファンタム電源 | ダイナミックマイク 理由, コンデンサーマイク ファンタム電源, ポッドキャスト マイク 2人, 部屋 反響 ダイナミック, ファンタム電源 とは | 事実の表（2行） | 2026-12-15 |
-| bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（6行） | 2026-12-15 |
+| bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（10行） | 2026-12-15 |
+| bl-methods-room-acoustics-sources | `methods/room-acoustics-sources.md` | 部屋の音響の一次の出典の要旨（QSC・GIK・Violet Recording・PHILE WEB・農林水産省の音速） | 定在波, 吸音しすぎ, 拡散, ベーストラップ, 音速 340, 壁 隅 低音 6dB 18dB, 柏手, デッドな部屋 | 事実の表（7行） | 2026-12-15 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-vrchat-mic-settings | `methods/vrchat-mic-settings.md` | VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto | VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定 | 事実の表（18行） | 2026-12-13 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
@@ -77,29 +78,30 @@
 |---|---|---|---|---|---|
 | bl-products-analysis-b2b-manufacturer-materials | `products/analysis-b2b-manufacturer-materials.md` | Research Analysis: B2B Soundproofing Materials & Global Manufacturers |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
-| bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（12行） | 2026-12-14 |
-| bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（17行） | 2026-12-15 |
+| bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（15行） | 2026-12-15 |
+| bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（18行） | 2026-12-15 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
 | bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
-| bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（26行） | 2026-12-10 |
+| bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（27行） | 2026-12-15 |
 | bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク, メタクエスト3 音 | 事実の表（9行） | 2026-12-13 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-14 |
-| bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（22行） | 2026-12-15 |
+| bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（24行） | 2026-12-15 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-commercial-facility-noise-control | `products/research-2026-11-27-commercial-facility-noise-control.md` | 商業施設の騒音対策｜設備の防音エンクロージャーと導入事例 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-musicus-b-free-2-0 | `products/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0｜組み立て式の簡易防音室 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-shiftall-mutalk-2 | `products/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク SVP-OD2B）の仕様 | mutalk 2, mutalk2, ミュートーク, Shiftall 防音マイク, SVP-OD2B | 事実の表（11行） | 2026-12-06 |
-| bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（23行） | 2026-11-28 |
+| bl-products-smartphone-sound-measurement-apps | `products/smartphone-sound-measurement-apps.md` | スマホの音の測定アプリ（Spectroid・AudioTools）の仕様と校正の扱い | Spectroid, AudioTools, スマホ 騒音計, スマホ RTA, スペクトラムアナライザ アプリ, iTestMic, dBFS | 事実の表（6行） | 2026-12-15 |
+| bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（25行） | 2026-12-15 |
 | bl-products-soundproof-vent-hood-silencer-lossnay | `products/soundproof-vent-hood-silencer-lossnay.md` | 防音換気口・防音フード・消音ダクト・ロスナイ（ユニックス・三菱電機）の公表値 | 防音換気口, 防音フード, 消音ダクト, フレキサイレンサー, ロスナイ, 熱交換換気, 全熱交換, 自然給気ユニット, 防音 ベントキャップ, 換気扇 音漏れ | 事実の表（5行） | 2026-12-10 |
 | bl-products-store-soundproof-curtains | `products/store-soundproof-curtains.md` | 店で見て買える防音・遮音カーテン（カインズ・コーナン・島忠/ホームズ・IKEA・無印良品・DCM・しまむら・ドン・キホーテ）の商品・価格・遮音の説明・返品・店頭の仕組み | 防音カーテン 店頭, 遮音カーテン ホームセンター, カインズ 遮音カーテン, ニューコスモ, ノブレス, まどか, コーナン LIFELEX 遮音, リポス, ブレゾ, IKEA 吸音カーテン, 無印 カーテン 遮音, 量販店 防音カーテン | 事実の表（26行） | 2026-12-10 |
 | bl-products-unit-soundproof-room-ventilation | `products/unit-soundproof-room-ventilation.md` | ユニット防音室の換気扇（ヤマハ アビテックス セフィーネNS・カワイ ナサール）の標準・オプションと換気量 | 防音室 換気扇, セフィーネNS 換気扇, 有効換気量 23, ナサール 換気扇, カワイ 防音室 換気, 防音フード, 換気フード, 防音室 換気扇 標準 | 事実の表（10行） | 2026-12-10 |
 | bl-products-vr-floor-mat-candidates | `products/vr-floor-mat-candidates.md` | VR のプレイエリアに敷くマットの候補（防振ゴムマット・防音マット・VR 用プレイマット） | VR マット, 防振ゴムマット, ゴムマット 10mm, 防音マットZS, VR プレイマット, DEVASO VR マット | 事実の表（9行） | 2026-12-06 |
 | bl-products-window-work-scope | `products/window-work-scope.md` | 窓の工事の3種類（内窓を足す・ガラスだけ交換・外窓交換のカバー工法）の呼び方・工事の範囲・工期の目安（YKK AP・LIXIL 公式） | 内窓 ガラス交換 外窓交換 違い, カバー工法, かんたんマドリモ, リプラス, インプラス, ウチリモ, アタッチメント付複層ガラス, 窓リフォーム 工事 範囲, 窓 工期 | 事実の表（11行） | 2026-12-14 |
-| bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（69行） | 2026-12-10 |
+| bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（70行） | 2026-12-15 |
 
 ## reviews
 

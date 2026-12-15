@@ -29,6 +29,7 @@ updated: 2026-12-15
 | F15 | 公式ストアの価格（税込表記は不明） | K688CT: セール価格 ¥10,319（通常価格 ¥12,899、20%オフ）。参考: K688（単体）は ¥8,639（通常 ¥10,799）。公式ストアの表示で、Amazon の価格ではない | https://fifinemicrophone.com/ja-jp/products/fifine-amplitank-k688ct-microphone-kit-boom-arm | 2026-12-15 | 2027-03-15 |
 | F16 | 返金保証・非対応 | 30日間の返金保証（公式ストア）。FIFINE Genie ソフトウェアには非対応 | https://fifinemicrophone.com/ja-jp/products/fifine-amplitank-k688ct-microphone-kit-boom-arm | 2026-12-15 | 2027-03-15 |
 | F17 | Amazon での価格の目安（第三者の記事が書いた時点） | 10,319円（gadget-life、2026-05-31 の記事）、12,899円（週刊アスキー、2026-06-30）、13,299円（note 1x2u0、2026-04-17 時点）。記事ごとに違い、セールで動く。**現在の Amazon の価格は確かめられていない** | https://weekly.ascii.jp/elem/000/004/414/4414452/ | 2026-12-15 | 2027-03-15 |
+| F18 | K688 のゲイン調整の範囲（FIFINE 公式ヘルプ「K688 tutorial」、2026-10-28 の日付。**K688CT の名前は出てこない**） | 「0-12dB のゲインコントロール」。同じ記事は 50Hz〜15kHz の周波数と書く（製品ページは 50Hz〜16kHz で食い違う）。サンプリングレート・ビット深度の記載なし。K688CT の製品ページ（日本語）には、ゲインの dB の範囲もサンプリングレートも書かれていない。K688CT は K688T と同じカーディオイドの K688 マイクにアームを付けたキット（F01・F14）なので、同じゲインと読めるが、公式が K688CT で書いた文ではない | https://intercom.help/fifine/en/articles/13595438-k688-tutorial-how-k688-delivers-plug-play-clean-audio-without-software | 2026-12-15 | 2027-12-15 |
 
 ## メモ（事実ではないこと: 経緯、出典どうしの食い違い、取れなかったこと）
 

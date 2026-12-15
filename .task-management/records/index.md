@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-125 | 2026-12-15 | リライト | 結論を前へ | `soundproof-room/sound-reduction-simulation` | H2「結論」直後の一人称の1文を、文面を変えずに結論の文の後ろへ動かした（I-55） | hq m11 §3 | [2026-12-15-T-125-simulation-conclusion-first.md](2026-12-15-T-125-simulation-conclusion-first.md) |
 | T-122 | 2026-12-14 | 施策 | リライト, 間借り, 時間貸し, 出典, 成功例 | business/shared-streaming-studio-growth-pricing-utilization | 間借りの入口に作り直して公開（`38a0f52`）。HQ に測定の行がないので inbox I-84 で渡した | .workspace/codex/reports/2026-12-14-T-122.md | [2026-12-14-T-122-magari-entry.md](2026-12-14-T-122-magari-entry.md) |
 | T-110・T-86 | 2026-12-13 | 施策 | 図解, VR, カード, 仕様の見直し | VR 記事4本の fig-01、affiliates.ts の reflection-filter・acoustic-panel-felmenon | 図4枚とカード2枚の現行品への修正を載せ直して公開（`6f228b6`） | .workspace/codex/reports/2026-12-06-T-110.md | [2026-12-13-T-110-T-86-reapply.md](2026-12-13-T-110-T-86-reapply.md) |
 | T-104 | 2026-12-13 | 調査 | 点検, 表示なし, 食い合い, 登録 | 台帳の「点検」の語群（K-01ほか9件） | HQ が点検。原因は集計期間後の公開・改稿。T-116・T-119・T-72 は公開、T-117 は一部、T-118 は起票せず H-80 で確認 | hq/.workspace/seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md | [2026-12-13-T-104-no-impression-audit.md](2026-12-13-T-104-no-impression-audit.md) |

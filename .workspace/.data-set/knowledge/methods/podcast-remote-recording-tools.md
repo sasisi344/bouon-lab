@@ -16,6 +16,10 @@ updated: 2026-12-15
 | F04 | Zoom デスクトップのエコーキャンセルの選択肢（記事「Managing advanced audio settings」、Windows・macOS・Linux） | 「ソフトウェアで、マイクや部屋の音響で生じるエコーを消す」。選択肢は Auto（CPU と性能のバランスで自動）、Low（複数人が同時に話す場面を考慮しつつ CPU 負荷が低い）、High（複数人が同時に話す場面で最良）。「背景ノイズ抑制」の段階はこの記事には載っていない | https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066398 | 2026-12-15 | 2027-12-15 |
 | F05 | Discord（開発者向け Social SDK のドキュメント）の音声処理の既定 | WebRTC の3つの処理が既定でオン。ノイズ抑制は「ファン・キーボード・部屋の定常音を抑える」、エコーキャンセルは「スピーカーの音がマイクに拾われたエコーを消す」、自動ゲイン調整は「マイクの音量を自動でそろえる」。Krisp は任意で既定オフ。Krisp と WebRTC のノイズ抑制は同時に使えず、Krisp をオンにすると WebRTC 側が自動でオフになる。※アプリの設定画面の説明ではなく SDK の説明 | https://docs.discord.com/developers/discord-social-sdk/development-guides/managing-voice-chat | 2026-12-15 | 2027-12-15 |
 | F06 | Riverside の収録方式（公式ブログ「local recording」） | 各参加者の端末で音声・映像をローカルに録音する。ファイルは録りながら小分けにアップロードされ、「ローカル録音はインターネット回線の変動の影響を受けない」。音声は非圧縮の 48kHz WAV に対応（4K 映像も）。参加者ごとの音声・映像は別々に録られる。※公式の説明で、Riverside が自社方式を述べたもの | https://riverside.com/blog/local-recording | 2026-12-15 | 2027-12-15 |
+| F07 | Zoom の公式記事: 有線 LAN をすすめる場面（記事「Troubleshooting high processor usage with the Zoom desktop app」の「Check for network delay and latency」。更新日の記載なし） | ネットワークの遅延があるときは「有線の ethernet 接続や、ルーターに近い無線接続など、よりよい回線に切り替える」ことをすすめる。「Wi-Fi より安定」とは書いていない | https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0073097 | 2026-12-15 | 2027-12-15 |
+| F08 | Zoom の高音質の設定で有線 LAN をすすめる記述（F03 と同じ記事 KB0059985） | 「ライブ演奏の音声はネットワークへの要求が高いので、ethernet 接続をすすめる」。通常の会議で有線が必要とは書いていない | https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059985 | 2026-12-15 | 2027-12-15 |
+| F09 | Spotify for Creators「remote recording tips」（2024-04-10）: 回線とヘッドホン | 遠隔収録は「Wi-Fi が強く安定しているときに最もよく動く」（セルラー回線でなく Wi-Fi を使うよう案内。**有線 LAN には触れていない**）。有線ヘッドホンは無線より正確な音で、接続の途切れを避けられる。周囲の音を遮りたいなら、耳を覆うタイプか密閉型を検討する | https://creators.spotify.com/resources/remote-recording-tips | 2026-12-15 | 2027-12-15 |
+| F10 | Sennheiser の記事（HD 480 PRO の紹介。日付の記載なし、フッターは © 2026）: 密閉型ヘッドホンの収録での役割 | 「密閉型の遮音は、ボーカル録音・オーバーダブ・ライブ録音で、マイクへの音漏れ（bleed）を防ぐ」。販売メーカーの製品記事（利用者の検証ではない） | https://www.sennheiser.com/en-gb/stories/the-pulse/the-pulse-stories/closed-back-without-compromise-sennheiser-hd-480-pro-studio-headphones | 2026-12-15 | 2027-12-15 |
 
 ## メモ（事実ではないこと: 経緯、出典どうしの食い違い、取れなかったこと）
 
@@ -26,4 +30,6 @@ updated: 2026-12-15
 - Discord のアプリの設定画面の経路（音声・ビデオ → ノイズ抑制 → Krisp など）は、公式ヘルプ（support.discord.com）が 403 で開けず未確認。F05 は SDK の説明
 - Riverside のサポート記事にある回線の目安（アップロード 5 Mbps 超・ダウンロード 10 Mbps 超）は、検索結果の抜粋で見えただけでページは開けていない（未確認）。載せるなら公式ヘルプで確かめてから
 - 各自録り（ダブルエンダー）の一般的な手順（収録の頭に手を1回叩いて波形を合わせる、サンプリング周波数をそろえる）に一次情報は見つけていない。Riverside のように同期を自動で行うサービスの説明は F06 まで。手を叩く目印は編集の慣習なので、「一般的な方法」として書くか、根拠が要るなら編集ソフトの公式（例: Audacity・Reaper など）で確かめる
-- 有線 LAN が Wi-Fi より遅延が少ない・Bluetooth イヤホンは遅延が増える、という点の一次情報は、この回では確かめていない（未確認）
+- 有線 LAN が Wi-Fi より遅延が少ない・Bluetooth イヤホンは遅延が増える、という点の一次情報は、この回では確かめていない（未確認）→ **（2026-12-15 I-80 ③で一部確認）有線 LAN は、Zoom の公式が遅延があるときの対処として「有線の ethernet」を挙げる（F07）。「電波の影響を受けにくい」「Wi-Fi より安定」という言い方そのものの一次情報は見つからなかった。Bluetooth の遅延は、メーカー（オーディオテクニカ）のサポート記事が 403 で開けず、検索で出た数字（100〜300ms など）は販売店・ブログの記述でそろっていないので載せていない（未確認のまま）。有線ヘッドホンは F09（接続の途切れを避けられる）で支えられる**
+- 親記事 `collab-streaming-soundproof-space` の「密閉型ヘッドホンでモニター」: 理由の「スピーカーで相手の声を流すとマイクが拾う」は Zoom（F03：ヘッドホンで音を分ける）、「密閉型」の指定は F10（メーカーの記事）・F09（周囲の音を遮るなら密閉型を検討）で支えられる。ただしどちらも「密閉型でないとエコーが出る」とは書いておらず、**密閉型が必須という公的な根拠はない**。「音漏れが少ない密閉型が向く」までの言い方なら確かめた範囲に合う
+- 手拍子の目印・サンプリング周波数をそろえる・防音室でノイズ抑制が語尾を削る・各自録りの音声は通信を通る前の音、は今回も一次情報が見つからず未確認（編集の慣習・経験則）
