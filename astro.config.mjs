@@ -199,7 +199,7 @@ export default defineConfig({
     '/ja/soundproof-room/solution/sound-reduction-simulation/':        '/ja/soundproof-room/sound-reduction-simulation/',
     '/ja/soundproof-room/solution/soundproof-performance-drum/':       '/ja/soundproof-room/soundproof-performance-drum/',
     '/ja/soundproof-room/solution/soundproof-room-demolition-guide/':  '/ja/soundproof-room/soundproof-room-demolition-guide/',
-    '/ja/soundproof-room/solution/soundproof-room-large-size/':        '/ja/soundproof-room/soundproof-room-large-size/',
+    '/ja/soundproof-room/solution/soundproof-room-large-size/':        '/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/',
     '/ja/soundproof-room/solution/soundproof-room-pollen-protection/': '/ja/soundproof-room/soundproof-room-pollen-protection/',
     // soundproof-rental/knowledge → soundproof-rental
     '/ja/soundproof-rental/knowledge/bouon-rental-market-guide/':                  '/ja/soundproof-rental/bouon-rental-market-guide/',
@@ -465,7 +465,8 @@ export default defineConfig({
     '/posts/soundproof-room-buyback-guide/':                 '/ja/money/soundproof-room-buyback-guide/',
     '/posts/soundproof-room-demolition-guide/':              '/ja/soundproof-room/soundproof-room-demolition-guide/',
     '/posts/soundproof-room-diy-cost/':                      '/ja/diy/soundproof-room-diy-cost/',
-    '/posts/soundproof-room-large-size/':                    '/ja/soundproof-room/soundproof-room-large-size/',
+    '/ja/soundproof-room/soundproof-room-large-size/': '/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/',
+    '/posts/soundproof-room-large-size/':                    '/ja/soundproof-room/yamaha-vs-kawai-soundproof-room/',
     '/posts/soundproof-room-moving/':                        '/ja/money/soundproof-room-moving/',
     '/posts/soundproof-room-pollen-protection/':             '/ja/soundproof-room/soundproof-room-pollen-protection/',
     '/posts/soundproof-room-rental-lease/':                  '/ja/money/soundproof-room-rental-lease/',
