@@ -457,6 +457,17 @@ export const affiliates: Record<string, AffiliateItem> = {
     tag: '344bouon-lab-22',
     variant: 'standard',
   },
+
+  // ポッドキャスト2人収録のマイク（2026-12-15。商品はユーザー指定、仕様は FIFINE 公式で確認。Amazon の価格・星は未確認）
+  'fifine-k688ct': {
+    type: 'amazon',
+    slug: 'fifine-k688ct',
+    name: 'FIFINE K688CT USB/XLRダイナミックマイク（単一指向性・アーム付き）',
+    description: '正面の声を中心に拾う単一指向性のダイナミックマイク。USBならPCだけで録れ、XLRならオーディオインターフェースにつなげる。CS1アーム付きで、スタンドがなくても口元に寄せられる。XLRケーブルは別売り。',
+    asin: 'B0DNJGTMBK',
+    tag: '344bouon-lab-22',
+    variant: 'standard',
+  },
 };
 
 /**

@@ -1,6 +1,6 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-14）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-15）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
@@ -9,8 +9,8 @@
 | data | 22 | 9 |
 | methods | 13 | 8 |
 | places | 3 | 3 |
-| products | 24 | 17 |
-| reviews | 6 | 6 |
+| products | 25 | 18 |
+| reviews | 7 | 7 |
 | rules | 8 | 8 |
 | serp | 15 | 0 |
 
@@ -78,6 +78,7 @@
 | bl-products-analysis-b2b-manufacturer-materials | `products/analysis-b2b-manufacturer-materials.md` | Research Analysis: B2B Soundproofing Materials & Global Manufacturers |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II の内寸と換気 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ | 事実の表（12行） | 2026-12-14 |
+| bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（17行） | 2026-12-15 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
 | bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
@@ -105,6 +106,7 @@
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
 | bl-reviews-daiken-940ss | `reviews/daiken-940ss.md` | 大建工業 遮音シート940SS（GB03053・厚さ1.2mm）の口コミ | 940SS, 940SSE, GB03053, GB03053E, ダイケン遮音シート, 大建 遮音シート 940 | 事実の表（24行） | 2026-11-28 |
+| bl-reviews-fifine-k688ct | `reviews/fifine-k688ct.md` | FIFINE K688CT（USB/XLR ダイナミックマイク・アーム付き）の口コミ | K688CT, FIFINE K688CT レビュー, FIFINE K688CT 口コミ, FIFINE K688 レビュー, フィフィン K688CT 評判 | 事実の表（11行） | 2026-12-15 |
 | bl-reviews-floor-mat-shizuyuka-light | `reviews/floor-mat-shizuyuka-light.md` | 日東紡マテリアル 静床ライト（防音タイルカーペット）の口コミ | 静床ライト, 静床, 日東紡 防音マット, ピアリビング 静床ライト | 事実の表（4行） | 2026-11-28 |
 | bl-reviews-sheet-daiken-455h | `reviews/sheet-daiken-455h.md` | 大建工業 遮音シート455H（GB0307・厚さ2.8mm）の口コミ | 455H, GB0307, ダイケン遮音シート455H, 大建 遮音シート 455H | 事実の表（21行） | 2026-11-28 |
 | bl-reviews-sheet-sandam-cz-12 | `reviews/sheet-sandam-cz-12.md` | サンダム CZ-12（ゼオン化成・厚さ1.2mm 軟質遮音シート）の口コミ | CZ-12, CZ12, サンダム遮音シート, サンダムCZ-12, ゼオン化成 遮音シート | 事実の表（24行） | 2026-11-28 |
