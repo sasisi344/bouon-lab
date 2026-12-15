@@ -6,10 +6,10 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 22 | 9 |
-| methods | 15 | 10 |
+| data | 23 | 10 |
+| methods | 16 | 11 |
 | places | 5 | 5 |
-| products | 26 | 20 |
+| products | 29 | 23 |
 | reviews | 8 | 8 |
 | rules | 9 | 9 |
 | serp | 15 | 0 |
@@ -28,6 +28,7 @@
 | bl-data-db-familiar-sound-scale | `data/db-familiar-sound-scale.md` | dBの大きさを身近な空間で例える基準（正本） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-instrument-unit-guideline | `data/instrument-unit-guideline.md` | 楽器別の防音室（ユニット）の目安 — 記事で使う数字の正本 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-musision-rent-props-2026-12 | `data/musision-rent-props-2026-12.md` | ミュージション公式の物件一覧の賃料レンジと、SUUMO の区市別の家賃相場（2026-12-14 確認） | ミュージション 家賃, ミュージション 川越, ミュージション 登戸, ミュージション 下北沢, 防音賃貸 家賃相場 一般賃貸, 防音プレミアム, SUUMO 家賃相場 | 事実の表（17行） | 2026-12-14 |
+| bl-data-noise-complaint-statistics | `data/noise-complaint-statistics.md` | 騒音の苦情件数の推移と発生源の内訳（環境省「騒音規制法等施行状況調査」令和元〜6年度） | 騒音 苦情件数, 騒音 苦情件数 推移, 騒音苦情 件数, 騒音 苦情件数 ランキング, 騒音規制法等施行状況調査, 騒音 苦情 発生源, 家庭生活 騒音 苦情 割合 | 事実の表（12行） | 2026-12-15 |
 | bl-data-regional-city-area-facts-2026-12 | `data/regional-city-area-facts-2026-12.md` | 地方都市の積雪・寒さ・震度と、新幹線などの所要時間（気象庁の平年値・過去の地震・JR の時刻表、2026-12-14 確認） | 金沢 積雪, 新潟 積雪, 札幌 積雪 最低気温, 熊本地震 震度7, 阪神淡路大震災 神戸 震度, 金沢 東京 新幹線 所要時間, 博多 熊本 新幹線 32分, 東京 新潟 1時間29分, 岡山 新大阪 新幹線 | 事実の表（8行） | 2026-12-14 |
 | bl-data-regional-city-portal-counts-2026-12 | `data/regional-city-portal-counts-2026-12.md` | 地方7都市の「防音」「楽器相談可」の賃貸の掲載件数（ニフティ不動産・エイブル、2026-12-14 確認） | 金沢 防音 賃貸 件数, 岡山 楽器相談可 件数, 熊本 楽器相談可, 広島 楽器可 賃貸 件数, 神戸 楽器相談可, 新潟 防音 賃貸 件数, 札幌 楽器相談可 賃貸, ニフティ不動産 防音, エイブル 楽器相談可 | 事実の表（15行） | 2026-12-14 |
 | bl-data-regional-city-rent-homes-2026-12 | `data/regional-city-rent-homes-2026-12.md` | 地方7都市（金沢・岡山・熊本・新潟・広島・神戸・札幌）の一般賃貸の家賃相場（LIFULL HOME'S、2026-12-14 確認） | 金沢 家賃相場, 岡山 家賃相場, 倉敷 家賃相場, 熊本 家賃相場, 新潟 家賃相場, 広島 家賃相場, 神戸 家賃相場, 札幌 家賃相場, 西宮 家賃相場, 地方都市 防音賃貸 家賃 | 事実の表（18行） | 2026-12-14 |
@@ -57,6 +58,7 @@
 | bl-methods-curtain-sound-terms-and-claims | `methods/curtain-sound-terms-and-claims.md` | カーテンの「遮音」「防音」の言葉と、遮音性能の表示（○dB・○％）の根拠・試験方法 | 遮音カーテン 防音カーテン 違い, 遮音 防音 吸音 違い, カーテン ○%カット, カーテン 遮音 試験方法, JIS L 1055, JIS A 1416 カーテン, 遮光1級 基準 | 事実の表（11行） | 2026-12-10 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
+| bl-methods-mass-law | `methods/mass-law.md` | 質量則の式（垂直入射と実際に近い入射条件） | 質量則, マスの法則, 透過損失の計算, 垂直入射, 音場入射, ランダム入射, 42.5, 47 | 事実の表（5行） | 2026-12-15 |
 | bl-methods-podcast-dynamic-vs-condenser-mic | `methods/podcast-dynamic-vs-condenser-mic.md` | ダイナミックマイクとコンデンサーマイクの選び分け（防音していない部屋での収録）とファンタム電源 | ダイナミックマイク 理由, コンデンサーマイク ファンタム電源, ポッドキャスト マイク 2人, 部屋 反響 ダイナミック, ファンタム電源 とは | 事実の表（2行） | 2026-12-15 |
 | bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（10行） | 2026-12-15 |
 | bl-methods-room-acoustics-sources | `methods/room-acoustics-sources.md` | 部屋の音響の一次の出典の要旨（QSC・GIK・Violet Recording・PHILE WEB・農林水産省の音速） | 定在波, 吸音しすぎ, 拡散, ベーストラップ, 音速 340, 壁 隅 低音 6dB 18dB, 柏手, デッドな部屋 | 事実の表（7行） | 2026-12-15 |
@@ -81,9 +83,11 @@
 |---|---|---|---|---|---|
 | bl-products-analysis-b2b-manufacturer-materials | `products/analysis-b2b-manufacturer-materials.md` | Research Analysis: B2B Soundproofing Materials & Global Manufacturers |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
+| bl-products-board-surface-density | `products/board-surface-density.md` | 合板・OSB の重さと面密度 | 合板 面密度, ラワン合板 重さ, OSB 密度, 構造用パネル, 面材の重さ | 事実の表（3行） | 2026-12-15 |
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II・DX110 の内寸・換気・価格 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ, だんぼっち 価格, OTODASU DX110, 簡易防音室 価格 | 事実の表（20行） | 2026-12-15 |
 | bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（18行） | 2026-12-15 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
+| bl-products-home-center-booth-materials | `products/home-center-booth-materials.md` | 自作防音室の材料（カインズの通販の表示価格） | 自作防音室 材料費, 防音室 自作 単価, 石膏ボード 価格, 2×4 価格, 遮音シート 940SS 価格, グラスウール 価格, カインズ 防音 材料 | 事実の表（9行） | 2026-12-15 |
 | bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
 | bl-products-kawai-nasal-unit-price | `products/kawai-nasal-unit-price.md` | カワイ防音ルーム ナサール ユニットタイプ（ライト・スタンダード・カスタム・高遮音）の価格・内寸・重さ・Dr値 | ナサール, カワイ ナサール 価格, カワイ 防音室 値段, ナサール ライトタイプ, ナサール スタンダード, LHSX, LKSX, LVSX, 河合楽器 防音室, カワイ音響システム | 事実の表（27行） | 2026-12-15 |
@@ -96,6 +100,7 @@
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-commercial-facility-noise-control | `products/research-2026-11-27-commercial-facility-noise-control.md` | 商業施設の騒音対策｜設備の防音エンクロージャーと導入事例 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-products-research-2026-11-27-musicus-b-free-2-0 | `products/research-2026-11-27-musicus-b-free-2-0.md` | MUSICUS B-Free 2.0｜組み立て式の簡易防音室 | ミュージクス, B-free 2.0, B-Free, DIY防音ブース | 事実の表（4行） | 2026-12-15 |
+| bl-products-rockwool-absorption | `products/rockwool-absorption.md` | ロックウールの吸音率（厚さ別） | ロックウール 吸音率, ロックウール NRC, 岩綿, ニチアス ロックウール | 事実の表（2行） | 2026-12-15 |
 | bl-products-shiftall-mutalk-2 | `products/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク SVP-OD2B）の仕様 | mutalk 2, mutalk2, ミュートーク, Shiftall 防音マイク, SVP-OD2B | 事実の表（11行） | 2026-12-06 |
 | bl-products-smartphone-sound-measurement-apps | `products/smartphone-sound-measurement-apps.md` | スマホの音の測定アプリ（Spectroid・AudioTools）の仕様と校正の扱い | Spectroid, AudioTools, スマホ 騒音計, スマホ RTA, スペクトラムアナライザ アプリ, iTestMic, dBFS | 事実の表（6行） | 2026-12-15 |
 | bl-products-sound-insulation-sheet | `products/sound-insulation-sheet.md` | 遮音シート（大建工業・ゼオン化成サンダムほか）の仕様と価格 | 遮音シート, 大建 遮音シート, ダイケン 遮音シート, 455H, 940SS, 940B, 940N, サンダム, CZ-12, K-PROX, 軟質遮音シート, 防音シート | 事実の表（25行） | 2026-12-15 |

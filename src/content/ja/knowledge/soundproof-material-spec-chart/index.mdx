@@ -3,12 +3,18 @@ title: "防音材スペック早見表｜面密度・TL値・D値の対応を一
 description: "石膏ボード・遮音シート・グラスウールなど主要防音材の面密度と透過損失（TL値）を周波数帯別に一覧化。壁構成パターンごとに狙えるD値の目安も併記し、防音材選びを感覚ではなく数値で判断できます。"
 slug: "soundproof-material-spec-chart"
 date: "2026-06-10"
-lastmod: "2026-11-25"
+lastmod: "2026-12-15"
 draft: false
 lang: "ja"
 category: "knowledge"
 tags: ["防音材", "面密度", "透過損失", "D値", "質量則", "データ集"]
 image: ./cover.png
+research:
+  - bl-methods-mass-law#F01,F02,F03
+  - bl-products-board-surface-density#F01,F02
+  - bl-products-sound-insulation-sheet#F12,F13
+  - bl-methods-glass-wool-sound-insulation#F03
+  - bl-products-rockwool-absorption#F01,F02
 hub:
   sound-basics: 1
 ---
@@ -25,7 +31,9 @@ hub:
 
 遮音材の性能は、<strong>「質量則（マスの法則）」</strong>という物理法則でほぼ説明できます。
 
-> 壁の面密度（1m²あたりの重さ）が <strong>2倍</strong>になると、透過損失（TL値）は約 <strong>6dB</strong>向上する
+> 壁の面密度（1m²あたりの重さ）が <strong>2倍</strong>になると、透過損失（TL値）は約 <strong>5〜6dB</strong>向上する
+
+式で計算すると約6dB、日本建設業連合会の解説では、実際の壁で概略約5dBです。
 
 つまり、<strong>「重い材料ほど音を通しにくい」</strong>というシンプルな原則です。D値・Dr値を上げたい場合、最も確実な方法は壁全体の面密度を上げることになります。
 
@@ -39,11 +47,11 @@ hub:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | <strong>石膏ボード</strong> | 9.5mm | 6.6 | 10dB | 21dB | 35dB | 資料A（9mmの値） |
 | <strong>石膏ボード</strong> | 12.5mm | 8.5 | 15dB | 22dB | 35dB | 資料A（12mmの値） |
-| <strong>強化石膏ボード</strong> | 21mm | 16.4 | 約19dB | 約31dB | — | 計算 |
-| <strong>合板（ラワン合板）</strong> | 12mm | 約7（目安） | 20dB | 23dB | 24dB | 資料A |
-| <strong>OSB合板</strong> | 9mm | 約5.5（目安） | 約10dB | 約22dB | — | 計算 |
-| <strong>遮音シート（サンダム CZ-12）</strong> | 1.2mm | 2.1 | 約1dB | 約13dB | — | 計算 |
-| <strong>遮音シート（サンダム K-PROX）</strong> | 1.6mm | 3.8 | 約7dB | 約19dB | — | 計算 |
+| <strong>強化石膏ボード</strong> | 21mm | 16.4 | 約24dB | 約36dB | — | 計算 |
+| <strong>合板（ラワン合板）</strong> | 12mm | 約6.9 | 20dB | 23dB | 24dB | 資料A |
+| <strong>OSB合板</strong> | 9mm | 約6.0 | 約15dB | 約27dB | — | 計算 |
+| <strong>遮音シート（サンダム CZ-12）</strong> | 1.2mm | 2.1 | 約6dB | 約18dB | — | 計算 |
+| <strong>遮音シート（サンダム K-PROX）</strong> | 1.6mm | 3.8 | 約11dB | 約23dB | — | 計算 |
 | <strong>ALCパネル（仕上げなし）</strong> | 100mm | 約60（目安） | 31dB | 30dB | 46dB | 資料A（ALCブロックの値） |
 | <strong>コンクリート</strong> | 150mm | 345 | 35dB | 49dB | 60dB | 資料B |
 
@@ -52,18 +60,20 @@ hub:
 - <strong>石膏ボードの面密度</strong> は、[吉野石膏の公式FAQ](https://yoshino-gypsum.com/support/qa)の標準的な重量です（普通ボード GB-R、21mmは強化ボード GB-F。2026年11月25日に確認）
 - <strong>コンクリートの面密度</strong> は、日本建設業連合会の資料にある密度 2.3×10³kg/m³ × 0.15m ＝ 345kg/m² です
 - <strong>遮音シートの面密度</strong> は、[ゼオン化成の製品ページ](http://www.zeonkasei.co.jp/kenzai/sandam/001.htm)の値です
+- <strong>合板の面密度</strong> は、[カインズのラワン構造用合板 12mm](https://www.cainz.com/g/2200024341921.html)の重さ11.5kg（91×182cm）を1m²あたりに直した値です
+- <strong>OSBの面密度</strong> は、北海道立総合研究機構 林産試験場の[市販耐力面材の試験](https://www.hro.or.jp/upload/12340/546-4.pdf)で測った9mm厚OSBの平均密度0.67g/cm³から計算した値です
 - <strong>「目安」の面密度</strong> は、一次情報を確認できていない概算です
 - <strong>TL値（透過損失）</strong> は、その材料単体が音をどれだけ減衰させるかを示します（数値が大きいほど高性能）
 - <strong>資料A</strong> は[神奈川県「建築材料の透過損失」](https://www.pref.kanagawa.jp/documents/33181/toukasonsitsu.pdf)です。参考資料は日本建築学会編「実務的騒音対策指針（第二版）」とされています
 - <strong>資料B</strong> は[日本建設業連合会「音響透過損失」](https://nikkenren.com/kenchiku/sound/pdf/glossary/a-0500.pdf)です。出典は「建築・環境音響学 第3版」とされています
-- <strong>計算</strong> は、一重の板のTLを「20×log（面密度×周波数）−47」とした当サイトの試算です。高い音では板の共振で計算より下がることがあるため、2000Hzは載せていません
+- <strong>計算</strong> は、日本建設業連合会の[質量則の解説](https://www.nikkenren.com/kenchiku/sound/pdf/glossary/sa-0300.pdf)にある、板の正面から音が当たるとき（垂直入射）の式「20×log10（面密度×周波数）−42.5」を使った当サイトの試算です。高い音では板の共振で計算より下がることがあるため、2000Hzは載せていません
 - <strong>低音域（125Hz）</strong> は、石膏ボードなど多くの材料で500Hzより低い値です。ALCのように、125Hzと500Hzがほぼ同じ材料もあります
 
-計算の値は、実測より大きく出ることがあります。
+計算の値は、実測より大きく出ます。いろいろな向きから音が当たる実際の壁では、正面から当たるときより小さくなるからです。
 
-石膏ボード12.5mmの500Hzは、計算では約26dB、資料Aの12mmでは22dBです。
+石膏ボード12.5mmの500Hzは、垂直入射の式では約30dB、同じ資料の補正の式では約22dB、資料Aの12mmでは22dBです。
 
-出典の確認日は、どれも2026年11月25日です。
+出典は、合板・OSB・計算の式を2026年12月に、ほかを2026年11月に確認しました。
 
 ## 吸音材のスペック早見表（NRC値）
 
@@ -72,14 +82,18 @@ hub:
 | 材料 | 厚さ | NRC値 | 主な用途 |
 | :--- | :--- | :--- | :--- |
 | <strong>グラスウール（16〜24K、空気層なし）</strong> | 50mm | 0.80 | 壁内充填・吸音パネルの芯材 |
-| <strong>グラスウール（32K）</strong> | 50mm | 約0.80〜0.90 | 高密度タイプ、吸音パネル向け |
-| <strong>ロックウール</strong> | 50mm | 約0.70〜0.85 | 壁内充填、防火性能も兼ねる |
+| <strong>グラスウール（32K）</strong> | 50mm | 0.81以上 | 高密度タイプ、吸音パネル向け |
+| <strong>ロックウール（40K）</strong> | 50mm | 約0.92 | 壁内充填、防火性能も兼ねる |
 | <strong>ウレタンフォーム（吸音用）</strong> | 25mm | 約0.30〜0.45 | DIY吸音パネル、簡易対策 |
 | <strong>有孔ボード+背面空気層</strong> | 9mm+50mm | 約0.50〜0.65 | 内装仕上げと吸音を両立 |
 
 グラスウール（16〜24K）の0.80は、[日本建設業連合会「吸音率」](https://www.nikkenren.com/kenchiku/sound/pdf/glossary/ka-0210.pdf)の250・500・1k・2kHzの値（0.65・0.90・0.85・0.80）の平均です（当サイトの計算、2026年11月25日に確認）。
 
-ほかの行は、一次情報を確認できていない目安です。
+グラスウール（32K）の0.81以上は、[旭ファイバーグラスの品質証明書](https://www.afgc.co.jp/dcms_media/other/42218.pdf)の規格値です（背後に空気層なし、250・500・1k・2kHzの平均）。
+
+ロックウールの約0.92は、[ニチアス技術時報 2021 No.3](https://www.nichias.co.jp/cms/nichias/pdf/report/2021/394_03.pdf)の40K・50mmの値（0.50・1.01・1.09・1.06）の平均です（当サイトの計算）。
+
+出典は2026年11月と12月に確認しました。ウレタンフォームと有孔ボードの行は、一次情報を確認できていない目安です。
 
 室内の反響を減らす材料を探すなら、石膏ボードの壁に取り付ける「フェルメノン 防音フェルトボード 80×60cm」が候補になります。
 
