@@ -6,11 +6,11 @@
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
-| data | 23 | 10 |
-| methods | 16 | 11 |
-| places | 5 | 5 |
-| products | 29 | 23 |
-| reviews | 8 | 8 |
+| data | 24 | 11 |
+| methods | 17 | 12 |
+| places | 7 | 7 |
+| products | 31 | 25 |
+| reviews | 9 | 9 |
 | rules | 9 | 9 |
 | serp | 15 | 0 |
 
@@ -25,6 +25,7 @@
 | bl-data-analysis-asset-investment-strategy | `data/analysis-asset-investment-strategy.md` | Research Analysis: Soundproof Room Asset Value & Investment Strategy 2026 |  | 旧メモ（出典なし） | 未確認 |
 | bl-data-analysis-global-soundproof-blanket-market-2026 | `data/analysis-global-soundproof-blanket-market-2026.md` | グローバル防音毛布市場における主要企業の競争戦略分析：2026年実績と2032年シェア予測｜QYResearch |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-analysis-rental-market-2026 | `data/analysis-rental-market-2026.md` | 防音賃貸市場 分析データ（2026年4月版） |  | 旧メモ（出典なし） | 未確認 |
+| bl-data-basement-construction-cost | `data/basement-construction-cost.md` | 地下室をつくる費用（新築時・後から増築）と、後から作るときの条件 | 地下室 費用, 地下室 坪単価, 地下室 後から作る, 地下室 後付け, 地下室 増築, 地下室 費用 新築, 地下室 費用 庭, 地下室 防音室 費用 | 事実の表（10行） | 2026-12-15 |
 | bl-data-db-familiar-sound-scale | `data/db-familiar-sound-scale.md` | dBの大きさを身近な空間で例える基準（正本） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-instrument-unit-guideline | `data/instrument-unit-guideline.md` | 楽器別の防音室（ユニット）の目安 — 記事で使う数字の正本 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-musision-rent-props-2026-12 | `data/musision-rent-props-2026-12.md` | ミュージション公式の物件一覧の賃料レンジと、SUUMO の区市別の家賃相場（2026-12-14 確認） | ミュージション 家賃, ミュージション 川越, ミュージション 登戸, ミュージション 下北沢, 防音賃貸 家賃相場 一般賃貸, 防音プレミアム, SUUMO 家賃相場 | 事実の表（17行） | 2026-12-14 |
@@ -63,6 +64,7 @@
 | bl-methods-podcast-remote-recording-tools | `methods/podcast-remote-recording-tools.md` | ポッドキャストの遠隔収録（通話の遅延の目安、Zoom・Discord の音声処理、Riverside の各自ローカル録音） | ポッドキャスト 遠隔 収録, ダブルエンダー, 各自録り, Zoom オリジナルサウンド, Zoom エコーキャンセル, Discord ノイズ抑制, Krisp, Riverside ローカル録音, ITU-T G.114, 遠隔収録 遅延 | 事実の表（10行） | 2026-12-15 |
 | bl-methods-room-acoustics-sources | `methods/room-acoustics-sources.md` | 部屋の音響の一次の出典の要旨（QSC・GIK・Violet Recording・PHILE WEB・農林水産省の音速） | 定在波, 吸音しすぎ, 拡散, ベーストラップ, 音速 340, 壁 隅 低音 6dB 18dB, 柏手, デッドな部屋 | 事実の表（7行） | 2026-12-15 |
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
+| bl-methods-small-soundproof-box | `methods/small-soundproof-box.md` | 小さな防音ボックス（機器を入れる箱）の仕組み・実例・隙間と熱の注意 | 防音ボックス, 防音箱, 防音ボックス 自作, 防音ボックス 小型, 防音ボックス 卓上, コンプレッサー 防音ボックス, 隙間 音漏れ, 側路伝搬 | 事実の表（5行） | 2026-12-15 |
 | bl-methods-streaming-audio-mic-level-placement | `methods/streaming-audio-mic-level-placement.md` | 配信の音質を上げる基本（マイクと口の距離・入力レベル・反響・ノイズ抑制・音声ビットレート） | 配信 音質 上げる, 配信 音質 悪い, マイク 距離, マイク 口 距離, OBS メーター 色, OBS ノイズ抑制, Windows マイク レベル, 音声ビットレート, ポップガード, マイク 後ろ 枕 | 事実の表（10行） | 2026-12-15 |
 | bl-methods-vrchat-mic-settings | `methods/vrchat-mic-settings.md` | VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto | VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定 | 事実の表（18行） | 2026-12-13 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
@@ -72,8 +74,10 @@
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
 | bl-places-custom-home-soundproof-case-daikyo | `places/custom-home-soundproof-case-daikyo.md` | 注文住宅の防音室事例｜大共ホーム「好きが滲む、防音室のある大屋根の家」（2026-11-27 確認） | 大共ホーム, 防音室のある家, 注文住宅 防音室 事例, 紫波町 | 事実の表（6行） | 2026-12-15 |
+| bl-places-musision-insulation | `places/musision-insulation.md` | ミュージション（リブラン）の遮音性能の公式の説明と、内覧の試奏 | ミュージション 遮音, ミュージション D-85, ミュージション うるさい, MUSISION 防音性能, 永田音響設計, 浮き床 | 事実の表（8行） | 2026-12-15 |
 | bl-places-regional-city-music-spots-2026-12 | `places/regional-city-music-spots-2026-12.md` | 地方都市の音楽大学・練習場所・音楽イベント（広島・倉敷・札幌・金沢・新潟、2026-12-14 確認） | エリザベト音楽大学, くらしき作陽大学 音楽学部, 札幌大谷大学 音楽学科, 金沢市民芸術村 ミュージック工房, 島村楽器 かほく 練習室, 新潟ジャズストリート, 金沢 楽器 練習 24時間 | 事実の表（8行） | 2026-12-14 |
 | bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |
+| bl-places-soundproof-rental-brands-insulation | `places/soundproof-rental-brands-insulation.md` | 防音賃貸ブランド（ラシクラス・音楽マンション）の遮音性能の示し方 | ラシクラス 遮音, ラシクラス 80dB, ラシクラス うるさい, 音楽マンション 越野建設, 防音賃貸 ブランド 比較 遮音 | 事実の表（3行） | 2026-12-15 |
 | bl-places-soundproof-room-loan-terms | `places/soundproof-room-loan-terms.md` | 防音室のローン・分割払い（販売店のショッピングクレジット・残価設定型・カード分割・工事の提携ローン）の公開条件 | 防音室 ローン, 防音室 分割払い, 防音室 分割, 島村楽器 防音室 ローン, 島村楽器 無金利, ヤマハ 防音室 ローン, ヤマハ 防音室 分割払い, カワイ 防音室 分割払い, 防音室 リフォーム ローン, 残価設定型クレジット 防音室 | 事実の表（6行） | 2026-12-15 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
 
@@ -85,8 +89,10 @@
 | bl-products-analysis-brand-instrument-selection | `products/analysis-brand-instrument-selection.md` | Research Analysis: Brand & Instrument Selection Criteria |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-board-surface-density | `products/board-surface-density.md` | 合板・OSB の重さと面密度 | 合板 面密度, ラワン合板 重さ, OSB 密度, 構造用パネル, 面材の重さ | 事実の表（3行） | 2026-12-15 |
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II・DX110 の内寸・換気・価格 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ, だんぼっち 価格, OTODASU DX110, 簡易防音室 価格 | 事実の表（20行） | 2026-12-15 |
+| bl-products-diy-box-light-boards | `products/diy-box-light-boards.md` | 小さな防音ボックスに使う軽い板（プラダン・MDF）の重さと面密度 | プラダン 重さ, プラダン 面密度, MDF 重さ, MDF 面密度, 100均 MDF, 防音ボックス 材料, 防音ボックス 自作 100均 | 事実の表（4行） | 2026-12-15 |
 | bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（18行） | 2026-12-15 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
+| bl-products-gaming-soundproof-masks | `products/gaming-soundproof-masks.md` | ゲーミング防音マスク（Metadox VEKTA）の公表値と、検索上位が紹介する自作例 | ゲーミング防音マスク, 防音マスク ゲーム, VEKTA, Metadox, PHASMA, OMBRA, 防音マスク 自作 100均 | 事実の表（6行） | 2026-12-15 |
 | bl-products-home-center-booth-materials | `products/home-center-booth-materials.md` | 自作防音室の材料（カインズの通販の表示価格） | 自作防音室 材料費, 防音室 自作 単価, 石膏ボード 価格, 2×4 価格, 遮音シート 940SS 価格, グラスウール 価格, カインズ 防音 材料 | 事実の表（9行） | 2026-12-15 |
 | bl-products-housemaker-soundproof-official-spec | `products/housemaker-soundproof-official-spec.md` | 大手ハウスメーカー7社の遮音・防音の公式表記（壁・床・窓の数値、遮音等級、防音室オプション） | ハウスメーカー 防音, ハウスメーカー 遮音, 大和ハウス 防音, ダイワハウス 防音, 積水ハウス 遮音, ヘーベルハウス 遮音, セキスイハイム 遮音, 一条工務店 防音, 三井ホーム 遮音, パナソニックホームズ 遮音, 音の自由区, 防音性 ハウスメーカー | 事実の表（16行） | 2026-12-14 |
 | bl-products-inner-window-makers | `products/inner-window-makers.md` | 内窓のメーカー公表値（LIXIL インプラス・YKK AP ウチリモ内窓・大信工業 プラスト・三協アルミ）と参考価格 | 内窓, インプラス, プラマードU, ウチリモ, プラスト, プラメイクEⅡ, 内窓 価格, 内窓 防音性能 比較 | 事実の表（10行） | 2026-11-30 |
@@ -119,6 +125,7 @@
 | bl-reviews-fifine-k688ct | `reviews/fifine-k688ct.md` | FIFINE K688CT（USB/XLR ダイナミックマイク・アーム付き）の口コミ | K688CT, FIFINE K688CT レビュー, FIFINE K688CT 口コミ, FIFINE K688 レビュー, フィフィン K688CT 評判 | 事実の表（11行） | 2026-12-15 |
 | bl-reviews-floor-mat-shizuyuka-light | `reviews/floor-mat-shizuyuka-light.md` | 日東紡マテリアル 静床ライト（防音タイルカーペット）の口コミ | 静床ライト, 静床, 日東紡 防音マット, ピアリビング 静床ライト | 事実の表（4行） | 2026-11-28 |
 | bl-reviews-focusrite-scarlett-2i2-4th | `reviews/focusrite-scarlett-2i2-4th.md` | Focusrite Scarlett 2i2（第4世代・4th Gen）USB オーディオインターフェースの口コミ | Scarlett 2i2 4th Gen, Scarlett 2i2 第4世代, スカーレット 2i2 レビュー, Focusrite 2i2 口コミ, Focusrite 2i2 評判, 2i2 4th Gen 不満 | 事実の表（14行） | 2026-12-15 |
+| bl-reviews-livlan-musision | `reviews/livlan-musision.md` | ミュージション（リブランの防音賃貸）の住んだ人の口コミ | ミュージション 口コミ, ミュージション 評判, ミュージション うるさい, ミュージション 住んでみた | 事実の表（8行） | 2026-12-15 |
 | bl-reviews-sheet-daiken-455h | `reviews/sheet-daiken-455h.md` | 大建工業 遮音シート455H（GB0307・厚さ2.8mm）の口コミ | 455H, GB0307, ダイケン遮音シート455H, 大建 遮音シート 455H | 事実の表（21行） | 2026-11-28 |
 | bl-reviews-sheet-sandam-cz-12 | `reviews/sheet-sandam-cz-12.md` | サンダム CZ-12（ゼオン化成・厚さ1.2mm 軟質遮音シート）の口コミ | CZ-12, CZ12, サンダム遮音シート, サンダムCZ-12, ゼオン化成 遮音シート | 事実の表（24行） | 2026-11-28 |
 | bl-reviews-shiftall-mutalk-2 | `reviews/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク）の口コミ | mutalk 2, mutalk2, ミュートーク 口コミ, Shiftall 防音マイク レビュー | 事実の表（9行） | 2026-12-06 |

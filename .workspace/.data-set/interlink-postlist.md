@@ -66,7 +66,6 @@
 | ja | diy | `bass-trap-installation-guide` |  | ベーストラップ自作・設置ガイド｜材料と寸法、配置・測定の手順 | ベーストラップ, 低音, 音響補正, 吸音材, 防音室 | `/ja/diy/bass-trap-installation-guide/` | false |
 | ja | diy | `closet-diy-soundproof-room` |  | 防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース | 防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI | `/ja/diy/closet-diy-soundproof-room/` | false |
 | ja | diy | `diy-internal-window-road-noise-reduction` |  | 窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果 | 内窓, DIY防音, 補助金, インプラス | `/ja/diy/diy-internal-window-road-noise-reduction/` | false |
-| ja | diy | `diy-led-acoustic-panels` |  | 配信映えする「LED付き自作吸音パネル」の作り方！光と音を同時に操る | 吸音材, LED, 配信・実況, DIY防音, インテリア | `/ja/diy/diy-led-acoustic-panels/` | false |
 | ja | diy | `diy-refrigeration-noise-reduction` |  | 冷蔵庫のブーンという振動音の対策｜防振マットの選び方と床に響かせない置き方 | 冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇 | `/ja/diy/diy-refrigeration-noise-reduction/` | false |
 | ja | diy | `diy-soundproofing-tips` |  | DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理 | DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計 | `/ja/diy/diy-soundproofing-tips/` | false |
 | ja | diy | `diy-substitute-materials-daiso-plastic-board` |  | 防音室の自作はプラダンや100均で足りる？素材別に効く・効かないを判定 | DIY防音, 自作防音室, プラダン, 100均, 吸音と遮音, 段ボール | `/ja/diy/diy-substitute-materials-daiso-plastic-board/` | false |
