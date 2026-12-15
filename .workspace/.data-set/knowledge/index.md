@@ -10,7 +10,7 @@
 | methods | 13 | 8 |
 | places | 3 | 3 |
 | products | 25 | 18 |
-| reviews | 7 | 7 |
+| reviews | 8 | 8 |
 | rules | 8 | 8 |
 | serp | 15 | 0 |
 
@@ -86,7 +86,7 @@
 | bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク, メタクエスト3 音 | 事実の表（9行） | 2026-12-13 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（12行） | 2026-12-14 |
-| bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（7行） | 2026-12-15 |
+| bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（11行） | 2026-12-15 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-06-10-streamer-equipment | `products/research-2026-06-10-streamer-equipment.md` | 補足リサーチ（2026-06-10）— creator新規記事「第2弾」優先度A 2本用 |  | 旧メモ（出典なし） | 未確認 |
 | bl-products-research-2026-10-07-private-booth | `products/research-2026-10-07-private-booth.md` | 個室ブース（ワークブース・テレワークブース）調査 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
@@ -108,6 +108,7 @@
 | bl-reviews-daiken-940ss | `reviews/daiken-940ss.md` | 大建工業 遮音シート940SS（GB03053・厚さ1.2mm）の口コミ | 940SS, 940SSE, GB03053, GB03053E, ダイケン遮音シート, 大建 遮音シート 940 | 事実の表（24行） | 2026-11-28 |
 | bl-reviews-fifine-k688ct | `reviews/fifine-k688ct.md` | FIFINE K688CT（USB/XLR ダイナミックマイク・アーム付き）の口コミ | K688CT, FIFINE K688CT レビュー, FIFINE K688CT 口コミ, FIFINE K688 レビュー, フィフィン K688CT 評判 | 事実の表（11行） | 2026-12-15 |
 | bl-reviews-floor-mat-shizuyuka-light | `reviews/floor-mat-shizuyuka-light.md` | 日東紡マテリアル 静床ライト（防音タイルカーペット）の口コミ | 静床ライト, 静床, 日東紡 防音マット, ピアリビング 静床ライト | 事実の表（4行） | 2026-11-28 |
+| bl-reviews-focusrite-scarlett-2i2-4th | `reviews/focusrite-scarlett-2i2-4th.md` | Focusrite Scarlett 2i2（第4世代・4th Gen）USB オーディオインターフェースの口コミ | Scarlett 2i2 4th Gen, Scarlett 2i2 第4世代, スカーレット 2i2 レビュー, Focusrite 2i2 口コミ, Focusrite 2i2 評判, 2i2 4th Gen 不満 | 事実の表（14行） | 2026-12-15 |
 | bl-reviews-sheet-daiken-455h | `reviews/sheet-daiken-455h.md` | 大建工業 遮音シート455H（GB0307・厚さ2.8mm）の口コミ | 455H, GB0307, ダイケン遮音シート455H, 大建 遮音シート 455H | 事実の表（21行） | 2026-11-28 |
 | bl-reviews-sheet-sandam-cz-12 | `reviews/sheet-sandam-cz-12.md` | サンダム CZ-12（ゼオン化成・厚さ1.2mm 軟質遮音シート）の口コミ | CZ-12, CZ12, サンダム遮音シート, サンダムCZ-12, ゼオン化成 遮音シート | 事実の表（24行） | 2026-11-28 |
 | bl-reviews-shiftall-mutalk-2 | `reviews/shiftall-mutalk-2.md` | Shiftall mutalk 2（防音マイク）の口コミ | mutalk 2, mutalk2, ミュートーク 口コミ, Shiftall 防音マイク レビュー | 事実の表（9行） | 2026-12-06 |

@@ -468,6 +468,17 @@ export const affiliates: Record<string, AffiliateItem> = {
     tag: '344bouon-lab-22',
     variant: 'standard',
   },
+
+  // ポッドキャスト2人収録のオーディオインターフェース（2026-12-15。商品はユーザー指定、第4世代はユーザーが Amazon の商品ページで確認。価格・星は未確認）
+  'focusrite-scarlett-2i2-4th': {
+    type: 'amazon',
+    slug: 'focusrite-scarlett-2i2-4th',
+    name: 'Focusrite Scarlett 2i2 4th Gen（2入力のオーディオインターフェース）',
+    description: 'マイク入力2つで、2人が1本ずつマイクをつなげる。ゲインは69dBで、音の小さいダイナミックマイクにも余裕がある。Auto Gain付き。ヘッドホン出力は1つなので、2人で聞くなら分配器が要る。',
+    asin: 'B0C5JRTS3Y',
+    tag: '344bouon-lab-22',
+    variant: 'standard',
+  },
 };
 
 /**
