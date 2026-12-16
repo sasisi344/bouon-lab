@@ -1,6 +1,6 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-15）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-16）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
@@ -11,7 +11,7 @@
 | places | 7 | 7 |
 | products | 33 | 27 |
 | reviews | 9 | 9 |
-| rules | 10 | 10 |
+| rules | 11 | 11 |
 | serp | 16 | 0 |
 
 期限切れの事実: 1件
@@ -145,6 +145,7 @@
 | bl-rules-co2-oxygen-standards | `rules/co2-oxygen-standards.md` | 二酸化炭素・一酸化炭素・酸素の基準（建築物衛生法・事務所衛生基準規則・酸素欠乏症等防止規則・許容濃度） | CO2 1000ppm, 二酸化炭素 基準, 建築物衛生法 管理基準, 事務所衛生基準規則, 一酸化炭素 50ppm, 酸素欠乏 18%, 許容濃度 5000ppm, 防音室 酸欠 基準 | 事実の表（7行） | 2026-12-10 |
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-google-search-operators-2026-12 | `rules/google-search-operators-2026-12.md` | Google 検索の演算子（OR・-・site:・after:・intitle:・数値の範囲 ..・loc: ほか）の公式の説明 | Google 検索演算子, 検索演算子 OR 大文字, -site: 書き方, after: 日付, intitle:, 数値範囲 .., loc: location:, ウェブ検索の精度を高める, Google 検索の結果を絞り込む | 事実の表（11行） | 2026-12-14 |
+| bl-rules-living-noise-accused | `rules/living-noise-accused.md` | 生活騒音を言われた側が使う公的な資料（規制の有無・生活音の大きさ・騒音計の貸し出し） | 生活騒音 規制, 騒音計 貸出, 生活音 dB, うるさいと言われた, 言われた側 | 事実の表（6行） | 2026-12-16 |
 | bl-rules-noise-environmental-standard-and-tolerance | `rules/noise-environmental-standard-and-tolerance.md` | 騒音に係る環境基準（環境省）と「社会生活上受忍すべき限度」の言い方（最高裁 国道43号線訴訟） | 環境基準 騒音, 昼間55デシベル, 夜間45デシベル, 受忍限度, 社会生活上受忍すべき限度, 国道43号線 判決 | 事実の表（6行） | 2026-12-15 |
 | bl-rules-noise-judgment-tokyo-2014-singing | `rules/noise-judgment-tokyo-2014-singing.md` | マンションの階下の歌声で深夜だけ受忍限度を超えるとされた判決（東京地裁 平成26年3月25日） | 東京地裁 平成26年3月25日, 歌声 受忍限度, 深夜 41dB 判決, マンション 上下階 騒音 判例, 最近の公害裁判例 第18回 | 事実の表（4行） | 2026-12-15 |
 | bl-rules-noise-regulation-act | `rules/noise-regulation-act.md` | 騒音規制法（昭和43年法律第98号）の目的・対象・規制基準と、家庭の生活騒音の扱い | 騒音規制法, 騒音規制法 基準, 騒音規制法 特定施設, 騒音規制法 特定建設作業, 騒音規制法 85デシベル, 騒音規制法 時間帯, 騒音規制法 指定地域, 深夜騒音等の規制, 生活騒音 法律, 騒音規制法 改正 | 事実の表（15行） | 2026-12-15 |

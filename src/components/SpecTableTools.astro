@@ -1,0 +1,80 @@
+---
+/**
+ * 直後にある表を、Excel・スプレッドシートに貼れる形でコピーするボタン。
+ * MDX では表の直前に <SpecTableTools label="防音材の早見表" /> と書く（import 不要）。
+ */
+interface Props {
+  label: string;
+}
+const { label } = Astro.props;
+---
+
+<div class="spec-copy" data-spec-copy>
+  <button type="button" data-track-event="table_copy" data-track-label={label}>
+    この表をコピー（Excel に貼れます）
+  </button>
+  <span class="spec-copy-status" role="status" aria-live="polite"></span>
+</div>
+
+<script>
+  function nextTable(el: Element): HTMLTableElement | null {
+    let n: Element | null = el.nextElementSibling;
+    while (n) {
+      if (n instanceof HTMLTableElement) return n;
+      const inner = n.querySelector('table');
+      if (inner) return inner;
+      n = n.nextElementSibling;
+    }
+    return null;
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-spec-copy]').forEach((box) => {
+    const button = box.querySelector('button');
+    const status = box.querySelector<HTMLElement>('.spec-copy-status');
+    if (!button || !status) return;
+
+    button.addEventListener('click', async () => {
+      const table = nextTable(box);
+      if (!table) return;
+      const rows = Array.from(table.rows).map((tr) =>
+        Array.from(tr.cells).map((c) => (c.textContent ?? '').trim().replace(/\s+/g, ' '))
+      );
+      const url = location.origin + location.pathname;
+      rows.push([`出典: 防音Lab ${url}`]);
+      try {
+        await navigator.clipboard.writeText(rows.map((r) => r.join('\t')).join('\n'));
+        status.textContent = 'コピーしました。出典の行も付いています。';
+      } catch {
+        status.textContent = 'コピーできませんでした。表を選んでコピーしてください。';
+      }
+    });
+  });
+</script>
+
+<style>
+  .spec-copy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin: 1rem 0 0.5rem;
+  }
+  button {
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--sl-color-accent);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--sl-color-accent-high);
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+  button:hover,
+  button:focus-visible {
+    background: var(--sl-color-accent-low);
+  }
+  .spec-copy-status {
+    font-size: 0.8125rem;
+    color: var(--sl-color-gray-2);
+  }
+</style>

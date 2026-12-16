@@ -1,0 +1,136 @@
+---
+/**
+ * 質量則で、重ねた板の遮音量（音響透過損失）の目安を出す計算欄。
+ * 式の出どころ: knowledge bl-methods-mass-law F01（垂直入射）・F02（実際の入射に近い補正）。
+ * 補正の式は F01 の値が小さいと当てにならないため、10dB 未満では結果を出さない。
+ */
+const materials = [
+  { name: '石膏ボード 9.5mm', mass: 6.6 },
+  { name: '石膏ボード 12.5mm', mass: 8.5 },
+  { name: '強化石膏ボード 21mm', mass: 16.4 },
+  { name: '合板（ラワン）12mm', mass: 6.9 },
+  { name: 'OSB合板 9mm', mass: 6.0 },
+  { name: '遮音シート 1.2mm（サンダム CZ-12）', mass: 2.1 },
+  { name: '遮音シート 1.6mm（サンダム K-PROX）', mass: 3.8 },
+];
+const rows = [
+  { material: 1, count: 1 },
+  { material: 5, count: 0 },
+  { material: 1, count: 0 },
+];
+---
+
+<div class="mass-calc" data-mass-calc>
+  <p class="mass-calc-title">重ねた板の遮音量の目安</p>
+  {
+    rows.map((row, i) => (
+      <div class="mass-calc-row">
+        <select aria-label={`${i + 1}つ目の材料`}>
+          {materials.map((m, j) => (
+            <option value={m.mass} selected={j === row.material}>
+              {m.name}（{m.mass.toFixed(1)}kg/m²）
+            </option>
+          ))}
+        </select>
+        <label>
+          <input type="number" min="0" max="10" step="1" value={row.count} inputmode="numeric" aria-label={`${i + 1}つ目の材料の枚数`} /> 枚
+        </label>
+      </div>
+    ))
+  }
+  <div class="mass-calc-row">
+    <label>
+      そのほかの材料の重さ
+      <input type="number" min="0" max="1000" step="0.1" value="0" inputmode="decimal" data-extra /> kg/m²
+    </label>
+  </div>
+  <p class="mass-calc-total">合計の面密度: <strong data-total>8.5</strong> kg/m²</p>
+  <table>
+    <thead>
+      <tr><th>音の高さ</th><th>実際の壁に近い目安</th><th>正面から当たるときの計算値</th></tr>
+    </thead>
+    <tbody>
+      {[125, 250, 500].map((f) => (
+        <tr data-freq={f}><td>{f}Hz</td><td data-field>—</td><td data-normal>—</td></tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-mass-calc]').forEach((box) => {
+    const clamp = (el: HTMLInputElement | null) => {
+      const v = Number(el?.value);
+      if (!el || !Number.isFinite(v)) return 0;
+      return Math.min(Math.max(v, Number(el.min)), Number(el.max));
+    };
+    const update = () => {
+      let mass = clamp(box.querySelector<HTMLInputElement>('[data-extra]'));
+      box.querySelectorAll('.mass-calc-row').forEach((row) => {
+        const select = row.querySelector('select');
+        if (select) mass += Number(select.value) * Math.floor(clamp(row.querySelector('input')));
+      });
+      box.querySelector('[data-total]')!.textContent = mass.toFixed(1);
+      box.querySelectorAll<HTMLElement>('[data-freq]').forEach((tr) => {
+        const normal = mass > 0 ? 20 * Math.log10(mass * Number(tr.dataset.freq)) - 42.5 : 0;
+        const ok = normal >= 10;
+        tr.querySelector('[data-field]')!.textContent = ok
+          ? `約${Math.round(normal - 10 * Math.log10(0.23 * normal))}dB`
+          : '軽すぎて計算に向かない';
+        tr.querySelector('[data-normal]')!.textContent = ok ? `約${Math.round(normal)}dB` : '—';
+      });
+    };
+    let sent = false;
+    box.addEventListener('input', () => {
+      update();
+      const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+      if (!sent && typeof gtag === 'function') {
+        sent = true;
+        gtag('event', 'calc_use', { label: 'mass_law' });
+      }
+    });
+    update();
+  });
+</script>
+
+<style>
+  .mass-calc {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 8px;
+    background: var(--sl-color-bg-nav);
+  }
+  .mass-calc-title {
+    margin: 0 0 0.75rem;
+    font-weight: 700;
+  }
+  .mass-calc-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin: 0.5rem 0;
+  }
+  select,
+  input {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--sl-color-gray-4);
+    border-radius: 6px;
+    background: var(--sl-color-bg);
+    color: var(--sl-color-text);
+    font: inherit;
+    font-size: 1rem;
+  }
+  select {
+    flex: 1 1 14rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+  input {
+    width: 5rem;
+  }
+  .mass-calc-total {
+    margin: 0.75rem 0 0.25rem;
+  }
+</style>
