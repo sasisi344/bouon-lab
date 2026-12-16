@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-135〜T-137 | 2026-12-16 | 新規 | 読者の状況, 会議室の音漏れ, オフィスの話し声, 入院のいびき | `business/meeting-room-sound-leakage`・`knowledge/office-coworker-voices-noise`・`knowledge/hospital-ward-snoring-sleep` | 新規3本を公開、既存5本からリンク | — | [記録](2026-12-16-T-135-137-situation-articles.md) |
 | T-134・T-133 | 2026-12-16 | 新規・追記 | 読者の状況, 言われた側, 表のコピー, 計算欄 | `soundproof-rental/accused-of-noisy-living-sounds`・`knowledge/soundproof-material-spec-chart` ほか6本 | 新規1本、比較表にコピーと計算欄、ニトリ・クローゼットの追記。測定は hq:H-95 | hq の H-95 | [記録](2026-12-16-T-134-situations-first.md) |
 | T-88 | 2026-12-16 | 施策 | 内部リンク, 被リンク0, 4〜15位 | リンク先8本・リンク元13本 | 本文リンク14本を足した。4〜15位の4本は変更から日が浅く据え置き（`mansion-instrument-practice-time-rules` は12/02の短縮後に6.0→11.8位、12/30に判定）。測定は hq:H-93 | hq `*-t88-*` | [2026-12-16-T-88-internal-links.md](2026-12-16-T-88-internal-links.md) |
 | T-117 | 2026-12-15 | 統合 | LED 吸音パネル | `diy/diy-led-acoustic-panels` → `diy/gamer-acoustic-placement` | ユーザー承認で統合して301。統合先に「LEDで光らせるならカメラに映る面だけ」の節、リンク3本を付け替え | — | [2026-12-15-T-117-T-124-merge-and-qfo-children.md](2026-12-15-T-117-T-124-merge-and-qfo-children.md) |
