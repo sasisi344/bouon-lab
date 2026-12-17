@@ -58,7 +58,6 @@ npx astro check       # 型チェック
 | `bouon-growth-ops` | 収益導線（QUEST/PASONA/BEAF）・ビジュアル設計 |
 | `bouon-memo-image` | 比較・判断フロー・チェックリストを1枚にまとめる「メモ画像」 |
 | `bouon-weekly-report` | `.workspace/access-data/` の GSC/GA4 月次集計（`/monthly-ppdca`） |
-| `bouon-threads-ops` | Threads 投稿の作成・記録（週間運用は `.workspace/_sns-post/CLAUDE.md`） |
 
 執筆後の検閲は `.agents/persona/00_Persona-Omega.md` の4フィルター（編集長の視点で、語り手ではない）。
 

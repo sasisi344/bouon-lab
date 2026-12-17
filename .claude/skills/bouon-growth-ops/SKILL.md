@@ -1,6 +1,6 @@
 ---
 name: bouon-growth-ops
-description: 高単価記事の収益導線設計（QUEST/PASONA/BEAF選定）、ビジュアル設計方針が必要なときに使う。Threads運用の詳細は `bouon-threads-ops` skillを参照。
+description: 高単価記事の収益導線設計（QUEST/PASONA/BEAF選定）、ビジュアル設計方針が必要なときに使う。SNSのルールは HQ の `hq/.workspace/sns/posting-rules.md`。
 ---
 
 # BouonLab Growth Ops
@@ -21,4 +21,4 @@ description: 高単価記事の収益導線設計（QUEST/PASONA/BEAF選定）�
 
 ## SNS運用
 
-Threads（@bouonlab）を運用中。投稿タイプの使い分け・文字数・リンクの置き方・作業フォルダは `bouon-threads-ops` skillを参照。
+Threads は @sasisi344 から出す（旧 @bouonlab は削除済み。2026-12-17〜）。原稿の作成・受け渡しは HQ。ルールは `hq/.workspace/sns/posting-rules.md` が最優先。過去のネタは `.workspace/_sns-post/archive/topic-index.md` で重複を確かめる。
