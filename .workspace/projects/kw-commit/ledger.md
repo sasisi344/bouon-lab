@@ -44,6 +44,7 @@
 | K-69 | ミュージション うるさい（評判・口コミ） | ミュージション 評判・ミュージション 口コミ | 3 | 6/2（親 `musision-comprehensive-guide` 18.0位、2026-09-12〜12-11） | — | `soundproof-rental/musision-noise-reviews` | 足りる | サジェスト 2026-12-15: 「うるさい」「音漏れ」は出ず、「評判」「口コミ」は単独で出る。QFO の子（親 `musision-comprehensive-guide` の評判の H2 から1文でリンク）。公式の遮音性能の読み方・ラシクラスとの比べ方・向く使い方・口コミの良い点と悪い点。2026-12-15 作成（未公開） | T-124 |
 | K-70 | 100均 防音ブース（簡易的な防音ブースは作れる？） | 防音ボックス 自作 100均・簡易防音ブース 自作・防音ボックス 小型／卓上 | 6 | 6/0（「防音ボックス自作 100均」親 `diy-substitute-materials-daiso-plastic-board` 29.5位、2026-09-12〜12-11） | — | `diy/simple-soundproof-booth-100-yen-items` | 足りる | サジェスト 2026-12-15（knowledge `methods/small-soundproof-box.md` のメモ）。T-124 の B6 を QFO の子で 2026-12-15 作成（親 `diy-substitute-materials-daiso-plastic-board` は1文のリンクだけ）。「防音ボックス 自作 コンプレッサー／発電機」は節と FAQ で受ける | T-124 |
 | K-71 | 地下室 後から作る（費用） | 地下室 費用 新築・坪単価・庭・地下室 防音室 費用・地下室 後付け | 9 | 11/1（「地下室 防音」親 `outdoor-detached-soundproof-room` 5.1位、2026-09-12〜12-11） | — | `money/basement-soundproof-room-retrofit-cost` | 足りる | サジェスト 2026-12-15（knowledge `data/basement-construction-cost.md` のメモ）。T-124 の A2 を QFO の子で 2026-12-15 作成（親 `outdoor-detached-soundproof-room` は1文のリンクだけ）。兄弟 `soundproof-room/basement-soundproof-room-home-theater`（向き・浸水。費用の金額は書いていない）と「地下室 防音」の着地を 14日後に見る | T-124 |
+| K-72 | 旅館 空き部屋 活用（配信・eスポーツ） | 旅館 eスポーツ 導入 | — | 未確認 | 未確認 | `business/ryokan-room-streaming-esports-rental` | 足りる | 2026-12-17 ユーザー指示で、需要を確かめる前に公開。語は GSC で表示が出てから見直す | T-132 |
 
 ## 騒音（暮らしの音の悩み）
 
