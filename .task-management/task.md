@@ -153,6 +153,7 @@ GA4の直近1週間のアクセスが落ち込み時より回復しているこ�
 - [ ] 同じ問いの記事がないかを確かめる（`business/shared-streaming-studio-growth-pricing-utilization`、`creator/streamer-rental-selection-guide`、4thave の元企画）
 - [ ] 事例3つの営業状況・料金と、旅館業・消防・建築の扱い、Steam の商用条件を公式で確かめ直し、knowledge に出典つきで残す
 - [ ] 本文をさししの声（調べて共有する人）に直し、frontmatter（business カテゴリ・description・slug）を付ける。損益の数字は仮の例だと分かる書き方のまま残す
+- 2026-12-17: 完成稿を `.workspace/_draft/ready-2026-12-17/ryokan-room-streaming-esports-rental.mdx` に置いた。事例・制度は `bl-data-ryokan-esports-cases` に残した。残りは需要の確認と下の行
 - [ ] カバー（Codex）、内部リンク、検収、公開、HQ への公開通知
 - 完了条件: 公開して HQ に測定を渡す。需要も読者も見込めないと分かったら、見送りの理由を records に書いて閉じる
 
