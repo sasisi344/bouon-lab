@@ -115,7 +115,7 @@
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
   - [冷蔵庫の振動音を減らすには？静音モデル選びと防振マット、囲うときの放熱の条件](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
-### ja / knowledge（30件）
+### ja / knowledge（31件）
 
   - [D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由](/ja/knowledge/d-value-vs-rw-value-confusion/) `D値, Rw値, 遮音等級, 技術解説, 海外製品`
   - [アース線でノイズは減る？グランドループのハムノイズの見分け方](/ja/knowledge/ground-loop-noise-basics/) `アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況`
@@ -129,6 +129,7 @@
   - [吸音材と遮音材の違いは？防音材との関係と、音漏れ・響きで選ぶ順番](/ja/knowledge/absorption-vs-soundproofing-materials/) `吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い`
   - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
   - [床の防音等級はL-45で足りる？パタパタ音とドンドン響く足音の違い](/ja/knowledge/floor-soundproof-rating/) `遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
   - [静寂の力：なぜ防音室はメンタルケアに役立つのか](/ja/knowledge/mental-health-benefits-of-silence/) `メンタルヘルス, 集中力, 心理的安全性, 静寂, 脳科学`
   - [騒音の苦情を言われたら？最初にすることと受忍限度の考え方](/ja/knowledge/noise-complaint-legal-precedent-manual/) `騒音トラブル, 受忍限度, 苦情, 管理会社`
   - [騒音の苦情件数の推移｜令和6年度は19,886件で横ばい、最多は建設作業](/ja/knowledge/neighborhood-noise-seasonal-pattern-statistics/) `騒音トラブル, 季節パターン, 相談件数, 統計`
@@ -554,7 +555,7 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / 騒音対策（24件）
+### ja / 騒音対策（25件）
 
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
   - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
@@ -567,6 +568,7 @@
   - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
   - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
   - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
   - [電車でイヤホンの音漏れが心配なときは？乗る前の確かめ方と、オープンイヤー・イヤーカフの注意点](/ja/knowledge/train-earphone-sound-leak/) `イヤホン, 音漏れ, 電車, オープンイヤー, 騒音対策`
   - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
   - [配信者に防音賃貸は必要？家賃の上乗せが見合う人と、一般賃貸＋ブースで足りる人](/ja/creator/streamer-need-soundproof-rental/) `配信・実況, 防音賃貸, 騒音対策, 防音ブース`
@@ -1210,6 +1212,14 @@
   - [フルートの防音室は何畳？右側の余白で選ぶ0.8畳と1.2畳](/ja/soundproof-room/flute-soundproof-room-width/) `フルート, 防音室, 管楽器`
   - [防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ](/ja/soundproof-room/wind-string-instrument-booth-selection/) `防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU`
 
+### ja / 耳栓（5件）
+
+  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
+  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
+
 ### ja / 寝室（5件）
 
   - [在宅ワークの音の悩みと防音｜家族の声・Web会議の声漏れ・寝室仕事の対策を整理](/ja/soundproof-rental/remote-work-family-harmony-soundproof/) `テレワーク, 在宅ワーク, Web会議, 家族, 防音室, パーティション, 寝室`
@@ -1305,13 +1315,6 @@
   - [防音賃貸への引っ越し、失敗しない判断基準｜子育て世代の住み替えガイド](/ja/money/quiet-space-relocation-decision-guide/) `防音賃貸, 引っ越し, 子育て世代, 住み替え, 内見チェック`
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
 
-### ja / 耳栓（4件）
-
-  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
-  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
-
 ### ja / 遮音等級（4件）
 
   - [D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由](/ja/knowledge/d-value-vs-rw-value-confusion/) `D値, Rw値, 遮音等級, 技術解説, 海外製品`
@@ -1395,6 +1398,12 @@
   - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
   - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
+
+### ja / ノイズキャンセリング（3件）
+
+  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
 
 ### ja / パーティション（3件）
 
@@ -1691,11 +1700,6 @@
 
   - [自宅でドラムを叩いても許されるDr値は？住む環境別に見る防音の必要性](/ja/soundproof-room/soundproof-performance-drum/) `ドラム防音, 振動対策, 個体伝搬音, 防音工事`
   - [防音室を庭に設置できる？プレハブ・離れの費用と建築確認の注意点](/ja/soundproof-room/outdoor-detached-soundproof-room/) `防音室, プレハブ, 離れ, 建築確認, 固定資産税, ドラム防音`
-
-### ja / ノイズキャンセリング（2件）
-
-  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
 
 ### ja / ノイズ対策（2件）
 

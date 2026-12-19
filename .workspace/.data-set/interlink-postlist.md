@@ -136,6 +136,7 @@
 | ja | knowledge | `structure-borne-noise-tapping-striking` |  | 叩く音・押す音が下の階に響くのはなぜ？ヘッドホンでも消えない振動の止め方 | 固体伝搬音, 打鍵音, 防振, 床衝撃音, 楽器, 振動対策 | `/ja/knowledge/structure-borne-noise-tapping-striking/` | false |
 | ja | knowledge | `tokyo-bouon-whitekyuon-okudake-review` |  | 東京防音レビュー｜ホワイトキューオンとOkudakeは合うか | 東京防音, ホワイトキューオン, Okudake, 吸音材, 在宅ワーク | `/ja/knowledge/tokyo-bouon-whitekyuon-okudake-review/` | false |
 | ja | knowledge | `train-earphone-sound-leak` |  | 電車でイヤホンの音漏れが心配なときは？乗る前の確かめ方と、オープンイヤー・イヤーカフの注意点 | イヤホン, 音漏れ, 電車, オープンイヤー, 騒音対策 | `/ja/knowledge/train-earphone-sound-leak/` | false |
+| ja | knowledge | `train-plane-noise-around-seat` |  | 新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方 | 耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策 | `/ja/knowledge/train-plane-noise-around-seat/` | false |
 | ja | knowledge | `vibration-isolation-technology-trend` |  | 低周波・振動対策の基礎｜防振床・浮き床構造の仕組みと選び方 | 低周波, 防振, 浮き床, 振動対策, 施工技術, 防振床 | `/ja/knowledge/vibration-isolation-technology-trend/` | false |
 | ja | knowledge | `vibration-reduction-science` |  | 階下から足音の苦情が来たら？ジョイントマットで防げない理由と正しい対策 | 重量床衝撃音, L等級, 防振構造, 遮音シート | `/ja/knowledge/vibration-reduction-science/` | false |
 | ja | local | `chiba-soundproof-rental-guide` |  | 【2026最新】千葉の防音賃貸ガイド｜船橋・松戸・市川の最新相場と穴場エリア | 防音賃貸, 千葉, 船橋, 松戸, 家賃相場 | `/ja/local/chiba-soundproof-rental-guide/` | false |

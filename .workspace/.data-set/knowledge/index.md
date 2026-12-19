@@ -1,6 +1,6 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-18）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-19）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
@@ -8,7 +8,7 @@
 |---|---:|---:|
 | data | 27 | 13 |
 | methods | 21 | 16 |
-| places | 10 | 10 |
+| places | 11 | 11 |
 | products | 34 | 28 |
 | reviews | 9 | 9 |
 | rules | 15 | 15 |
@@ -97,6 +97,7 @@
 | bl-places-soundproof-rental-brands-insulation | `places/soundproof-rental-brands-insulation.md` | 防音賃貸ブランド（ラシクラス・音楽マンション）の遮音性能の示し方 | ラシクラス 遮音, ラシクラス 80dB, ラシクラス うるさい, 音楽マンション 越野建設, 防音賃貸 ブランド 比較 遮音 | 事実の表（3行） | 2026-12-15 |
 | bl-places-soundproof-room-loan-terms | `places/soundproof-room-loan-terms.md` | 防音室のローン・分割払い（販売店のショッピングクレジット・残価設定型・カード分割・工事の提携ローン）の公開条件 | 防音室 ローン, 防音室 分割払い, 防音室 分割, 島村楽器 防音室 ローン, 島村楽器 無金利, ヤマハ 防音室 ローン, ヤマハ 防音室 分割払い, カワイ 防音室 分割払い, 防音室 リフォーム ローン, 残価設定型クレジット 防音室 | 事実の表（6行） | 2026-12-15 |
 | bl-places-train-earphone-sound-leak | `places/train-earphone-sound-leak.md` | 電車でのイヤホンの音漏れ（迷惑行為の調査・オープンイヤーの漏れ方・iPhone の音量の上限） | 電車 イヤホン 音漏れ, 音漏れ 心配, オープンイヤー 音漏れ, イヤーカフ 音漏れ, 骨伝導 音漏れ, ヘッドホン 音漏れ 迷惑, 大きな音量を低減, ヘッドフォン通知 | 事実の表（7行） | 2026-12-18 |
+| bl-places-train-plane-surrounding-noise | `places/train-plane-surrounding-noise.md` | 新幹線・電車・飛行機で周りの音が気になるとき（S Work車両・機内のワイヤレスイヤホン・ノイズキャンセリングの効く音・機内の音の大きさ） | 新幹線 うるさい, 新幹線 うるさい時, 飛行機 うるさい席, 新幹線 耳栓, 飛行機 耳栓 効果, S Work車両, 新幹線 通話, 機内 ワイヤレスイヤホン, ノイズキャンセリング 人の声, 機内 騒音 dB | 事実の表（8行） | 2026-12-20 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
 
 ## products
