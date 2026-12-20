@@ -1,6 +1,6 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-19）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-20）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
@@ -8,7 +8,7 @@
 |---|---:|---:|
 | data | 27 | 13 |
 | methods | 21 | 16 |
-| places | 11 | 11 |
+| places | 12 | 12 |
 | products | 34 | 28 |
 | reviews | 9 | 9 |
 | rules | 15 | 15 |
@@ -91,6 +91,7 @@
 | bl-places-custom-home-soundproof-case-daikyo | `places/custom-home-soundproof-case-daikyo.md` | 注文住宅の防音室事例｜大共ホーム「好きが滲む、防音室のある大屋根の家」（2026-11-27 確認） | 大共ホーム, 防音室のある家, 注文住宅 防音室 事例, 紫波町 | 事実の表（6行） | 2026-12-15 |
 | bl-places-hospital-ward-noise | `places/hospital-ward-noise.md` | 病室の夜の音と眠り（大部屋と個室の比較・いびきの対処・差額ベッド代） | 入院 いびき, 大部屋 眠れない, 病室 騒音, 差額ベッド, 入院 耳栓 | 事実の表（6行） | 2026-12-16 |
 | bl-places-musision-insulation | `places/musision-insulation.md` | ミュージション（リブラン）の遮音性能の公式の説明と、内覧の試奏 | ミュージション 遮音, ミュージション D-85, ミュージション うるさい, MUSISION 防音性能, 永田音響設計, 浮き床 | 事実の表（8行） | 2026-12-15 |
+| bl-places-net-cafe-noise | `places/net-cafe-noise.md` | ネットカフェの音（快活CLUB の席と部屋の種類・鍵付個室は完全防音ではない・席の移動） | ネットカフェ うるさい, ネットカフェ 隣 うるさい, ネットカフェ いびき, ネットカフェ いびき うるさい, ネットカフェ 個室 いびき, ネカフェ 隣 うるさい, 快活クラブ うるさい, 快活クラブ 鍵付き個室 うるさい, 快活クラブ 防音個室 うるさい, ネットカフェ 耳栓 | 事実の表（4行） | 2026-12-20 |
 | bl-places-office-sound-leakage | `places/office-sound-leakage.md` | オフィスと会議室の音（漏れる場所の調査例・工事の費用の目安・話し声の調査・事務所衛生基準規則） | 会議室 音漏れ, オフィス 話し声, 欄間, 天井裏, サウンドマスキング, スピーチプライバシー | 事実の表（9行） | 2026-12-16 |
 | bl-places-regional-city-music-spots-2026-12 | `places/regional-city-music-spots-2026-12.md` | 地方都市の音楽大学・練習場所・音楽イベント（広島・倉敷・札幌・金沢・新潟、2026-12-14 確認） | エリザベト音楽大学, くらしき作陽大学 音楽学部, 札幌大谷大学 音楽学科, 金沢市民芸術村 ミュージック工房, 島村楽器 かほく 練習室, 新潟ジャズストリート, 金沢 楽器 練習 24時間 | 事実の表（8行） | 2026-12-14 |
 | bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |

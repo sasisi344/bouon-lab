@@ -123,6 +123,7 @@
 | ja | knowledge | `mansion-instrument-practice-time-rules` |  | マンションで楽器は何時まで？管理規約と演奏時間の確かめ方 | 騒音トラブル, 受忍限度, 管理規約, マナー, 楽器別対策 | `/ja/knowledge/mansion-instrument-practice-time-rules/` | false |
 | ja | knowledge | `mental-health-benefits-of-silence` |  | 静寂の力：なぜ防音室はメンタルケアに役立つのか | メンタルヘルス, 集中力, 心理的安全性, 静寂, 脳科学 | `/ja/knowledge/mental-health-benefits-of-silence/` | false |
 | ja | knowledge | `neighborhood-noise-seasonal-pattern-statistics` |  | 騒音の苦情件数の推移｜令和6年度は19,886件で横ばい、最多は建設作業 | 騒音トラブル, 季節パターン, 相談件数, 統計 | `/ja/knowledge/neighborhood-noise-seasonal-pattern-statistics/` | false |
+| ja | knowledge | `net-cafe-noise-snoring` |  | ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方 | 耳栓, いびき, ネットカフェ, 睡眠, 騒音対策 | `/ja/knowledge/net-cafe-noise-snoring/` | false |
 | ja | knowledge | `noise-complaint-legal-precedent-manual` |  | 騒音の苦情を言われたら？最初にすることと受忍限度の考え方 | 騒音トラブル, 受忍限度, 苦情, 管理会社 | `/ja/knowledge/noise-complaint-legal-precedent-manual/` | false |
 | ja | knowledge | `noise-regulation-update-2025` |  | 騒音規制法とは？対象は工場・建設作業で、生活音は対象外｜基準と相談先 | 騒音トラブル, 受忍限度, 法的エビデンス | `/ja/knowledge/noise-regulation-update-2025/` | false |
 | ja | knowledge | `office-coworker-voices-noise` |  | オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方 | オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策 | `/ja/knowledge/office-coworker-voices-noise/` | false |

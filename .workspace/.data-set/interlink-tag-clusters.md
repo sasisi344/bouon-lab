@@ -115,12 +115,13 @@
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
   - [冷蔵庫の振動音を減らすには？静音モデル選びと防振マット、囲うときの放熱の条件](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
-### ja / knowledge（31件）
+### ja / knowledge（32件）
 
   - [D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由](/ja/knowledge/d-value-vs-rw-value-confusion/) `D値, Rw値, 遮音等級, 技術解説, 海外製品`
   - [アース線でノイズは減る？グランドループのハムノイズの見分け方](/ja/knowledge/ground-loop-noise-basics/) `アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況`
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
   - [グラスウールの遮音性能は？厚さ・密度別の吸音率と壁の試験値](/ja/knowledge/glass-wool-sound-insulation/) `グラスウール, 防音材, 吸音材, 遮音性能, TLD値`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
   - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
   - [マンションで楽器は何時まで？管理規約と演奏時間の確かめ方](/ja/knowledge/mansion-instrument-practice-time-rules/) `騒音トラブル, 受忍限度, 管理規約, マナー, 楽器別対策`
   - [暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ](/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/) `暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル`
@@ -555,12 +556,13 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / 騒音対策（25件）
+### ja / 騒音対策（26件）
 
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
   - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
   - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
   - [ペットの騒音は防音だけでは解決しない｜鳴き声・足音の種類別対策と集合住宅での限界](/ja/soundproof-rental/pet-noise-soundproof-measures/) `ペット, 騒音対策, 騒音トラブル, 集合住宅, マンション`
   - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
   - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
@@ -796,6 +798,19 @@
   - [電子ドラムの振動対策｜ふにゃふにゃシステムの効果と限界、キックの止め方](/ja/diy/electronic-drum-vibration-fuwafuwa-system/) `電子ドラム, 打楽器, 振動対策, 床衝撃音, 防振`
   - [電子ピアノの打鍵音は下の階に響く？ヘッドホンでも残るペダルと鍵盤の振動](/ja/diy/electronic-piano-key-noise-vibration/) `電子ピアノ, 打鍵音, 防振, 床衝撃音, マンション, DIY防音`
 
+### ja / 睡眠（10件）
+
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
+  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
+  - [音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道](/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/) `防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [上の階の足音がドスドスうるさい｜なぜ響くのか、自分でできる対策と管理会社への伝え方](/ja/soundproof-rental/upstairs-footsteps-noise/) `足音, 床衝撃音, 騒音トラブル, 管理会社, 睡眠`
+  - [寝室で仕事をすると眠れない？デスクの向きとパーティションで境界を作る・Web会議の背景](/ja/soundproof-rental/remote-work-bedroom-soundproof/) `テレワーク, 在宅ワーク, 寝室, Web会議, パーティション, 背景, 睡眠`
+  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
+  - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
+  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
+
 ### ja / 防音ドア（10件）
 
   - [カラオケボックス並みの防音は自宅で作れる？性能の目安と住宅構造別対策](/ja/diy/karaoke-box-soundproof-performance-guide/) `カラオケ, 防音室, 住宅構造, 防音ドア, DIY防音`
@@ -843,18 +858,6 @@
   - [防音カーテンは意味ない？効果がない原因と買う前の確かめ方](/ja/diy/soundproof-curtain-not-working/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音室のドアは開き戸と引き戸のどちら？締付け式・ドアノブまわりの音漏れ](/ja/soundproof-room/door-type-swing-or-sliding/) `防音室, 防音ドア, 引き戸, 開き戸, 隙間対策`
   - [防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方](/ja/soundproof-room/door-window-weak-points/) `防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策`
-  - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
-
-### ja / 睡眠（9件）
-
-  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
-  - [音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道](/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/) `防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [上の階の足音がドスドスうるさい｜なぜ響くのか、自分でできる対策と管理会社への伝え方](/ja/soundproof-rental/upstairs-footsteps-noise/) `足音, 床衝撃音, 騒音トラブル, 管理会社, 睡眠`
-  - [寝室で仕事をすると眠れない？デスクの向きとパーティションで境界を作る・Web会議の背景](/ja/soundproof-rental/remote-work-bedroom-soundproof/) `テレワーク, 在宅ワーク, 寝室, Web会議, パーティション, 背景, 睡眠`
-  - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
-  - [防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果](/ja/soundproof-room/sleep-quality-soundproof-room/) `睡眠, 健康, 疲労回復, 防音室, バイオハック`
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
 
 ### ja / 騒音苦情（9件）
@@ -1094,6 +1097,15 @@
   - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
 
+### ja / 耳栓（6件）
+
+  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
+  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
+
 ### ja / 質量則（6件）
 
   - [100均にあるもので簡易的な防音ブースは作れる？止まる音・止まらない音](/ja/diy/simple-soundproof-booth-100-yen-items/) `防音ブース, DIY防音, 100均, 質量則, 吸音と遮音, プラダン`
@@ -1211,14 +1223,6 @@
   - [サックスは賃貸で練習できる？アパートの現実解と防音室選び](/ja/soundproof-rental/saxophone-apartment-practice-guide/) `サックス, 防音賃貸, 管楽器, 楽器可物件, 防音室`
   - [フルートの防音室は何畳？右側の余白で選ぶ0.8畳と1.2畳](/ja/soundproof-room/flute-soundproof-room-width/) `フルート, 防音室, 管楽器`
   - [防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ](/ja/soundproof-room/wind-string-instrument-booth-selection/) `防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU`
-
-### ja / 耳栓（5件）
-
-  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
-  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
 
 ### ja / 寝室（5件）
 
@@ -1368,6 +1372,12 @@
   - [【A4一枚】防音リノベ ROI収益シミュレーション \| オーナー向け5年回収モデル完全解説](/ja/money/owner-renovation-roi-simulation-tool/) `ROI, 防音リノベ, 不動産投資, 賃料プレミアム`
   - [100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果](/ja/soundproof-room/million-yen-soundproof-room-professional/) `防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI`
   - [防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース](/ja/diy/closet-diy-soundproof-room/) `防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI`
+
+### ja / いびき（3件）
+
+  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
 
 ### ja / イヤホン（3件）
 
@@ -1645,11 +1655,6 @@
 
   - [アコギの防音室は1畳で足りる？ネックと右肘の余白で選ぶ](/ja/soundproof-room/acoustic-guitar-soundproof-room-size/) `アコースティックギター, 防音室, 楽器練習`
   - [ギターは賃貸で弾ける？ヘッドホンアンプでも消えない音への対処法](/ja/soundproof-rental/guitar-apartment-practice-guide/) `ギター, エレキギター, アコースティックギター, 防音賃貸, ヘッドホンアンプ`
-
-### ja / いびき（2件）
-
-  - [VRChat 寝落ちでいびきを流さない方法｜V睡のマイク自動ミュートと寝る前の確認](/ja/creator/vrchat-sleep-mic-mute/) `VRChat, V睡, 寝落ち, いびき, マイク, ミュート`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
 
 ### ja / エンドピン（2件）
 

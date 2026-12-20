@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-139 | 2026-12-20 | 新規 | 読者の状況, ネットカフェ, いびき, 耳栓, 鍵付き個室 | `knowledge/net-cafe-noise-snoring` | 聞こえる側の入口記事を公開（hq:H-95）。耳栓の記事から1本リンク。カバーは Codex | knowledge `places/net-cafe-noise` | [2026-12-20-T-139-net-cafe-noise.md](2026-12-20-T-139-net-cafe-noise.md) |
 | T-140 | 2026-12-20 | 新規 | 読者の状況, 新幹線, 飛行機, 耳栓, ノイズキャンセリング | `knowledge/train-plane-noise-around-seat` | 聞こえる側の移動中の入口記事を公開（hq:H-95）。T-138 と相互リンク。カバーは Codex | knowledge `places/train-plane-surrounding-noise` | [2026-12-20-T-140-train-plane-noise.md](2026-12-20-T-140-train-plane-noise.md) |
 | T-138 | 2026-12-18 | 新規 | 読者の状況, イヤホン, 音漏れ, 電車, オープンイヤー | `knowledge/train-earphone-sound-leak` | 音を出す側の入口記事を公開（hq:H-95）。カバーは API（Codex の上限） | knowledge `places/train-earphone-sound-leak` | [2026-12-18-T-138-train-earphone.md](2026-12-18-T-138-train-earphone.md) |
 | T-132 | 2026-12-17 | 新規 | 旅館, 空き部屋, 時間貸し, 配信, eスポーツ | `business/ryokan-room-streaming-esports-rental` | 新規1本を公開、時間貸しの記事からリンク。需要は未確認のまま（ユーザー指示） | KW K-72、knowledge `bl-data-ryokan-esports-cases` | [記録](2026-12-17-T-132-ryokan-room-rental.md) |
