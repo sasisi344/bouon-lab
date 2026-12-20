@@ -8,7 +8,7 @@
 |---|---:|---:|
 | data | 27 | 13 |
 | methods | 21 | 16 |
-| places | 12 | 12 |
+| places | 13 | 13 |
 | products | 34 | 28 |
 | reviews | 9 | 9 |
 | rules | 15 | 15 |
@@ -88,6 +88,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
+| bl-places-cafe-library-noise | `places/cafe-library-noise.md` | カフェ・図書館の音（公立図書館の静かなエリアと通話の場所・音のゾーニングの試行） | カフェ うるさい, カフェ 隣 うるさい, カフェ 隣の席 うるさい, 図書館 うるさい, 図書館 うるさい人 対処法, 図書館 話し声 うるさい, 図書館 静かなエリア, 図書館 通話, 図書館 キーボード 音, 音のゾーニング, 会話可能エリア | 事実の表（5行） | 2026-12-20 |
 | bl-places-custom-home-soundproof-case-daikyo | `places/custom-home-soundproof-case-daikyo.md` | 注文住宅の防音室事例｜大共ホーム「好きが滲む、防音室のある大屋根の家」（2026-11-27 確認） | 大共ホーム, 防音室のある家, 注文住宅 防音室 事例, 紫波町 | 事実の表（6行） | 2026-12-15 |
 | bl-places-hospital-ward-noise | `places/hospital-ward-noise.md` | 病室の夜の音と眠り（大部屋と個室の比較・いびきの対処・差額ベッド代） | 入院 いびき, 大部屋 眠れない, 病室 騒音, 差額ベッド, 入院 耳栓 | 事実の表（6行） | 2026-12-16 |
 | bl-places-musision-insulation | `places/musision-insulation.md` | ミュージション（リブラン）の遮音性能の公式の説明と、内覧の試奏 | ミュージション 遮音, ミュージション D-85, ミュージション うるさい, MUSISION 防音性能, 永田音響設計, 浮き床 | 事実の表（8行） | 2026-12-15 |

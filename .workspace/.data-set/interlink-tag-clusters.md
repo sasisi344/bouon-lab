@@ -115,11 +115,12 @@
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
   - [冷蔵庫の振動音を減らすには？静音モデル選びと防振マット、囲うときの放熱の条件](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
-### ja / knowledge（32件）
+### ja / knowledge（33件）
 
   - [D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由](/ja/knowledge/d-value-vs-rw-value-confusion/) `D値, Rw値, 遮音等級, 技術解説, 海外製品`
   - [アース線でノイズは減る？グランドループのハムノイズの見分け方](/ja/knowledge/ground-loop-noise-basics/) `アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況`
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
   - [グラスウールの遮音性能は？厚さ・密度別の吸音率と壁の試験値](/ja/knowledge/glass-wool-sound-insulation/) `グラスウール, 防音材, 吸音材, 遮音性能, TLD値`
   - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
   - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
@@ -556,9 +557,10 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / 騒音対策（26件）
+### ja / 騒音対策（27件）
 
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
   - [ゲーム配信者が防音より先にやるべき騒音対策｜マイク音質改善が最優先](/ja/creator/streamer-noise-quick-fix/) `配信・実況, ゲーム実況, 騒音対策, 賃貸防音, DIY防音, マイク設定`
   - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
@@ -977,6 +979,16 @@
   - [賃貸に防音室を置くと退去時いくらかかる？撤去費用・原状回復・売却の考え方（アビテックス・ナサール）](/ja/soundproof-rental/rental-proofroom-contractcheck/) `防音賃貸, 原状回復, 中古売却, アビテックス, ナサール`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
 
+### ja / 耳栓（7件）
+
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
+  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
+  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
+
 ### ja / 受忍限度（7件）
 
   - [マンションで楽器は何時まで？管理規約と演奏時間の確かめ方](/ja/knowledge/mansion-instrument-practice-time-rules/) `騒音トラブル, 受忍限度, 管理規約, マナー, 楽器別対策`
@@ -1096,15 +1108,6 @@
   - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
-
-### ja / 耳栓（6件）
-
-  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
-  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
-  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
 
 ### ja / 質量則（6件）
 
@@ -1291,6 +1294,13 @@
   - [中古防音室は予算10万円で何が買える？セフィーネより『だんぼっち・OTODASU』を探すべき理由](/ja/money/used-soundproof-room-buying-guide/) `中古防音室, 費用, 予算10万円, だんぼっち, OTODASU, ヤマハ`
   - [防音室の格安モデルは夏に暑い？だんぼっち・OTODASUの排熱と中古の注意点](/ja/soundproof-room/budget-soundproof-booth-comparison/) `防音室, 排熱対策, だんぼっち, OTODASU, 中古防音室`
 
+### ja / ノイズキャンセリング（4件）
+
+  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+
 ### ja / ホームシアター（4件）
 
   - [地下室は防音室に向く？防音に有利な理由と、浸水・換気・費用の確かめ方](/ja/soundproof-room/basement-soundproof-room-home-theater/) `防音室, 地下室, ホームシアター, 浸水, 防音工事, 注文住宅`
@@ -1408,12 +1418,6 @@
   - [ニトリの防音カーテンの効果は？遮音カーテン3商品の表示の見方と選び方](/ja/diy/nitori-soundproof-curtain/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説](/ja/soundproof-room/nitori-soundproof-acoustic-guide/) `ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋`
   - [防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方](/ja/diy/soundproof-curtain-store/) `防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策`
-
-### ja / ノイズキャンセリング（3件）
-
-  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
 
 ### ja / パーティション（3件）
 
