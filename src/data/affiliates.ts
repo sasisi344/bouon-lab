@@ -162,7 +162,7 @@ export const affiliates: Record<string, AffiliateItem> = {
     slug: 'danbocchi-standard',
     name: 'だんぼっち スタンダード',
     description: '幅80cmのスタンダードモデル。配信者・歌い手に愛される定番の防音室。',
-    price: '¥96,100〜',
+    price: '公式 83,500円（送料別）',
     image: 'images/I/517ZrzwPZIL._AC_SL1080_.jpg',
     badge: 'STANDARD',
     asin: 'B0CYCDKBY4',
