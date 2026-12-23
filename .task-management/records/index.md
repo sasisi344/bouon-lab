@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-106（1本目） | 2026-12-23 | 新規 | 換気口, サイレンサー, 賃貸, トレンドKW | `diy/vent-soundproofing`（K-16） | 換気口の防音の記事を公開。残りは K-31・K-44 | .workspace/projects/kw-commit/ledger.md | [2026-12-23-T-106-vent-soundproofing.md](2026-12-23-T-106-vent-soundproofing.md) |
 | T-141 | 2026-12-20 | 新規 | 読者の状況, カフェ, 図書館, 話し声, 言われた側 | `knowledge/cafe-library-noise` | 店内・公共施設の入口記事を公開（hq:H-95）。T-135〜T-141 完了。カバーは Codex | knowledge `places/cafe-library-noise` | [2026-12-20-T-141-cafe-library-noise.md](2026-12-20-T-141-cafe-library-noise.md) |
 | T-139 | 2026-12-20 | 新規 | 読者の状況, ネットカフェ, いびき, 耳栓, 鍵付き個室 | `knowledge/net-cafe-noise-snoring` | 聞こえる側の入口記事を公開（hq:H-95）。耳栓の記事から1本リンク。カバーは Codex | knowledge `places/net-cafe-noise` | [2026-12-20-T-139-net-cafe-noise.md](2026-12-20-T-139-net-cafe-noise.md) |
 | T-140 | 2026-12-20 | 新規 | 読者の状況, 新幹線, 飛行機, 耳栓, ノイズキャンセリング | `knowledge/train-plane-noise-around-seat` | 聞こえる側の移動中の入口記事を公開（hq:H-95）。T-138 と相互リンク。カバーは Codex | knowledge `places/train-plane-surrounding-noise` | [2026-12-20-T-140-train-plane-noise.md](2026-12-20-T-140-train-plane-noise.md) |

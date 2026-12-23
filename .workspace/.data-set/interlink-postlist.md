@@ -103,6 +103,7 @@
 | ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
 | ja | diy | `treadmill-apartment-soundproofing-layering` |  | マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方 | ランニングマシーン, マンション, 振動対策, 苦情回避 | `/ja/diy/treadmill-apartment-soundproofing-layering/` | false |
+| ja | diy | `vent-soundproofing` |  | 換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方 | 換気口, DIY防音, 換気, 賃貸, 騒音対策 | `/ja/diy/vent-soundproofing/` | false |
 | ja | diy | `what-is-soundproof-curtain` |  | 防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/what-is-soundproof-curtain/` | false |
 | ja | diy | `window-soundproof-diy-inner-window` |  | 防音のために内窓をDIYできる？ポリカ板の選び方と取り付け手順 | 窓の防音, 内窓, DIY防音, ポリカーボネート, 賃貸 | `/ja/diy/window-soundproof-diy-inner-window/` | false |
 | ja | diy | `window-soundproof-gap-tape` |  | 窓の防音に隙間テープは効く？貼る場所と厚みの選び方 | 窓の防音, 隙間テープ, DIY防音, 賃貸 | `/ja/diy/window-soundproof-gap-tape/` | false |

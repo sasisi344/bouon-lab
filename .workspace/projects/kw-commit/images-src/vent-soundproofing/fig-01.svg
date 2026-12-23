@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-label="換気口の断面図">
+  <defs>
+    <pattern id="wall-hatch" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#2e241b"/>
+      <path d="M-4 4 4-4M0 16 16 0M12 20 20 12" stroke="#4a3b2a" stroke-width="2"/>
+    </pattern>
+    <pattern id="foam" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#736452"/>
+      <circle cx="3" cy="3" r="1.4" fill="#c9bda6"/>
+      <circle cx="9" cy="9" r="1.4" fill="#4a3b2a"/>
+    </pattern>
+    <pattern id="filter" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#4a3b2a"/>
+      <path d="M0 0H8M0 0V8" stroke="#c9bda6" stroke-width="1.5"/>
+    </pattern>
+    <marker id="flow-tip" markerWidth="20" markerHeight="20" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 1 18 10 0 19Z" fill="#e8d070"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="620" fill="#17120e"/>
+  <rect x="28" y="27" width="1024" height="566" rx="24" fill="#241c15" stroke="#4a3b2a" stroke-width="2"/>
+
+  <g font-family="'BIZ UDPGothic','Noto Sans JP','Yu Gothic','Meiryo',sans-serif" text-anchor="middle" fill="#f4ecdc">
+    <g font-size="32" font-weight="700">
+      <text x="182" y="96">屋外</text>
+      <text x="540" y="96">壁</text>
+      <text x="898" y="96">室内</text>
+    </g>
+
+    <!-- 壁を上下に分け、間に水平のパイプを通す -->
+    <path d="M320 114H760V224H320ZM320 346H760V444H320Z" fill="url(#wall-hatch)" stroke="#4a3b2a" stroke-width="3"/>
+    <rect x="296" y="218" width="488" height="134" rx="4" fill="#c9bda6"/>
+    <rect x="296" y="230" width="488" height="110" fill="#17120e"/>
+
+    <!-- 防音フードの断面。下端の開口からパイプへつながる -->
+    <path d="M312 188H246Q183 188 183 256V368H202V259Q202 207 248 207H295V230H312Z" fill="#c9bda6"/>
+    <path d="M298 342H265V368H247V336Q247 324 261 324H298Z" fill="#c9bda6"/>
+
+    <!-- 円筒形サイレンサーの上断面と下断面 -->
+    <g fill="url(#foam)" stroke="#c9bda6" stroke-width="2">
+      <rect x="386" y="231" width="127" height="35" rx="4"/>
+      <rect x="386" y="304" width="127" height="35" rx="4"/>
+      <rect x="559" y="231" width="127" height="35" rx="4"/>
+      <rect x="559" y="304" width="127" height="35" rx="4"/>
+    </g>
+
+    <!-- 室内側のフィルターと上下が開いたカバーの断面 -->
+    <rect x="774" y="230" width="20" height="110" fill="url(#filter)" stroke="#c9bda6" stroke-width="2"/>
+    <path d="M770 211H819Q846 211 855 236L867 264 849 271 837 243Q831 231 815 231H770Z
+             M770 359H819Q846 359 855 334L867 306 849 299 837 327Q831 339 815 339H770Z" fill="#c9bda6"/>
+
+    <path d="M224 402V323Q224 285 266 285H952" fill="none" stroke="#e8d070" stroke-width="5" stroke-linecap="round" marker-end="url(#flow-tip)"/>
+    <text x="625" y="180" font-size="28" font-weight="700" fill="#e8d070">音と空気の通り道</text>
+
+    <!-- 部品ラベルの引き出し線 -->
+    <g fill="none" stroke="#c9bda6" stroke-width="2">
+      <path d="M183 358L157 390V476"/>
+      <path d="M449 341V380H536M622 341V380H536V476"/>
+      <path d="M827 350L905 403V476"/>
+    </g>
+    <g fill="#c9bda6">
+      <circle cx="183" cy="358" r="4"/>
+      <circle cx="449" cy="341" r="4"/>
+      <circle cx="622" cy="341" r="4"/>
+      <circle cx="827" cy="350" r="4"/>
+    </g>
+
+    <g font-size="29" font-weight="700">
+      <text x="157" y="517">防音フード<tspan x="157" y="552" font-size="27" font-weight="400" fill="#c9bda6">（屋外側）</tspan></text>
+      <text x="536" y="517">サイレンサー<tspan x="536" y="552" font-size="27" font-weight="400" fill="#c9bda6">（パイプの中）</tspan></text>
+      <text x="905" y="517">カバー・フィルター<tspan x="905" y="552" font-size="27" font-weight="400" fill="#c9bda6">（室内側）</tspan></text>
+    </g>
+  </g>
+</svg>

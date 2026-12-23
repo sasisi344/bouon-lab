@@ -66,7 +66,7 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / diy（46件）
+### ja / diy（47件）
 
   - [100均にあるもので簡易的な防音ブースは作れる？止まる音・止まらない音](/ja/diy/simple-soundproof-booth-100-yen-items/) `防音ブース, DIY防音, 100均, 質量則, 吸音と遮音, プラダン`
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
@@ -83,6 +83,7 @@
   - [引き戸の防音はどこから？賃貸で隙間テープを貼る前の確認](/ja/diy/sliding-door-soundproofing/) `引き戸, DIY防音, 隙間テープ, 防音賃貸`
   - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
   - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
   - [吸音しすぎた部屋の直し方｜音響拡散体は6畳に要る？本棚で代わりになるか](/ja/diy/room-acoustic-diffuser-over-absorption/) `音響拡散体, ルームチューニング, ルームアコースティック, 吸音材, DIY防音`
   - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
   - [吸音材はどこに貼る？モニター裏・スピーカー裏など5つの正解ポイント](/ja/diy/gamer-acoustic-placement/) `吸音材, ルームアコースティック, 配信・実況, DIY防音`
@@ -468,7 +469,7 @@
   - [木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策](/ja/diy/wooden-apartment-soundproof-guide/) `木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置`
   - [旅館の空き部屋を配信・eスポーツ練習に貸すには？昼の1室から試す手順](/ja/business/ryokan-room-streaming-esports-rental/) `防音室, 防音賃貸, 費用`
 
-### ja / DIY防音（47件）
+### ja / DIY防音（48件）
 
   - [100均にあるもので簡易的な防音ブースは作れる？止まる音・止まらない音](/ja/diy/simple-soundproof-booth-100-yen-items/) `防音ブース, DIY防音, 100均, 質量則, 吸音と遮音, プラダン`
   - [3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと](/ja/diy/three-tatami-booth-100k/) `防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材`
@@ -485,6 +486,7 @@
   - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
   - [歌ってみたの録音をきれいにするには？自宅の防音・吸音とマイク設定](/ja/creator/singer-instrumentalist-stream-soundproof/) `配信・実況, 楽器演奏, 吸音パネル, 防音対策, DIY防音`
   - [開き戸の防音は隙間テープでできる？戸当たりとドア下の確認](/ja/diy/hinged-door-soundproofing/) `開き戸, DIY防音, 隙間テープ, 防音賃貸`
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
   - [吸音しすぎた部屋の直し方｜音響拡散体は6畳に要る？本棚で代わりになるか](/ja/diy/room-acoustic-diffuser-over-absorption/) `音響拡散体, ルームチューニング, ルームアコースティック, 吸音材, DIY防音`
   - [吸音材おすすめの選び方｜6畳に何枚？素材別の吸音率と予算の目安](/ja/diy/sound-absorbing-material-recommend/) `吸音材, ルームアコースティック, 配信・実況, DIY防音, 防音賃貸`
   - [吸音材と遮音材の違いは？防音材との関係と、音漏れ・響きで選ぶ順番](/ja/knowledge/absorption-vs-soundproofing-materials/) `吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い`
@@ -557,7 +559,7 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / 騒音対策（27件）
+### ja / 騒音対策（28件）
 
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
   - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
@@ -568,6 +570,7 @@
   - [ペットの騒音は防音だけでは解決しない｜鳴き声・足音の種類別対策と集合住宅での限界](/ja/soundproof-rental/pet-noise-soundproof-measures/) `ペット, 騒音対策, 騒音トラブル, 集合住宅, マンション`
   - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
   - [屋外用防音カーテンは家庭でも使える？工事用防音シートの効果と間仕切りへの使い方](/ja/diy/outdoor-soundproof-curtain-market-guide/) `屋外用防音カーテン, 防音シート, 間仕切り, DIY防音, 騒音対策, ガレージ`
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
   - [吸音材と遮音材の違いは？防音材との関係と、音漏れ・響きで選ぶ順番](/ja/knowledge/absorption-vs-soundproofing-materials/) `吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い`
   - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
   - [室外機の騒音対策｜自分の室外機・隣の室外機がうるさいときにできること](/ja/knowledge/outdoor-ac-unit-noise/) `騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音`
@@ -759,10 +762,11 @@
   - [窓の防音シートは効果がある？ガラス・窓枠・レールで選ぶ使い方](/ja/diy/window-soundproof-sheet/) `窓の防音, 防音シート, 遮音シート, 賃貸, DIY防音`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
 
-### ja / 賃貸（11件）
+### ja / 賃貸（12件）
 
   - [VR 何畳あれば遊べる？プレイエリアの広さと壁にぶつけない置き方](/ja/creator/vr-play-area-size/) `VR, プレイエリア, 広さ, 防音室, 賃貸`
   - [VRの足音対策｜ジャンプの振動を下の階に響かせない床の重ね方](/ja/creator/vr-game-footstep-soundproof/) `VR, 足音対策, 床衝撃音, 防振, VRフィットネス, ビートセイバー, 賃貸`
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
   - [寝室の騒音で眠れない｜足音・話し声・外の音、音の種類で変わる対策の選び方](/ja/soundproof-rental/bedroom-noise-type-solution-guide/) `睡眠, 騒音対策, 賃貸, 足音, 生活音, 寝室`
   - [窓の防音シートは効果がある？ガラス・窓枠・レールで選ぶ使い方](/ja/diy/window-soundproof-sheet/) `窓の防音, 防音シート, 遮音シート, 賃貸, DIY防音`
   - [窓の防音に隙間テープは効く？貼る場所と厚みの選び方](/ja/diy/window-soundproof-gap-tape/) `窓の防音, 隙間テープ, DIY防音, 賃貸`
@@ -786,6 +790,19 @@
   - [防音室でホームシアターを楽しむには？重低音を夜に鳴らすDr値と費用](/ja/soundproof-room/home-theater-soundproof-room/) `防音室, ホームシアター, 重低音, 浮き床, 防音工事, 注文住宅, 地下室`
   - [防音室の費用はいくら？ユニット・既存の部屋の工事・新築の3通りで比べる](/ja/money/custom-home-soundproof-price-guide/) `注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築`
   - [防音室リフォームの費用｜6畳は約160万〜460万円、差が出る3つの条件](/ja/money/soundproof-reform-cost-by-tatami/) `防音室, リフォーム, 費用, 防音工事, 価格相場`
+
+### ja / 換気（10件）
+
+  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
+  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
+  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
+  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
+  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
+  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
+  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
+  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
+  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
 
 ### ja / 床衝撃音（10件）
 
@@ -837,18 +854,6 @@
   - [防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表](/ja/knowledge/db-reduction-familiar-sound-scale/) `デシベル, D値, 騒音, 防音室, 体感比較`
   - [防音賃貸の選び方｜全国の家賃相場とD値・ブランド比較](/ja/soundproof-rental/bouon-rental-market-guide/) `防音賃貸, 家賃相場, 防音マンション, ミュージション, D値, 楽器可物件`
   - [夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠](/ja/soundproof-room/night-practice-soundproof-guide/) `夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器`
-
-### ja / 換気（9件）
-
-  - [一戸建てのカラオケルームを新築で作るには？位置と防音の決め方](/ja/soundproof-room/new-build-karaoke-room/) `戸建て, 新築, 防音室, カラオケ, 換気`
-  - [室内の防音ドアに交換するには？開き戸・引き戸と工事の選び方](/ja/soundproof-room/interior-soundproof-door-replacement/) `防音ドア, 防音工事, 見積もり, 換気`
-  - [注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路](/ja/soundproof-room/custom-home-soundproof-room-layout/) `注文住宅, 間取り, 防音室, 新築, 戸建て, 換気`
-  - [防音マスク自作で声は抑えられる？作り方と密閉を避ける判断](/ja/diy/diy-vocal-soundproof-mask/) `防音マスク, 酸欠対策, DIY防音, 深夜配信, 換気`
-  - [防音室で耳鳴り・耳が詰まる原因｜気圧と静けさの違いと受診の目安](/ja/soundproof-room/ear-pressure-tinnitus-dizziness/) `防音室, 耳鳴り, 換気, CO2, 酸欠, 閉所, 音過敏`
-  - [防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略](/ja/soundproof-room/proofroom-aircondition-select/) `防音室, 空調設備, 換気, スポットクーラー, 騒音対策`
-  - [防音室の花粉対策｜換気を止めずに春の「花粉・黄砂」をシャットアウトする方法](/ja/soundproof-room/soundproof-room-pollen-protection/) `花粉対策, 換気, ロスナイ, 春, 空気清浄機, メンテナンス`
-  - [防音室の匂いを残さない使い方｜換気・飲食・内装の手入れ手順](/ja/creator/soundproof-booth-food-odor-management/) `防音ブース, 消臭対策, 換気, 配信環境, 吸音材メンテナンス`
-  - [防音室は酸欠になる？CO2の上がり方と、寝るとき・自作のときの換気の注意](/ja/soundproof-room/soundproof-room-oxygen-co2/) `防音室, 酸欠, CO2, 換気, 自作防音室, CO2モニター`
 
 ### ja / 隙間対策（9件）
 
@@ -1809,6 +1814,11 @@
 
   - [シェアハウスの防音室｜防音室付き・楽器OKの物件はどれくらいある？](/ja/soundproof-rental/share-house-soundproof-room/) `シェアハウス, 防音室, 楽器可賃貸, 防音賃貸, 楽器OK`
   - [楽器可のシェアハウスの探し方｜絞り込みの条件と、申し込む前に聞く5つのこと](/ja/soundproof-rental/share-house-instrument-ok-search/) `シェアハウス, 楽器可賃貸, 楽器OK, 音楽室, 物件探し`
+
+### ja / 換気口（2件）
+
+  - [換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方](/ja/diy/vent-soundproofing/) `換気口, DIY防音, 換気, 賃貸, 騒音対策`
+  - [防音室の換気扇・換気口｜音漏れさせない吸気と排気、ロスナイは使える？](/ja/soundproof-room/soundproof-room-ventilation-fan/) `防音室, 換気扇, 換気口, ロスナイ, 消音ダクト, 防音フード`
 
 ### ja / 換気扇（2件）
 
