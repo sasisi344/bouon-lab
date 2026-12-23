@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1312" viewBox="0 0 1080 1312" role="img" aria-labelledby="question">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2l8 4-8 4" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="1312" fill="#17120e"/>
+  <rect x="48" y="40" width="984" height="118" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+
+  <!-- The rail connects the question to the three independent conditions. -->
+  <g fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 158V1114"/>
+    <path d="M80 256H136" marker-end="url(#arrow)"/>
+    <path d="M80 824H136" marker-end="url(#arrow)"/>
+    <path d="M80 1114H136" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#d4af37">
+    <circle cx="80" cy="256" r="6"/>
+    <circle cx="80" cy="824" r="6"/>
+  </g>
+
+  <g fill="#241c15" stroke="#4a3b2a" stroke-width="3">
+    <rect x="154" y="208" width="878" height="520" rx="28"/>
+    <rect x="154" y="776" width="878" height="242" rx="28"/>
+    <rect x="154" y="1066" width="878" height="202" rx="28"/>
+  </g>
+  <g fill="#2e241b" stroke="#4a3b2a" stroke-width="2">
+    <rect x="186" y="322" width="814" height="76" rx="16"/>
+    <rect x="186" y="544" width="814" height="152" rx="16"/>
+    <rect x="186" y="890" width="814" height="96" rx="16"/>
+    <rect x="186" y="1180" width="814" height="64" rx="16"/>
+  </g>
+
+  <g fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M593 291v23"/>
+    <path d="M593 408v23"/>
+    <path d="M593 505v31"/>
+    <path d="M593 859v23"/>
+    <path d="M593 1149v23"/>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-size="49" font-weight="700" text-anchor="middle" fill="#f4ecdc" xml:lang="ja">
+    <text id="question" x="540" y="120" font-size="66" fill="#e8d070">眠れない原因は？</text>
+
+    <text x="593" y="274">外の音で目が覚める</text>
+    <text x="593" y="378" fill="#e8d070">耳栓を試す</text>
+    <text x="593" y="486" fill="#e6a56a">合わない・痛い</text>
+    <text x="593" y="607" fill="#e8d070"><tspan>小さなホワイトノイズ</tspan><tspan x="593" y="666">＋タイマー</tspan></text>
+
+    <text x="593" y="842">足音の振動が響く</text>
+    <text x="593" y="956" font-size="46" fill="#e8d070">寝る位置を変える・管理会社に相談</text>
+
+    <text x="593" y="1132">静かで困っていない</text>
+    <text x="593" y="1229" fill="#e8d070">何も足さない</text>
+  </g>
+</svg>

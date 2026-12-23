@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-106（2本目） | 2026-12-23 | 新規 | ホワイトノイズ, 睡眠, 耳栓, 音量 | `knowledge/white-noise-sleep`（K-31） | 効果の根拠と、耳栓との順番を示す記事を公開。残りは K-44 | knowledge `methods/white-noise-sleep` | [2026-12-23-T-106-white-noise-sleep.md](2026-12-23-T-106-white-noise-sleep.md) |
 | T-74 | 2026-12-23 | 新規 | イヤーマフ, 子供, ヘッドホン, 耳栓, トレンドKW | `knowledge/soundproof-earmuffs`（K-32） | 大人・子供の選び方を1本で公開。耳栓・聴覚過敏の記事からリンク | knowledge `products/soundproof-earmuffs` | [2026-12-23-T-74-soundproof-earmuffs.md](2026-12-23-T-74-soundproof-earmuffs.md) |
 | T-106（1本目） | 2026-12-23 | 新規 | 換気口, サイレンサー, 賃貸, トレンドKW | `diy/vent-soundproofing`（K-16） | 換気口の防音の記事を公開。残りは K-31・K-44 | .workspace/projects/kw-commit/ledger.md | [2026-12-23-T-106-vent-soundproofing.md](2026-12-23-T-106-vent-soundproofing.md) |
 | T-141 | 2026-12-20 | 新規 | 読者の状況, カフェ, 図書館, 話し声, 言われた側 | `knowledge/cafe-library-noise` | 店内・公共施設の入口記事を公開（hq:H-95）。T-135〜T-141 完了。カバーは Codex | knowledge `places/cafe-library-noise` | [2026-12-20-T-141-cafe-library-noise.md](2026-12-20-T-141-cafe-library-noise.md) |

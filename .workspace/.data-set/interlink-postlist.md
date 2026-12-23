@@ -143,6 +143,7 @@
 | ja | knowledge | `train-plane-noise-around-seat` |  | 新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方 | 耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策 | `/ja/knowledge/train-plane-noise-around-seat/` | false |
 | ja | knowledge | `vibration-isolation-technology-trend` |  | 低周波・振動対策の基礎｜防振床・浮き床構造の仕組みと選び方 | 低周波, 防振, 浮き床, 振動対策, 施工技術, 防振床 | `/ja/knowledge/vibration-isolation-technology-trend/` | false |
 | ja | knowledge | `vibration-reduction-science` |  | 階下から足音の苦情が来たら？ジョイントマットで防げない理由と正しい対策 | 重量床衝撃音, L等級, 防振構造, 遮音シート | `/ja/knowledge/vibration-reduction-science/` | false |
+| ja | knowledge | `white-noise-sleep` |  | ホワイトノイズは睡眠に効果ある？音量の決め方と、耳栓を先に試したい人 | ホワイトノイズ, 睡眠, 騒音対策, 耳栓, 寝室 | `/ja/knowledge/white-noise-sleep/` | false |
 | ja | local | `chiba-soundproof-rental-guide` |  | 【2026最新】千葉の防音賃貸ガイド｜船橋・松戸・市川の最新相場と穴場エリア | 防音賃貸, 千葉, 船橋, 松戸, 家賃相場 | `/ja/local/chiba-soundproof-rental-guide/` | false |
 | ja | local | `fukuoka-soundproof-rental-guide` |  | 【2026最新】福岡の防音賃貸ガイド｜天神・博多・西新の最新相場と選び方 | 防音賃貸, 福岡, 家賃相場, マーリエ | `/ja/local/fukuoka-soundproof-rental-guide/` | false |
 | ja | local | `hamamatsu-soundproof-rental-guide` |  | 浜松市の防音物件はどう探す？楽器を弾ける賃貸の件数と確かめ方 | 防音賃貸, 浜松, 楽器の街, 家賃相場 | `/ja/local/hamamatsu-soundproof-rental-guide/` | false |
