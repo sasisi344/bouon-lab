@@ -47,6 +47,7 @@ Bing は同じ3か月で表示1,834・クリック378（768語）。比べると
 | ラッコキーワード（Bing サジェスト）23語 | `daily-post-2026-11/suggest/`・`.data-set/knowledge/serp/suggest/2026-11-14/` |
 | 配信の分類済みクエリ | `query-check/classified_*.csv` |
 | Google サジェスト（VR・音質の20語、2026-11-30 取得） | `.data-set/knowledge/serp/suggest/2026-11-30-google/` |
+| Google トレンド 急上昇（クエリ50語・トピック25件、2025-12-22〜2026-12-22、地域 Worldwide） | `daily-post-2026-11/suggest/google-trends-2026-12-22/`。人気度は相対値で最大21。伸び率で優先の目安にするだけで、量は GSC で見る（反映 2026-12-23: K-06〜K-32 に追記、K-74〜K-82 を追加） |
 | GSC・Bing の3か月 | `access-data/api/2026-11-24-h51-*` |
 
 - サジェストは需要がある証拠で、量の証拠ではない。量は GSC の表示で見る
