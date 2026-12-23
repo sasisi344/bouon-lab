@@ -116,7 +116,7 @@
   - [夜泣きの交代制で眠れない？非番の人が寝る部屋を1万円台から静かにする方法](/ja/diy/parenting-generation-quiet-corner-diy/) `子育て世代, 夜泣き, 睡眠, DIY防音, 一人の時間, 隙間対策`
   - [冷蔵庫の振動音を減らすには？静音モデル選びと防振マット、囲うときの放熱の条件](/ja/diy/diy-refrigeration-noise-reduction/) `冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇`
 
-### ja / knowledge（33件）
+### ja / knowledge（34件）
 
   - [D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由](/ja/knowledge/d-value-vs-rw-value-confusion/) `D値, Rw値, 遮音等級, 技術解説, 海外製品`
   - [アース線でノイズは減る？グランドループのハムノイズの見分け方](/ja/knowledge/ground-loop-noise-basics/) `アース, ノイズ対策, グランドループ, ハムノイズ, 接地, 配信・実況`
@@ -147,6 +147,7 @@
   - [日本のマンション管理規約とアメリカHOAの騒音ルール比較｜楽器演奏はどちらが厳しい？](/ja/knowledge/soundproof-culture-japan-vs-america/) `防音文化, 管理規約, HOA, 楽器演奏, D値`
   - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
   - [壁を厚くしたのに声だけ漏れる｜コインシデンス効果と質量則の限界](/ja/knowledge/coincidence-effect-soundproofing/) `コインシデンス効果, 質量則, 遮音理論, 技術解説`
+  - [防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも](/ja/knowledge/soundproof-earmuffs/) `イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏`
   - [防音材スペック早見表｜面密度・TL値・D値の対応を一覧で比較できる資料](/ja/knowledge/soundproof-material-spec-chart/) `防音材, 面密度, 透過損失, D値, 質量則, データ集`
   - [防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表](/ja/knowledge/db-reduction-familiar-sound-scale/) `デシベル, D値, 騒音, 防音室, 体感比較`
   - [防音室は建築基準法・消防法に違反する？居室扱いと無窓居室の確認点](/ja/knowledge/building-fire-law-soundproof-room/) `防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税`
@@ -559,7 +560,7 @@
   - [雷が近づいたら配信は中断する？屋外・自宅での判断と再開の準備](/ja/creator/streaming-nearby-lightning/) `配信・実況, 外音対策`
   - [朗読やASMRに虫の鳴き声が入るときは？夜の録音場所と時間の選び方](/ja/creator/recording-insect-noise/) `配信・実況, 外音対策`
 
-### ja / 騒音対策（28件）
+### ja / 騒音対策（29件）
 
   - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
   - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
@@ -581,6 +582,7 @@
   - [配信者に防音賃貸は必要？家賃の上乗せが見合う人と、一般賃貸＋ブースで足りる人](/ja/creator/streamer-need-soundproof-rental/) `配信・実況, 防音賃貸, 騒音対策, 防音ブース`
   - [配信中のペットの鳴き声対策｜ケージカバーとペット防音室を配信場所で選ぶ](/ja/creator/streamer-pet-noise-balance/) `配信・実況, ペット, 防音対策, 騒音対策, 吸音パネル`
   - [配信部屋の賃貸の選び方｜防音・回線・電源を内見で確かめるチェックリスト](/ja/creator/streamer-rental-selection-guide/) `配信・実況, 防音賃貸, 騒音対策, ネット回線`
+  - [防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも](/ja/knowledge/soundproof-earmuffs/) `イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏`
   - [防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い](/ja/diy/what-is-soundproof-curtain/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策`
   - [防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較](/ja/diy/soundproof-curtain-recommend/) `防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓`
   - [防音カーテンの効果はある？効く音・効かない音と効果を出す付け方](/ja/diy/soundproof-curtain-effect/) `防音カーテン, 隙間対策, 遮音性能, 騒音対策, DIY防音, 内窓`
@@ -902,6 +904,17 @@
   - [注文住宅の書斎を防音するには？Web会議の声と家族の生活音](/ja/soundproof-room/custom-home-study-soundproofing/) `注文住宅, 書斎, 在宅ワーク, 間取り, 防音`
   - [東京防音レビュー｜ホワイトキューオンとOkudakeは合うか](/ja/knowledge/tokyo-bouon-whitekyuon-okudake-review/) `東京防音, ホワイトキューオン, Okudake, 吸音材, 在宅ワーク`
 
+### ja / 耳栓（8件）
+
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
+  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
+  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
+  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
+  - [防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも](/ja/knowledge/soundproof-earmuffs/) `イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏`
+
 ### ja / 物件探し（8件）
 
   - [音大生の物件探し｜シェアハウスに防音室は置ける？楽器可賃貸・キャンパス別の探し方](/ja/soundproof-rental/music-student-property-search-guide/) `音大生, 防音シェアハウス, 楽器可賃貸, 物件探し, 防音賃貸, 音楽大学`
@@ -983,16 +996,6 @@
   - [賃貸でアビテックスは置ける？許可が必要な2つの理由と大家交渉の完全ガイド](/ja/soundproof-rental/rental-unit-soundproof-room/) `防音賃貸, 大家交渉, 設置許可, 原状回復, 防音室導入, アビテックス`
   - [賃貸に防音室を置くと退去時いくらかかる？撤去費用・原状回復・売却の考え方（アビテックス・ナサール）](/ja/soundproof-rental/rental-proofroom-contractcheck/) `防音賃貸, 原状回復, 中古売却, アビテックス, ナサール`
   - [賃貸の防音対策は壁を傷つけずにできる？原状回復を守る5つの方法【実家・親バレ対策も】](/ja/diy/renter-parent-house-soundproofing/) `防音賃貸, 原状回復, DIY防音, 遮音シート`
-
-### ja / 耳栓（7件）
-
-  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
-  - [シェアハウスの騒音がうるさい｜記録・ハウスルール・運営会社への伝え方](/ja/soundproof-rental/share-house-noise-trouble/) `シェアハウス, 騒音, 騒音トラブル, 耳栓, 管理会社`
-  - [ネットカフェで隣やいびきがうるさいときは？鍵付き個室でも聞こえる理由と、席の選び方・店員への頼み方](/ja/knowledge/net-cafe-noise-snoring/) `耳栓, いびき, ネットカフェ, 睡眠, 騒音対策`
-  - [ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる](/ja/knowledge/quiet-hotel-room/) `睡眠, 騒音対策, 耳栓`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
-  - [入院の大部屋でいびきがうるさくて眠れないとき｜今夜できることと看護師への伝え方](/ja/knowledge/hospital-ward-snoring-sleep/) `入院, いびき, 耳栓, 睡眠, 騒音対策`
 
 ### ja / 受忍限度（7件）
 
@@ -1184,6 +1187,14 @@
   - [賃貸に防音室を置くと退去時いくらかかる？撤去費用・原状回復・売却の考え方（アビテックス・ナサール）](/ja/soundproof-rental/rental-proofroom-contractcheck/) `防音賃貸, 原状回復, 中古売却, アビテックス, ナサール`
   - [配信者は防音室をどう使う？ヤマハとカワイの導入事例](/ja/creator/yamaha-kawai-soundproof-room-streamer/) `配信者, ゲーム配信, アビテックス, ナサール`
 
+### ja / ノイズキャンセリング（5件）
+
+  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
+  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
+  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
+  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
+  - [防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも](/ja/knowledge/soundproof-earmuffs/) `イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏`
+
 ### ja / ボイスチャット（5件）
 
   - [OTODASU IIとDX110の違いは？1畳の広さ・防音性能・価格と選び方](/ja/soundproof-room/otodasu-voice-chat-test/) `OTODASU, ボイスチャット, 深夜配信, 防音室`
@@ -1298,13 +1309,6 @@
   - [組み立て式防音室おすすめ比較｜用途別（楽器・ゲーム・配信）と価格帯](/ja/soundproof-room/assembly-type-comparison/) `組み立て式, 防音ブース, だんぼっち, OTODASU, GAMEBOX, VOICEBOX`
   - [中古防音室は予算10万円で何が買える？セフィーネより『だんぼっち・OTODASU』を探すべき理由](/ja/money/used-soundproof-room-buying-guide/) `中古防音室, 費用, 予算10万円, だんぼっち, OTODASU, ヤマハ`
   - [防音室の格安モデルは夏に暑い？だんぼっち・OTODASUの排熱と中古の注意点](/ja/soundproof-room/budget-soundproof-booth-comparison/) `防音室, 排熱対策, だんぼっち, OTODASU, 中古防音室`
-
-### ja / ノイズキャンセリング（4件）
-
-  - [オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方](/ja/knowledge/office-coworker-voices-noise/) `オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策`
-  - [カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも）](/ja/knowledge/cafe-library-noise/) `耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策`
-  - [耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策](/ja/soundproof-rental/earplugs-for-sleep/) `耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室`
-  - [新幹線や飛行機で周りがうるさいときは？静かな席の選び方、耳栓とノイズキャンセリングの使い分け、乗務員への伝え方](/ja/knowledge/train-plane-noise-around-seat/) `耳栓, ノイズキャンセリング, 新幹線, 飛行機, 騒音対策`
 
 ### ja / ホームシアター（4件）
 
@@ -1603,6 +1607,12 @@
   - [中古マンション・中古住宅の防音性は内見で分かる？構造・床・窓・隣戸との壁の確かめ方](/ja/soundproof-room/used-home-soundproof-check-viewing/) `中古マンション, 中古戸建て, 内見, 物件探し, 遮音, 窓の防音, 住宅購入`
   - [防音室付きの中古と、中古＋防音工事はどちらが安い？総額で比べる](/ja/soundproof-room/used-with-booth-vs-used-plus-construction-cost/) `防音室付き物件, 中古マンション, 防音リフォーム, 費用, ユニット防音室, 住宅購入`
   - [防音室付きマンションを買うには？分譲・中古の探し方と内見の確認点](/ja/soundproof-room/buy-home-with-soundproof-room/) `防音室付き物件, 分譲マンション, 中古マンション, 中古戸建て, 物件探し, 楽器演奏, 住宅購入`
+
+### ja / 聴覚過敏（3件）
+
+  - [音に敏感な人の特徴とHSPセルフチェックリスト｜聴覚過敏・ミソフォニアとの違いと対処法](/ja/knowledge/hsp-self-check-sound-sensitivity/) `HSP, セルフチェック, 音過敏, 聴覚過敏, 環境調整`
+  - [聴覚過敏・ミソフォニアで家の音がつらい人へ｜遮音・マスキング・住まい選びの環境調整ガイド](/ja/knowledge/sound-sensitivity-misophonia-environment-guide/) `聴覚過敏, ミソフォニア, HSP, 環境調整, 防音カーテン`
+  - [防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも](/ja/knowledge/soundproof-earmuffs/) `イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏`
 
 ### ja / 賃貸マンション（3件）
 
@@ -1949,11 +1959,6 @@
 
   - [中古マンション・中古住宅の防音性は内見で分かる？構造・床・窓・隣戸との壁の確かめ方](/ja/soundproof-room/used-home-soundproof-check-viewing/) `中古マンション, 中古戸建て, 内見, 物件探し, 遮音, 窓の防音, 住宅購入`
   - [防音室付きマンションを買うには？分譲・中古の探し方と内見の確認点](/ja/soundproof-room/buy-home-with-soundproof-room/) `防音室付き物件, 分譲マンション, 中古マンション, 中古戸建て, 物件探し, 楽器演奏, 住宅購入`
-
-### ja / 聴覚過敏（2件）
-
-  - [音に敏感な人の特徴とHSPセルフチェックリスト｜聴覚過敏・ミソフォニアとの違いと対処法](/ja/knowledge/hsp-self-check-sound-sensitivity/) `HSP, セルフチェック, 音過敏, 聴覚過敏, 環境調整`
-  - [聴覚過敏・ミソフォニアで家の音がつらい人へ｜遮音・マスキング・住まい選びの環境調整ガイド](/ja/knowledge/sound-sensitivity-misophonia-environment-guide/) `聴覚過敏, ミソフォニア, HSP, 環境調整, 防音カーテン`
 
 ### ja / 二重窓（2件）
 

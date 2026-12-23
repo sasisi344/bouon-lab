@@ -135,6 +135,7 @@
 | ja | knowledge | `sound-sensitivity-misophonia-environment-guide` |  | 聴覚過敏・ミソフォニアで家の音がつらい人へ｜遮音・マスキング・住まい選びの環境調整ガイド | 聴覚過敏, ミソフォニア, HSP, 環境調整, 防音カーテン | `/ja/knowledge/sound-sensitivity-misophonia-environment-guide/` | false |
 | ja | knowledge | `soundproof-app-review-2026` |  | 騒音計アプリはどこまで正確？無料のiPhone・Androidアプリで防音の効果を測る方法 | 測定, アプリ, デシベル, D値, 騒音計 | `/ja/knowledge/soundproof-app-review-2026/` | false |
 | ja | knowledge | `soundproof-culture-japan-vs-america` |  | 日本のマンション管理規約とアメリカHOAの騒音ルール比較｜楽器演奏はどちらが厳しい？ | 防音文化, 管理規約, HOA, 楽器演奏, D値 | `/ja/knowledge/soundproof-culture-japan-vs-america/` | false |
+| ja | knowledge | `soundproof-earmuffs` |  | 防音イヤーマフの選び方｜子供は何歳から？大人用やヘッドホンとの違いも | イヤーマフ, 耳栓, ノイズキャンセリング, 騒音対策, 聴覚過敏 | `/ja/knowledge/soundproof-earmuffs/` | false |
 | ja | knowledge | `soundproof-material-spec-chart` |  | 防音材スペック早見表｜面密度・TL値・D値の対応を一覧で比較できる資料 | 防音材, 面密度, 透過損失, D値, 質量則, データ集 | `/ja/knowledge/soundproof-material-spec-chart/` | false |
 | ja | knowledge | `structure-borne-noise-tapping-striking` |  | 叩く音・押す音が下の階に響くのはなぜ？ヘッドホンでも消えない振動の止め方 | 固体伝搬音, 打鍵音, 防振, 床衝撃音, 楽器, 振動対策 | `/ja/knowledge/structure-borne-noise-tapping-striking/` | false |
 | ja | knowledge | `tokyo-bouon-whitekyuon-okudake-review` |  | 東京防音レビュー｜ホワイトキューオンとOkudakeは合うか | 東京防音, ホワイトキューオン, Okudake, 吸音材, 在宅ワーク | `/ja/knowledge/tokyo-bouon-whitekyuon-okudake-review/` | false |

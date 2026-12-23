@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="930" viewBox="0 0 1080 930" role="img" aria-labelledby="title description">
+  <title id="title">音の高さごとに減る大きさ</title>
+  <desc id="description">防音イヤーマフ3製品が音の高さごとに何dB減らすかの棒グラフ。3製品とも125Hzの低い音がいちばん減りにくい</desc>
+  <rect width="1080" height="930" fill="#17120e" rx="24"/>
+  <rect x="24" y="112" width="1032" height="606" fill="#241c15" rx="20"/>
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" fill="#f4ecdc">
+    <text x="540" y="77" text-anchor="middle" font-size="52" font-weight="700">音の高さごとに減る大きさ</text>
+
+    <!-- 0 dB is at y=600. Each dB adds 8.4 pixels of bar height. -->
+    <path d="M100 180H1030 M100 264H1030 M100 348H1030 M100 432H1030 M100 516H1030" stroke="#4a3b2a" stroke-width="2"/>
+    <path d="M100 180V600H1030" fill="none" stroke="#c9bda6" stroke-width="3"/>
+    <g text-anchor="end" font-size="31" fill="#c9bda6">
+      <text x="84" y="151">dB</text>
+      <text x="84" y="191">50</text>
+      <text x="84" y="275">40</text>
+      <text x="84" y="359">30</text>
+      <text x="84" y="443">20</text>
+      <text x="84" y="527">10</text>
+      <text x="84" y="611">0</text>
+    </g>
+
+    <g text-anchor="middle" font-size="36" font-weight="700">
+      <g aria-label="125Hz（低い音）">
+        <rect x="116" y="512.64" width="58" height="87.36" fill="#e8d070"/>
+        <rect x="190" y="500.04" width="58" height="99.96" fill="#8fc9a0"/>
+        <rect x="264" y="412.68" width="58" height="187.32" fill="#e6a56a"/>
+        <text x="145" y="500.64" font-family="Arial, sans-serif" font-size="35">10.4</text>
+        <text x="219" y="488.04" font-family="Arial, sans-serif" font-size="35">11.9</text>
+        <text x="293" y="400.68" font-family="Arial, sans-serif" font-size="35">22.3</text>
+        <text x="219" y="653">125Hz<tspan x="219" dy="42" font-size="32">（低い音）</tspan></text>
+      </g>
+      <g aria-label="500Hz">
+        <rect x="350" y="394.2" width="58" height="205.8" fill="#e8d070"/>
+        <rect x="424" y="394.2" width="58" height="205.8" fill="#8fc9a0"/>
+        <rect x="498" y="266.52" width="58" height="333.48" fill="#e6a56a"/>
+        <text x="379" y="382.2" font-family="Arial, sans-serif" font-size="35">24.5</text>
+        <text x="453" y="382.2" font-family="Arial, sans-serif" font-size="35">24.5</text>
+        <text x="527" y="254.52" font-family="Arial, sans-serif" font-size="35">39.7</text>
+        <text x="453" y="653">500Hz</text>
+      </g>
+      <g aria-label="1000Hz">
+        <rect x="584" y="321.96" width="58" height="278.04" fill="#e8d070"/>
+        <rect x="658" y="311.88" width="58" height="288.12" fill="#8fc9a0"/>
+        <rect x="732" y="228.72" width="58" height="371.28" fill="#e6a56a"/>
+        <text x="613" y="309.96" font-family="Arial, sans-serif" font-size="35">33.1</text>
+        <text x="687" y="299.88" font-family="Arial, sans-serif" font-size="35">34.3</text>
+        <text x="761" y="216.72" font-family="Arial, sans-serif" font-size="35">44.2</text>
+        <text x="687" y="653">1000Hz</text>
+      </g>
+      <g aria-label="4000Hz（高い音）">
+        <rect x="818" y="315.24" width="58" height="284.76" fill="#e8d070"/>
+        <rect x="892" y="285.84" width="58" height="314.16" fill="#8fc9a0"/>
+        <rect x="966" y="238.8" width="58" height="361.2" fill="#e6a56a"/>
+        <text x="847" y="303.24" font-family="Arial, sans-serif" font-size="35">33.9</text>
+        <text x="921" y="273.84" font-family="Arial, sans-serif" font-size="35">37.4</text>
+        <text x="995" y="226.8" font-family="Arial, sans-serif" font-size="35">43.0</text>
+        <text x="921" y="653">4000Hz<tspan x="921" dy="42" font-size="32">（高い音）</tspan></text>
+      </g>
+    </g>
+
+    <g font-size="38">
+      <rect x="254" y="752" width="32" height="32" rx="4" fill="#e8d070"/>
+      <text x="310" y="780">Muffy Kids（子供用）</text>
+      <rect x="254" y="807" width="32" height="32" rx="4" fill="#8fc9a0"/>
+      <text x="310" y="835">3M X1A（大人用・軽め）</text>
+      <rect x="254" y="862" width="32" height="32" rx="4" fill="#e6a56a"/>
+      <text x="310" y="890">3M X5A（大人用・強め）</text>
+    </g>
+  </g>
+</svg>
