@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| I-88 | 2026-12-25 | 削除・転送 | 防音リノベ, オーナー, ROI, 出典なし, 301 | `money/owner-renovation-roi-simulation-tool` | 出典がなく計算も合わない試算の記事を削除し、防音工事の種類と価格比較へ301（旧URL9本も直結） | `.workspace/projects/i88-owner-roi/plan.md` | [2026-12-25-I-88-delete-owner-roi.md](2026-12-25-I-88-delete-owner-roi.md) |
 | K-74・K-75（hq:H-101） | 2026-12-24 | 加筆 | 防音フローリング, 張り替え, ラグ, スリッパ, トレンドKW | `knowledge/floor-soundproof-rating`・`diy/floor-soundproof-mat` | 重ね貼りで低減量が下がる実験値と、ラグの測り方・スリッパの使い分けを既存2記事に加筆 | knowledge `products/soundproof-flooring-replacement` | [2026-12-24-K-74-K-75-floor-trend.md](2026-12-24-K-74-K-75-floor-trend.md) |
 | I-85 | 2026-12-24 | 削除・転送 | 防音リノベ, オーナー, VTuber, 出典なし, 301 | `soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy` | 出典のないオーナー向け記事を削除し、防音賃貸の一覧へ301 | — | [2026-12-24-I-85-delete-vtuber-owner.md](2026-12-24-I-85-delete-vtuber-owner.md) |
 | T-106（3本目） | 2026-12-24 | 新規 | マイク, 防音カバー, カラオケ, 声漏れ | `creator/mic-soundproof-cover`（K-44） | 公表値と個人の測定の差、夜に使えるかの確かめ方を示す記事を公開。T-106 は完了 | knowledge `products/mic-soundproof-cover` | [2026-12-24-T-106-mic-soundproof-cover.md](2026-12-24-T-106-mic-soundproof-cover.md) |

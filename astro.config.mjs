@@ -154,7 +154,8 @@ export default defineConfig({
     '/ja/soundproof-rental/others/sendai-soundproof-rental-guide/':    '/ja/soundproof-rental/music-student-property-search-guide/',
     '/ja/soundproof-rental/others/tokyo-soundproof-rental-summary/':   '/ja/local/tokyo-soundproof-rental-summary/',
     // 1-B: soundproof-rental/others → money / soundproof-rental
-    '/ja/soundproof-rental/others/owner-renovation-roi-simulation-tool/':               '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/money/owner-renovation-roi-simulation-tool/': '/ja/soundproof-room/construction-types-cost-comparison/',
+    '/ja/soundproof-rental/others/owner-renovation-roi-simulation-tool/':               '/ja/soundproof-room/construction-types-cost-comparison/',
     '/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/': '/ja/soundproof-rental/',
     '/ja/soundproof-rental/others/owner-renovation-shibuya-shinjuku-vtuber-strategy/':  '/ja/soundproof-rental/',
     // 1-C: column/company → business
@@ -163,7 +164,7 @@ export default defineConfig({
     '/ja/column/company/japan-bouonproof-marketnextasia/':                      '/ja/business/japan-bouonproof-marketnextasia/',
     '/ja/column/company/report-japan-asmr-vtuber-streaming-studio-standard/':   '/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/',
     '/ja/column/company/soundproof-market-esg-trend/':                          '/ja/business/soundproof-market-esg-trend/',
-    '/ja/column/company/soundproof-renovation-cost-outlook-2026/':              '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/column/company/soundproof-renovation-cost-outlook-2026/':              '/ja/soundproof-room/construction-types-cost-comparison/',
     // 1-D: column/news → business / knowledge / soundproof-room
     '/ja/column/news/global-soundproof-market-trends/':                    '/ja/business/global-soundproof-market-trends/',
     '/ja/column/news/shared-streaming-studio-growth-pricing-utilization/': '/ja/business/shared-streaming-studio-growth-pricing-utilization/',
@@ -286,7 +287,7 @@ export default defineConfig({
     '/ja/soundproof-rental/solution/soundproof-rental-life-streamer/':               '/ja/creator/streamer-rental-selection-guide/',
     '/ja/soundproof-rental/solution/streamer-soundproof-room-comprehensive-guide/':   '/ja/creator/streamer-soundproof-room-comprehensive-guide/',
     '/ja/soundproof-rental/solution/treadmill-apartment-soundproofing-layering/':     '/ja/diy/treadmill-apartment-soundproofing-layering/',
-    '/ja/soundproof-rental/solution/owner-soundproof-renovation-investment-strategy-2026/': '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/soundproof-rental/solution/owner-soundproof-renovation-investment-strategy-2026/': '/ja/soundproof-room/construction-types-cost-comparison/',
 
     // ── 統合済み記事のリダイレクト（2026-06-01）────────────────────────────
     // ビジネス活用3本 → soundproof-space-business-guide
@@ -294,8 +295,8 @@ export default defineConfig({
     '/ja/column/others/empty-tenant-soundproof-renovation-possibility/': '/ja/business/japan-soundproof-market-size/',
     '/ja/column/others/soundproof-booth-rental-business-feasibility/': '/ja/business/japan-soundproof-market-size/',
     // オーナーリノベ2本 → owner-soundproof-renovation-strategy
-    '/ja/soundproof-rental/others/owner-soundproof-renovation-strategy/': '/ja/money/owner-renovation-roi-simulation-tool/',
-    '/ja/column/company/renovation-roi-strategy/': '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/soundproof-rental/others/owner-soundproof-renovation-strategy/': '/ja/soundproof-room/construction-types-cost-comparison/',
+    '/ja/column/company/renovation-roi-strategy/': '/ja/soundproof-room/construction-types-cost-comparison/',
     // 自作防音室の費用内訳が同テーマで重複 → soundproof-room-diy-cost に統合（2026-06-24）
     '/ja/diy/diy-soundproof-room-cost-breakdown/': '/ja/diy/soundproof-room-diy-cost/',
     // 防音室の換気・熱対策が同テーマで重複 → proofroom-aircondition-select に統合（2026-09-06）
@@ -620,7 +621,7 @@ export default defineConfig({
     '/posts/soundproof-room-price-complete-guide/':                          '/ja/money/soundproof-room-price-market/',
     '/posts/streamer-keyboard-silence/':                                     '/ja/diy/keyboard-typing-noise-vibration/',
     '/posts/subsidy-soundproof-window-combo/':                               '/ja/money/',
-    '/ja/knowledge/owner-soundproof-renovation-strategy/':                   '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/knowledge/owner-soundproof-renovation-strategy/':                   '/ja/soundproof-room/construction-types-cost-comparison/',
     '/ja/knowledge/child-rearing-soundproof-pillar/':                        '/ja/soundproof-rental/child-rearing-soundproof-pillar/',
     '/ja/solutions/soundproof-room-loan-guide/':                             '/ja/money/soundproof-room-loan-guide/',
     '/ja/solutions/streamer-rental-selection-guide/':                        '/ja/creator/streamer-rental-selection-guide/',
@@ -677,9 +678,9 @@ export default defineConfig({
     '/ja/solutions/soundproof-app-review-2026/':                             '/ja/knowledge/soundproof-app-review-2026/',
 
     // ── 統廃合リダイレクト（2026-09-16、アクセスほぼゼロのカニバリ記事を統合）─────
-    '/ja/business/owner-soundproof-renovation-investment-strategy-2026/':    '/ja/money/owner-renovation-roi-simulation-tool/',
-    '/ja/business/soundproof-renovation-cost-outlook-2026/':                 '/ja/money/owner-renovation-roi-simulation-tool/',
-    '/ja/soundproof-rental/owner-soundproof-renovation-strategy/':           '/ja/money/owner-renovation-roi-simulation-tool/',
+    '/ja/business/owner-soundproof-renovation-investment-strategy-2026/':    '/ja/soundproof-room/construction-types-cost-comparison/',
+    '/ja/business/soundproof-renovation-cost-outlook-2026/':                 '/ja/soundproof-room/construction-types-cost-comparison/',
+    '/ja/soundproof-rental/owner-soundproof-renovation-strategy/':           '/ja/soundproof-room/construction-types-cost-comparison/',
     '/ja/money/rental-vs-purchase-soundproof-room/':                        '/ja/money/soundproof-room-rental-cost/',
     '/ja/money/soundproof-subsidy-tokyo-osaka/':                            '/ja/money/soundproof-subsidy-check-guide/',
     '/ja/soundproof-rental/rental-permission-proposal-template/':           '/ja/soundproof-rental/rental-unit-soundproof-room/',

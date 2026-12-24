@@ -104,6 +104,7 @@
 | ja | diy | `soundproof-room-diy-cost` |  | 自作防音室の費用内訳｜1.5畳の材料費は約8.7万円（ドア別） | DIY防音, 費用 | `/ja/diy/soundproof-room-diy-cost/` | false |
 | ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
+| ja | diy | `toilet-sound-embarrassing` |  | トイレの音がリビングに聞こえるのが恥ずかしいけど、同棲や彼氏の家で音を小さくしたいなら | トイレ, 生活音, 音漏れ, 同棲, 賃貸 | `/ja/diy/toilet-sound-embarrassing/` | false |
 | ja | diy | `treadmill-apartment-soundproofing-layering` |  | マンションのランニングマシン防音対策｜階下の振動を減らす「重ね敷き」と置き方 | ランニングマシーン, マンション, 振動対策, 苦情回避 | `/ja/diy/treadmill-apartment-soundproofing-layering/` | false |
 | ja | diy | `vent-soundproofing` |  | 換気口の防音はサイレンサーで効果ある？ふさがずに外の音を減らす選び方 | 換気口, DIY防音, 換気, 賃貸, 騒音対策 | `/ja/diy/vent-soundproofing/` | false |
 | ja | diy | `what-is-soundproof-curtain` |  | 防音カーテンとは？音を減らす仕組みと種類、遮光カーテンとの違い | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/what-is-soundproof-curtain/` | false |
@@ -118,6 +119,7 @@
 | ja | knowledge | `coincidence-effect-soundproofing` |  | 壁を厚くしたのに声だけ漏れる｜コインシデンス効果と質量則の限界 | コインシデンス効果, 質量則, 遮音理論, 技術解説 | `/ja/knowledge/coincidence-effect-soundproofing/` | false |
 | ja | knowledge | `d-value-vs-rw-value-confusion` |  | D値とRw値は換算できない｜日本と海外の遮音等級を混同すると失敗する理由 | D値, Rw値, 遮音等級, 技術解説, 海外製品 | `/ja/knowledge/d-value-vs-rw-value-confusion/` | false |
 | ja | knowledge | `db-reduction-familiar-sound-scale` |  | 防音室の-dB軽減効果とは？楽器・交通音・空港・配信音で分かる体感早見表 | デシベル, D値, 騒音, 防音室, 体感比較 | `/ja/knowledge/db-reduction-familiar-sound-scale/` | false |
+| ja | knowledge | `ecocute-noise` |  | エコキュートの騒音で眠れないけど、隣の家のものなら？効いた対策と効かなかった対策 | 騒音対策, 家電騒音, 低周波音, 騒音トラブル, 生活音 | `/ja/knowledge/ecocute-noise/` | false |
 | ja | knowledge | `floor-soundproof-rating` |  | 床の防音等級はL-45で足りる？パタパタ音とドンドン響く足音の違い | 遮音等級, L等級, 床衝撃音, 重量床衝撃音, 管理規約, 受忍限度, マンション | `/ja/knowledge/floor-soundproof-rating/` | false |
 | ja | knowledge | `future-ssi-silent-speech-interface-revolution` |  | 無声音声インターフェース（SSI）とは？声を出さずに話す技術の現在地と防音への影響 | 次世代技術, 無声音声, サイレントスピーチ, 配信テック, テレワーク | `/ja/knowledge/future-ssi-silent-speech-interface-revolution/` | false |
 | ja | knowledge | `glass-wool-sound-insulation` |  | グラスウールの遮音性能は？厚さ・密度別の吸音率と壁の試験値 | グラスウール, 防音材, 吸音材, 遮音性能, TLD値 | `/ja/knowledge/glass-wool-sound-insulation/` | false |
@@ -131,6 +133,7 @@
 | ja | knowledge | `noise-complaint-legal-precedent-manual` |  | 騒音の苦情を言われたら？最初にすることと受忍限度の考え方 | 騒音トラブル, 受忍限度, 苦情, 管理会社 | `/ja/knowledge/noise-complaint-legal-precedent-manual/` | false |
 | ja | knowledge | `noise-regulation-update-2025` |  | 騒音規制法とは？対象は工場・建設作業で、生活音は対象外｜基準と相談先 | 騒音トラブル, 受忍限度, 法的エビデンス | `/ja/knowledge/noise-regulation-update-2025/` | false |
 | ja | knowledge | `office-coworker-voices-noise` |  | オフィスの話し声がうるさいときは？席でできることと、角の立たない頼み方 | オフィス, 話し声, 集中, ノイズキャンセリング, 騒音対策 | `/ja/knowledge/office-coworker-voices-noise/` | false |
+| ja | knowledge | `office-school-toilet-sound` |  | 会社や学校のトイレで大をしたいけど、音やおならで気づかれるのが不安なときにできること | トイレ, 生活音, 音漏れ, 会社, 学校 | `/ja/knowledge/office-school-toilet-sound/` | false |
 | ja | knowledge | `outdoor-ac-unit-noise` |  | 室外機がうるさいけど、隣の家のものだと言いにくいときに、自分でできることと頼めること | 騒音対策, 家電騒音, 防振, 騒音トラブル, 生活音 | `/ja/knowledge/outdoor-ac-unit-noise/` | false |
 | ja | knowledge | `quiet-hotel-room` |  | ホテルで静かな部屋を選ぶ方法｜隣室・廊下・外の音は年代と立地で変わる | 睡眠, 騒音対策, 耳栓 | `/ja/knowledge/quiet-hotel-room/` | false |
 | ja | knowledge | `report-japan-asmr-vtuber-streaming-studio-standard` |  | 暗騒音の目安はNC値で決める｜ASMR・歌枠・ゲーム実況の録音に必要な静けさ | 暗騒音, NC値, 録音環境, ASMR, 防音室, 騒音レベル | `/ja/knowledge/report-japan-asmr-vtuber-streaming-studio-standard/` | false |
@@ -162,9 +165,9 @@
 | ja | local | `saitama-soundproof-rental-guide` |  | 防音室 賃貸 埼玉の相場・人気エリア・選び方【2025年最新】 | 防音賃貸, 埼玉, さいたま, 川口, 家賃相場 | `/ja/local/saitama-soundproof-rental-guide/` | false |
 | ja | local | `sapporo-soundproof-rental-guide-selection` |  | 札幌の防音賃貸の選び方｜二重窓の遮音と、暖房の方式を契約前に確かめる | 防音賃貸, 札幌, 楽器相談可, 二重窓, 家賃相場 | `/ja/local/sapporo-soundproof-rental-guide-selection/` | false |
 | ja | local | `tokyo-soundproof-rental-summary` |  | 東京の防音賃貸相場2026｜エリア別の家賃目安・失敗しない選び方 | 防音賃貸, 東京, 家賃相場, 不動産投資 | `/ja/local/tokyo-soundproof-rental-summary/` | false |
+| ja | money | `atsugi-base-soundproof-subsidy` |  | 厚木基地の騒音がつらいけど、防音工事の補助は出る？対象が縮む前に確かめたい区域と期限 | 防音工事, 補助金, 自衛隊, 空港, 対象エリア | `/ja/money/atsugi-base-soundproof-subsidy/` | false |
 | ja | money | `basement-soundproof-room-retrofit-cost` |  | 地下室は後から作れる？防音室にする費用を新築時と後付けで比べる | 地下室, 防音室, 費用, 増築, 注文住宅, 防音工事 | `/ja/money/basement-soundproof-room-retrofit-cost/` | false |
 | ja | money | `custom-home-soundproof-price-guide` |  | 防音室の費用はいくら？ユニット・既存の部屋の工事・新築の3通りで比べる | 注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築 | `/ja/money/custom-home-soundproof-price-guide/` | false |
-| ja | money | `owner-renovation-roi-simulation-tool` |  | 【A4一枚】防音リノベ ROI収益シミュレーション \| オーナー向け5年回収モデル完全解説 | ROI, 防音リノベ, 不動産投資, 賃料プレミアム | `/ja/money/owner-renovation-roi-simulation-tool/` | false |
 | ja | money | `piano-soundproof-mortgage-tax-guide` |  | ピアノと住宅ローン｜防音室・ピアノ室は組み込める、ピアノ本体は別が基本 | 住宅ローン, ピアノ室, 注文住宅, 資金計画, 固定資産税, 家づくり | `/ja/money/piano-soundproof-mortgage-tax-guide/` | false |
 | ja | money | `quiet-space-budget-decision-guide` |  | 自宅に防音室がなくても「一人になれる空間」を作る4つの方法｜40〜60代の予算別ガイド | 防音室, 子育て世代, 趣味の時間, 予算別, DIY防音 | `/ja/money/quiet-space-budget-decision-guide/` | false |
 | ja | money | `quiet-space-relocation-decision-guide` |  | 防音賃貸への引っ越し、失敗しない判断基準｜子育て世代の住み替えガイド | 防音賃貸, 引っ越し, 子育て世代, 住み替え, 内見チェック | `/ja/money/quiet-space-relocation-decision-guide/` | false |
@@ -188,6 +191,7 @@
 | ja | soundproof-rental | `bouonrental-market-research2025` |  | 【2026年最新】防音賃貸の家賃相場とトレンド｜需要30倍の衝撃と狙い目エリア | 防音賃貸, 市場トレンド, 家賃相場, 防音室, 市場分析 | `/ja/soundproof-rental/bouonrental-market-research2025/` | false |
 | ja | soundproof-rental | `child-rearing-soundproof-pillar` |  | 【子育て×防音リノベ】マンションの騒音トラブルを「構造」から解決する完全ガイド | 子育て, 防音リノベ, 騒音トラブル, マンション, 防振構造 | `/ja/soundproof-rental/child-rearing-soundproof-pillar/` | false |
 | ja | soundproof-rental | `detached-maisonette-family-soundproof-rental` |  | 防音賃貸の戸建て・メゾネットはある？ファミリーで探す間取りと条件 | 防音賃貸, 子育て, 生活音, 家賃相場, 物件探し | `/ja/soundproof-rental/detached-maisonette-family-soundproof-rental/` | false |
+| ja | soundproof-rental | `dog-soundproof-cage-safety` |  | 犬の防音ケージは酸欠にならない？鳴き声は減らしたいけど、閉じ込めて大丈夫か不安なら | ペット, 犬, 防音ケージ, 騒音対策, 賃貸 | `/ja/soundproof-rental/dog-soundproof-cage-safety/` | false |
 | ja | soundproof-rental | `earplugs-for-sleep` |  | 耳栓で睡眠の質は上がる？おすすめの選び方と、アラーム・いびき・耳の痛みの対策 | 耳栓, 睡眠, 騒音対策, ノイズキャンセリング, 寝室 | `/ja/soundproof-rental/earplugs-for-sleep/` | false |
 | ja | soundproof-rental | `google-search-how-to-find-rental` |  | 防音賃貸の探し方｜ポータルで見つからないときのGoogle検索の式と使い方 | 防音賃貸, 物件探し, Google検索, 楽器相談可, 検索演算子 | `/ja/soundproof-rental/google-search-how-to-find-rental/` | false |
 | ja | soundproof-rental | `guitar-apartment-practice-guide` |  | ギターは賃貸で弾ける？ヘッドホンアンプでも消えない音への対処法 | ギター, エレキギター, アコースティックギター, 防音賃貸, ヘッドホンアンプ | `/ja/soundproof-rental/guitar-apartment-practice-guide/` | false |
