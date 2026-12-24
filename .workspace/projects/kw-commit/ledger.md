@@ -52,6 +52,7 @@
 | K-78 | 基地周辺の住宅防音工事（厚木） | 厚木基地周辺住宅防音工事協力会 | — | 未確認 | 未確認 | `money/soundproof-subsidy-check-guide` | 加筆 | トレンド 12/22: トピック +160%。補助金の記事の基地の例に厚木を足す（制度は防衛省の一次情報で確かめる）。独立した記事にはしない | — |
 | K-79 | ピアリビング（指名） | ピアリビング 防音マット・評判 | — | 未確認 | 未確認 | — （本文で触れた記事は11本） | 保留 | トレンド 12/22: 「ピア リビング」人気度2・+80%。指名の記事を作るかは、サジェストと収益（物販は Amazon だけ）を見てから | — |
 | K-80 | 防音室にプロジェクター | 防音 プロジェクター 部屋 | — | 未確認 | 未確認 | `soundproof-room/projector-speaker-soundproof-room-layout`・`home-theater-soundproof-room` | 足りる | トレンド 12/22: +1,000%（人気度0）。既存の2本で受ける | — |
+| K-83 | 共用部に防音室がある賃貸 | マンション 防音室 共用・スタジオ付き 賃貸・マンション シアタールーム 共用施設 | 1 | 0/0 | 未確認 | — | 保留 | ユーザー指示 12/24（Googleアラートの傾向から不足を補う）。各戸に防音室がある物件との違い、予約・時間・料金、家賃の見方。データ収集中: 直接の検索候補は1語だけなので、物件例をあと3〜5件集めてから新規か、防音賃貸の選び方への加筆かを決める。knowledge `serp/shared-room-dtm-intent-2026-12-24`・`places/shared-soundproof-room-rentals` | — |
 
 ## 騒音（暮らしの音の悩み）
 
@@ -88,6 +89,7 @@
 | K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | `creator/mic-soundproof-cover`（2026-12-24 作成。カード `reflection-filter`） | 新規（済） | | T-106 |
 | K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 保留 | 需要が小さい。総合ガイドを T-111 の分解の候補に（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-111 |
 | K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | リライト | 本来の受け皿が未登録→T-119（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-119 |
+| K-84 | DTM の防音（賃貸・スピーカー・防音室のサイズ） | dtm 防音 賃貸・dtm 賃貸 スピーカー・楽器不可 dtm・dtm 防音室 サイズ・dtm 防音 マット | 20 | 1/0 | 未確認 | — | 保留 | ユーザー指示 12/24。2026-10-15 の判定（`article-ideas/outlines/C08-dtm-streamer-rental.md`、新規は作らず加筆）を見直す候補: 賃貸でスピーカーを鳴らす悩みは配信者の記事と違う。データ収集中: スピーカーの音量・打鍵の振動・楽器不可の扱いを集めてから新規かを決める。knowledge `serp/shared-room-dtm-intent-2026-12-24` | — |
 | K-67 | ポッドキャストの遠隔収録 | 遠隔 収録・遅延・エコー | 1 | — | — | `creator/podcast-remote-recording-delay-echo` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `collab-streaming-soundproof-space`） | T-111 |
 | K-68 | ポッドキャスト 2人のマイク | マイク 2人・オーディオインターフェース | 1 | — | — | `creator/podcast-two-person-microphone-audio-interface` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `collab-streaming-soundproof-space`） | T-111 |
 | K-73 | 配信 防音室 家賃差 | VTuber 防音賃貸 費用・簡易防音室 購入・防音賃貸 何年 | — | — | — | `creator/streamer-need-soundproof-rental` | 加筆 | 本人提案 12/20（検索需要は未計測）。既存の本体価格比較を1・2・3年の総額比較に拡張。新規URLなし。[企画メモ](../article-ideas/outlines/2026-12-20-vtuber-soundproof-housing-cost.md) | — |

@@ -102,6 +102,7 @@
 | bl-places-train-earphone-sound-leak | `places/train-earphone-sound-leak.md` | 電車でのイヤホンの音漏れ（迷惑行為の調査・オープンイヤーの漏れ方・iPhone の音量の上限） | 電車 イヤホン 音漏れ, 音漏れ 心配, オープンイヤー 音漏れ, イヤーカフ 音漏れ, 骨伝導 音漏れ, ヘッドホン 音漏れ 迷惑, 大きな音量を低減, ヘッドフォン通知 | 事実の表（7行） | 2026-12-18 |
 | bl-places-train-plane-surrounding-noise | `places/train-plane-surrounding-noise.md` | 新幹線・電車・飛行機で周りの音が気になるとき（S Work車両・機内のワイヤレスイヤホン・ノイズキャンセリングの効く音・機内の音の大きさ） | 新幹線 うるさい, 新幹線 うるさい時, 飛行機 うるさい席, 新幹線 耳栓, 飛行機 耳栓 効果, S Work車両, 新幹線 通話, 機内 ワイヤレスイヤホン, ノイズキャンセリング 人の声, 機内 騒音 dB | 事実の表（8行） | 2026-12-20 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
+| bl-places-shared-soundproof-room-rentals | `places/shared-soundproof-room-rentals.md` | 共用部に防音室・音楽スタジオがある賃貸の例（料金・時間・予約） | 共用 防音室, スタジオ付き 賃貸, LUMIEC KAMEIDO, 音楽マンション | 事実の表（7行） | 2026-12-24 |
 
 ## products
 
@@ -190,6 +191,7 @@
 | — | `serp/search-console-20260315.csv` | search-console-20260315.csv |  | 生データ |  |
 | bl-serp-soundproof-rental-user-needs | `serp/soundproof-rental-user-needs.md` | 防音賃貸：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research |  | 旧メモ（出典なし） | 未確認 |
 | bl-serp-soundproof-room-user-needs | `serp/soundproof-room-user-needs.md` | 防音室：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research |  | 旧メモ（出典なし） | 未確認 |
+| bl-serp-shared-room-dtm-intent-2026-12-24 | `serp/shared-room-dtm-intent-2026-12-24.md` | 共用の防音室がある賃貸と、DTM の防音・防音室・賃貸の検索候補と表示実績 | 共用 防音室, DTM 防音室, DTM 賃貸, 宅録 防音 | 検索の観察 | 2026-12-24 |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_イヤーマフ 子供_2026-11-14_14-07-09.csv` | rakkokeyword_suggestKeywords_イヤーマフ 子供_2026-11-14_14-07-09.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_ドア 防音_2026-11-14_14-06-57.csv` | rakkokeyword_suggestKeywords_ドア 防音_2026-11-14_14-06-57.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_ホワイトノイズ 睡眠_2026-11-14_14-06-40.csv` | rakkokeyword_suggestKeywords_ホワイトノイズ 睡眠_2026-11-14_14-06-40.csv |  | 生データ |  |
