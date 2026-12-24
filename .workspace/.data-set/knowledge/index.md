@@ -181,6 +181,7 @@
 | bl-rules-soundproof-room-fire-alarm | `rules/soundproof-room-fire-alarm.md` | 防音室と住宅用火災警報器（義務の範囲・メーカーの案内・単独型と連動型・マンションの自動火災報知設備） | 防音室 火災報知器, 防音室 火災警報器, 住宅用火災警報器 防音室, 連動型 火災警報器, 住警器, 防音室 消防法 | 事実の表（18行） | 2026-12-10 |
 | bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行） | 2026-12-07 |
 | bl-rules-zone-based-soundproof-subsidy-examples | `rules/zone-based-soundproof-subsidy-examples.md` | 空港・道路沿いの防音工事助成の例（大田区の羽田空港周辺、世田谷区・東京都の環七・環八沿道） | 羽田空港 防音工事 助成, 大田区 防音工事, 環七 環八 防音工事, 沿道整備 防音, 世田谷区 防音助成, 防音工事 補助金 空港 道路 | 事実の表（10行） | 2026-12-07 |
+| bl-rules-defense-airfield-house-soundproofing | `rules/defense-airfield-house-soundproofing.md` | 防衛省の住宅防音工事（厚木飛行場の区域見直しと、ほかの飛行場の対象時期） | 厚木基地 防音工事, 住宅防音工事, 基地 騒音 補助金, 横田基地 防音工事, 岩国 防音工事 | 事実の表（13行） | 2026-12-24 |
 
 ## serp
 

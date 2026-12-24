@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1160" viewBox="0 0 1080 1160" role="img" aria-labelledby="heading note">
+  <rect width="1080" height="1160" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="126" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+  <g fill="#241c15" stroke="#4a3b2a" stroke-width="3">
+    <rect x="48" y="198" width="984" height="246" rx="28"/>
+    <rect x="48" y="472" width="984" height="246" rx="28"/>
+    <rect x="48" y="746" width="984" height="218" rx="28"/>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <text id="heading" x="540" y="128" text-anchor="middle" font-size="64" fill="#e8d070">厚木基地の周辺 家ごとの期限</text>
+    <g font-size="44">
+      <text x="96" y="267">2027年10月に区域から外れる家</text>
+      <text x="96" y="541">新しい区域に入り、新たに対象となる家</text>
+      <text x="96" y="816">どちらの区域にも入らない家</text>
+    </g>
+    <g font-size="60" fill="#e8d070">
+      <text x="96" y="348">2027年9月30日までに希望届</text>
+      <text x="96" y="622">2027年1月4日から受付</text>
+      <text x="96" y="906">別の補助を調べる</text>
+    </g>
+    <g font-size="40" font-weight="400">
+      <text x="96" y="406">2006年1月17日までに建った家が対象</text>
+      <text x="96" y="680">2027年10月1日までに建った家が対象</text>
+      <text id="note" x="540" y="1043" text-anchor="middle">2026年12月に防衛局の案内で確認。<tspan x="540" y="1096">区域は住所を伝えて窓口で確かめる</tspan></text>
+    </g>
+  </g>
+</svg>
