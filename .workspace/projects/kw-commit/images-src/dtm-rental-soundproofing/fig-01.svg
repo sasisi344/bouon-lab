@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1040" viewBox="0 0 1080 1040" role="img" aria-labelledby="heading note">
+  <rect width="1080" height="1040" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="166" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+  <rect x="48" y="240" width="984" height="538" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="3"/>
+  <rect x="48" y="812" width="984" height="89" rx="20" fill="#2e241b" stroke="#d4af37" stroke-width="3"/>
+
+  <!-- Both bars start at x=96 and use 12 SVG units per dB. -->
+  <path d="M96 339V487M984 339V487M96 556V710M984 556V710" stroke="#4a3b2a" stroke-width="3"/>
+  <g>
+    <rect x="96" y="346" width="480" height="141" fill="#4a3b2a"/>
+    <rect x="576" y="346" width="408" height="141" fill="#e8d070"/>
+    <rect x="96" y="563" width="300" height="141" fill="#4a3b2a"/>
+    <rect x="396" y="563" width="588" height="141" fill="#e8d070"/>
+  </g>
+  <path d="M96 711v12M984 711v12" stroke="#f4ecdc" stroke-width="3"/>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <g text-anchor="middle">
+      <text id="heading" x="540" y="119" font-size="62" fill="#e8d070">低音ほど、壁の向こうに残る</text>
+      <text x="540" y="176" font-size="42">スピーカーの音量 74dB の場合</text>
+    </g>
+
+    <g font-size="44">
+      <text x="96" y="315">中くらいの高さの音（500Hz）</text>
+      <text x="96" y="540">低い音（125Hz・キックやベース）</text>
+    </g>
+    <g text-anchor="middle" font-size="42">
+      <text x="336" y="400">壁で減る<tspan x="336" y="462" font-size="55">40dB</tspan></text>
+      <text x="780" y="400" fill="#17120e">残る<tspan x="780" y="462" font-size="55">34dB</tspan></text>
+      <text x="246" y="617">壁で減る<tspan x="246" y="679" font-size="55">25dB</tspan></text>
+      <text x="690" y="617" fill="#17120e">残る<tspan x="690" y="679" font-size="55">49dB</tspan></text>
+    </g>
+    <g font-size="36">
+      <text x="96" y="758">0</text>
+      <text x="984" y="758" text-anchor="end">74dB</text>
+    </g>
+
+    <g text-anchor="middle">
+      <text x="540" y="875" font-size="50" fill="#e8d070">低い音は 15dB 多く残る計算</text>
+      <text id="note" x="540" y="956" font-size="40" font-weight="400">共同住宅の壁の基準値から引いた計算。<tspan x="540" y="1005">実際の聞こえ方は建物で変わる</tspan></text>
+    </g>
+  </g>
+</svg>

@@ -23,6 +23,7 @@
 | ja | creator | `asmr-external-noise-elimination` |  | ASMR収録の部屋づくり｜外音の消し方と防音ブースの選び方 | ASMR, VTuber, 配信・実況, 外音対策, 防音室, 防音対策 | `/ja/creator/asmr-external-noise-elimination/` | false |
 | ja | creator | `collab-streaming-soundproof-space` |  | ポッドキャスト2人収録・コラボ配信の部屋づくり｜防音室・リビング4パターン別 | 配信・実況, コラボ配信, ポッドキャスト, 防音室, 広さ, マイク設定, 吸音パネル | `/ja/creator/collab-streaming-soundproof-space/` | false |
 | ja | creator | `cramped-booth-gaming-chair-health` |  | 防音ブースの椅子はどう選ぶ？内寸・足元・出入りで確かめる基準 | 防音ブース, 椅子, ゲーミングチェア, 配信環境, 狭小空間 | `/ja/creator/cramped-booth-gaming-chair-health/` | false |
+| ja | creator | `dtm-rental-soundproofing` |  | DTMの防音は賃貸でどこまで必要？スピーカーで鳴らしたいけど、低音と「楽器不可」が不安なら | DTM, 宅録, 防音賃貸, スピーカー, 防音対策 | `/ja/creator/dtm-rental-soundproofing/` | false |
 | ja | creator | `family-home-soundproof-reno-negotiation` |  | 実家暮らし配信者の防音リフォーム交渉｜親に費用を出してもらう判断基準 | 実家暮らし, 家族交渉, 防音リフォーム, 資金計画, 配信環境 | `/ja/creator/family-home-soundproof-reno-negotiation/` | false |
 | ja | creator | `farmland-prefab-streaming-room-legal` |  | 休耕地・畑にプレハブで配信部屋は作れる？農地転用・建築基準法と、古民家・地方移住の選択肢 | 配信・実況, 農地転用, プレハブ, オフグリッド, 土地活用, 地方移住, 古民家 | `/ja/creator/farmland-prefab-streaming-room-legal/` | false |
 | ja | creator | `female-streamer-privacy-soundproof` |  | 親フラ対策はどうする？実家や同棲中でも配信したいけど、声や生活音で身バレが怖いなら | 女性配信者, VTuber, 防犯対策, プライバシー保護, 親フラ, 実家暮らし, 配信環境 | `/ja/creator/female-streamer-privacy-soundproof/` | false |
