@@ -84,6 +84,7 @@
 | bl-methods-vrchat-mic-settings | `methods/vrchat-mic-settings.md` | VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto | VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定 | 事実の表（18行） | 2026-12-13 |
 | bl-methods-white-noise-sleep | `methods/white-noise-sleep.md` | ホワイトノイズ・ピンクノイズと睡眠（研究の結果、音量、乳幼児用マシンの測定、iPhone の純正機能） | ホワイトノイズ, ピンクノイズ, ブラウンノイズ, ホワイトノイズ 睡眠, ホワイトノイズ 音量, ホワイトノイズ 赤ちゃん, ホワイトノイズマシン, バックグラウンドサウンド, マスキング 睡眠 | 事実の表（8行） | 2026-12-23 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
+| bl-methods-dtm-home-monitoring-rental | `methods/dtm-home-monitoring-rental.md` | 自宅 DTM のスピーカー音量の目安と、賃貸の契約での扱い | DTM 防音, DTM 賃貸, モニタースピーカー 音量, 楽器不可 DTM, 宅録 賃貸 | 事実の表（4行） | 2026-12-24 |
 
 ## places
 
