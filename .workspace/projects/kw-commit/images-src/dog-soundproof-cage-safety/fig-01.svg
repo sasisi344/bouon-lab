@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1360" viewBox="0 0 1080 1360" role="img" aria-labelledby="heading note">
+  <defs>
+    <marker id="arrow" markerWidth="22" markerHeight="24" refX="21" refY="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L22 12L0 24Z" fill="#e8d070"/>
+    </marker>
+    <g id="badge">
+      <circle r="30" fill="#e8d070"/>
+    </g>
+  </defs>
+
+  <rect width="1080" height="1360" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="126" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+  <rect x="48" y="198" width="984" height="434" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="3"/>
+  <rect x="48" y="662" width="984" height="494" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="3"/>
+  <rect x="48" y="1186" width="984" height="132" rx="20" fill="#2e241b" stroke="#d4af37" stroke-width="3"/>
+
+  <!-- The angled face shows the front window. The adjacent face is a side cutaway. -->
+  <g stroke="#f4ecdc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 378L386 298H870V532H386L180 582Z" fill="#2e241b"/>
+    <path d="M386 298V532"/>
+    <path d="M212 402L354 348V451L212 493Z" fill="#4a3b2a"/>
+    <path d="M235 419L331 382M259 440L331 413" stroke="#e8d070" stroke-width="4"/>
+    <path d="M200 528L244 515M200 540L244 527M200 552L244 539" stroke="#e8d070"/>
+    <path d="M180 540L404 484H573Q646 484 688 442L757 374" fill="none" stroke="#e8d070" stroke-width="7" marker-end="url(#arrow)"/>
+
+    <rect x="510" y="320" width="106" height="86" rx="13" fill="#17120e"/>
+    <rect x="525" y="335" width="76" height="40" rx="5" fill="#4a3b2a" stroke-width="3"/>
+    <path d="M540 356H558M572 356H586M554 390H572" stroke-width="4"/>
+
+    <circle cx="809" cy="350" r="43" fill="#17120e"/>
+    <path d="M809 343C790 321 822 317 820 334L815 348
+             C844 342 836 373 822 364L811 355
+             C803 384 780 363 793 354L806 349Z" fill="#f4ecdc" stroke="none"/>
+    <circle cx="809" cy="350" r="5" fill="#e8d070" stroke="none"/>
+  </g>
+
+  <g stroke="#d4af37" stroke-width="3" fill="none">
+    <path d="M127 519L194 533M926 324L851 344M563 268V320M136 417L212 426"/>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <text id="heading" x="540" y="127" text-anchor="middle" font-size="62" fill="#e8d070">閉める前に見る5つ</text>
+
+    <g text-anchor="middle" font-size="40" fill="#17120e">
+      <use href="#badge" x="127" y="519"/><text x="127" y="533">1</text>
+      <use href="#badge" x="926" y="324"/><text x="926" y="338">2</text>
+      <use href="#badge" x="563" y="263"/><text x="563" y="277">3</text>
+      <use href="#badge" x="136" y="417"/><text x="136" y="431">4</text>
+    </g>
+
+    <path d="M84 768H996M84 866H996M84 964H996M84 1062H996" stroke="#4a3b2a" stroke-width="3"/>
+
+    <g text-anchor="middle" font-size="40" fill="#17120e">
+      <use href="#badge" x="116" y="719"/><text x="116" y="733">1</text>
+      <use href="#badge" x="116" y="817"/><text x="116" y="831">2</text>
+      <use href="#badge" x="116" y="915"/><text x="116" y="929">3</text>
+      <use href="#badge" x="116" y="1013"/><text x="116" y="1027">4</text>
+      <use href="#badge" x="116" y="1111"/><text x="116" y="1125">5</text>
+    </g>
+    <g font-size="47">
+      <text x="169" y="736">空気の道：入口と出口が別々にある</text>
+      <text x="169" y="834">換気扇：動いていると分かる</text>
+      <text x="169" y="932">温度と湿度：外から読める</text>
+      <text x="169" y="1030">様子：窓から顔が見える</text>
+      <text x="169" y="1128">時間：人が家にいる間に、短く</text>
+    </g>
+
+    <text id="note" x="540" y="1241" text-anchor="middle" font-size="42" fill="#e8d070">1つでも分からなければ、<tspan x="540" y="1294">閉めずに売り手へ確かめる</tspan></text>
+  </g>
+</svg>
