@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| I-85 | 2026-12-24 | 削除・転送 | 防音リノベ, オーナー, VTuber, 出典なし, 301 | `soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy` | 出典のないオーナー向け記事を削除し、防音賃貸の一覧へ301 | — | [2026-12-24-I-85-delete-vtuber-owner.md](2026-12-24-I-85-delete-vtuber-owner.md) |
 | T-106（3本目） | 2026-12-24 | 新規 | マイク, 防音カバー, カラオケ, 声漏れ | `creator/mic-soundproof-cover`（K-44） | 公表値と個人の測定の差、夜に使えるかの確かめ方を示す記事を公開。T-106 は完了 | knowledge `products/mic-soundproof-cover` | [2026-12-24-T-106-mic-soundproof-cover.md](2026-12-24-T-106-mic-soundproof-cover.md) |
 | T-106（2本目） | 2026-12-23 | 新規 | ホワイトノイズ, 睡眠, 耳栓, 音量 | `knowledge/white-noise-sleep`（K-31） | 効果の根拠と、耳栓との順番を示す記事を公開。残りは K-44 | knowledge `methods/white-noise-sleep` | [2026-12-23-T-106-white-noise-sleep.md](2026-12-23-T-106-white-noise-sleep.md) |
 | T-74 | 2026-12-23 | 新規 | イヤーマフ, 子供, ヘッドホン, 耳栓, トレンドKW | `knowledge/soundproof-earmuffs`（K-32） | 大人・子供の選び方を1本で公開。耳栓・聴覚過敏の記事からリンク | knowledge `products/soundproof-earmuffs` | [2026-12-23-T-74-soundproof-earmuffs.md](2026-12-23-T-74-soundproof-earmuffs.md) |

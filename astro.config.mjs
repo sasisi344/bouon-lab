@@ -155,7 +155,8 @@ export default defineConfig({
     '/ja/soundproof-rental/others/tokyo-soundproof-rental-summary/':   '/ja/local/tokyo-soundproof-rental-summary/',
     // 1-B: soundproof-rental/others → money / soundproof-rental
     '/ja/soundproof-rental/others/owner-renovation-roi-simulation-tool/':               '/ja/money/owner-renovation-roi-simulation-tool/',
-    '/ja/soundproof-rental/others/owner-renovation-shibuya-shinjuku-vtuber-strategy/':  '/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/',
+    '/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/': '/ja/soundproof-rental/',
+    '/ja/soundproof-rental/others/owner-renovation-shibuya-shinjuku-vtuber-strategy/':  '/ja/soundproof-rental/',
     // 1-C: column/company → business
     '/ja/column/company/bouonrental-areasec-newbusiness/':                      '/ja/soundproof-rental/bouon-rental-market-guide/',
     '/ja/column/company/datacenter-soundproof-technology-facts/':               '/ja/business/datacenter-soundproof-technology-facts/',
@@ -629,7 +630,7 @@ export default defineConfig({
     '/ja/knowledge/diy-led-acoustic-panels/':                                '/ja/diy/gamer-acoustic-placement/',
     '/ja/solutions/soundproof-room-rental-lease/':                           '/ja/money/soundproof-room-rental-lease/',
     '/ja/solutions/100yen-gap-tape-door-soundproofing/':                     '/ja/diy/door-soundproof/',
-    '/ja/solutions/owner-renovation-shibuya-shinjuku-vtuber-strategy/':      '/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/',
+    '/ja/solutions/owner-renovation-shibuya-shinjuku-vtuber-strategy/':      '/ja/soundproof-rental/',
     '/ja/use-case/wooden-apartment-soundproof-guide/':                       '/ja/diy/wooden-apartment-soundproof-guide/',
     '/ja/use-case/streaming-mic-soundproof-guide/':                          '/ja/creator/streaming-pc-fan-noise-mic/',
     '/ja/knowledge/japan-bouonproof-marketnextasia/':                        '/ja/business/japan-bouonproof-marketnextasia/',

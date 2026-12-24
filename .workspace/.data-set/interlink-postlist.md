@@ -204,7 +204,6 @@
 | ja | soundproof-rental | `noise-complaint-received-anonymous-letter` |  | 騒音の匿名手紙がポストに入っていたら？心当たりがないときの対応 | 騒音トラブル, 騒音苦情 | `/ja/soundproof-rental/noise-complaint-received-anonymous-letter/` | false |
 | ja | soundproof-rental | `noise-moving-cost-claim` |  | 騒音で引っ越し費用は請求できる？認められる条件と、記録の残し方 | 騒音トラブル, 受忍限度, 判例, 管理会社, 賃貸マンション, 引っ越し | `/ja/soundproof-rental/noise-moving-cost-claim/` | false |
 | ja | soundproof-rental | `owner-renovation-musician-24h-practice-strategy` |  | 「24時間演奏可」物件で差別化する：プロ奏者・音楽講師を長期入居者に変えるオーナー戦略 | 不動産投資, 防音リノベ, 楽器可物件, 音楽講師, 楽器演奏, 24時間演奏可, 長期入居 | `/ja/soundproof-rental/owner-renovation-musician-24h-practice-strategy/` | false |
-| ja | soundproof-rental | `owner-renovation-shibuya-shinjuku-vtuber-strategy` |  | 渋谷・新宿エリアのマンションオーナー向け「VTuber・配信特化型」防音リノベ戦略 | 不動産投資, 防音リノベ, VTuber, 配信・実況, 渋谷, 新宿, 空室対策 | `/ja/soundproof-rental/owner-renovation-shibuya-shinjuku-vtuber-strategy/` | false |
 | ja | soundproof-rental | `pet-noise-soundproof-measures` |  | ペットの騒音は防音だけでは解決しない｜鳴き声・足音の種類別対策と集合住宅での限界 | ペット, 騒音対策, 騒音トラブル, 集合住宅, マンション | `/ja/soundproof-rental/pet-noise-soundproof-measures/` | false |
 | ja | soundproof-rental | `remote-work-bedroom-soundproof` |  | 寝室で仕事をすると眠れない？デスクの向きとパーティションで境界を作る・Web会議の背景 | テレワーク, 在宅ワーク, 寝室, Web会議, パーティション, 背景, 睡眠 | `/ja/soundproof-rental/remote-work-bedroom-soundproof/` | false |
 | ja | soundproof-rental | `remote-work-family-harmony-soundproof` |  | 在宅ワークの音の悩みと防音｜家族の声・Web会議の声漏れ・寝室仕事の対策を整理 | テレワーク, 在宅ワーク, Web会議, 家族, 防音室, パーティション, 寝室 | `/ja/soundproof-rental/remote-work-family-harmony-soundproof/` | false |
