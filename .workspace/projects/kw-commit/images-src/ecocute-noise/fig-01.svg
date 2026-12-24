@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1120" viewBox="0 0 1080 1120" role="img" aria-labelledby="heading note">
+  <rect width="1080" height="1120" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="174" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+  <rect x="48" y="244" width="984" height="350" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+  <rect x="48" y="622" width="984" height="350" rx="28" fill="#241c15" stroke="#4a3b2a" stroke-width="3"/>
+
+  <g fill="none" stroke-linecap="round">
+    <circle cx="109" cy="304" r="17" stroke="#e8d070" stroke-width="5"/>
+    <path d="M92 682h34" stroke="#f4ecdc" stroke-width="5"/>
+    <path d="M88 348h904m-904 76h904m-904 76h904M88 726h904m-904 76h904m-904 76h904M48 1000h984" stroke="#4a3b2a" stroke-width="3"/>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <text id="heading" x="540" y="111" text-anchor="middle" font-size="62">エコキュートの音<tspan x="540" y="177" fill="#e8d070" font-size="56"> 国の調査19件の結果</tspan></text>
+    <g font-size="54">
+      <text x="149" y="324" fill="#e8d070">楽になった例がある</text>
+      <text x="149" y="702">効かなかった例が多い</text>
+    </g>
+    <g font-size="49">
+      <text x="88" y="403">寝る部屋を変える</text>
+      <text x="88" y="479">機械を移す</text>
+      <text x="88" y="555">別の音を小さく流す</text>
+      <text x="88" y="781">耳栓</text>
+      <text x="88" y="857">機械の向きを変える</text>
+      <text x="88" y="933">二重窓など</text>
+    </g>
+    <g font-size="52" text-anchor="end">
+      <g fill="#e8d070">
+        <text x="992" y="403">10件中6件</text>
+        <text x="992" y="479">3件中1件</text>
+        <text x="992" y="555">2件中2件</text>
+      </g>
+      <text x="992" y="781">13件中0件</text>
+      <text x="992" y="857">2件中0件</text>
+      <text x="992" y="933">4件中1件</text>
+    </g>
+    <text id="note" x="540" y="1047" text-anchor="middle" font-size="42" font-weight="400">楽になった件数／試した件数。<tspan x="540" y="1096">困っていた人の申告で、比較実験ではない</tspan></text>
+  </g>
+</svg>
