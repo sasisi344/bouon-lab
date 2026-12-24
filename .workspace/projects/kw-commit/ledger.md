@@ -85,7 +85,7 @@
 | K-41 | エアコン・PC ファンの音 | 録音に入る | — | 0/0 | 0/0 | `creator/aircon-noise-mic`・`streaming-pc-fan-noise-mic` | 足りる | K-36 から送る | — |
 | K-42 | 宅録・歌ってみた 防音 | クローゼット・毛布・頭だけ | 21 | 0/0 | 0/0 | `creator/home-vocal-recording-soundproofing`（2026-12-10 公開） | 新規（公開済み） | 測定は公開14日後 | T-103 |
 | K-43 | 防音マスク・防音マイク | 作り方・自作・ゲーム | 44 | 112/6 | 0/0 | `diy/diy-vocal-soundproof-mask`（7.8） | 加筆済み（12/06） | VR・ゲームの節を足し、VR 記事3本と相互リンク | T-101 |
-| K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | — （カード `reflection-filter`） | 新規 | | T-106 |
+| K-44 | マイク 防音カバー（シールド） | 自作・効果・カラオケ | 9 | 0/0 | 0/0 | `creator/mic-soundproof-cover`（2026-12-24 作成。カード `reflection-filter`） | 新規（済） | | T-106 |
 | K-45 | 配信 防音（賃貸・ワンルーム） | 声漏れ・苦情 | 51 | 2/0 | 22/9 | `creator/streamer-soundproof-room-comprehensive-guide`（75.5） | 保留 | 需要が小さい。総合ガイドを T-111 の分解の候補に（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-111 |
 | K-46 | 配信部屋 賃貸の選び方 | 内見・回線・DTM | 29 | 2/0 | 14/2 | `creator/streamer-soundproof-room-comprehensive-guide`（87.5）。本来は `streamer-rental-selection-guide` | リライト | 本来の受け皿が未登録→T-119（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-119 |
 | K-67 | ポッドキャストの遠隔収録 | 遠隔 収録・遅延・エコー | 1 | — | — | `creator/podcast-remote-recording-delay-echo` | 足りる | サジェスト 2026-12-14（`.workspace/harness/check/2026-12-14-split-round2-suggest.md`）。長文の分解 第2弾・第2波で 2026-12-15 公開（親 `collab-streaming-soundproof-space`） | T-111 |

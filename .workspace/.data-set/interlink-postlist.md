@@ -29,6 +29,7 @@
 | ja | creator | `game-streamer-sound-types` |  | ゲーム実況の騒音を音の種類で分ける｜打鍵音・台パン・叫び声の届く先と効く手段 | 配信・実況, ゲーム実況, キーボード騒音, 打鍵音, 防音対策 | `/ja/creator/game-streamer-sound-types/` | false |
 | ja | creator | `gaming-floor-impact-noise-fix` |  | 台パンは下の階に響いてる？ついやってしまうけど、2,000円くらいから振動を減らしたいなら | 台パン, 足音対策, 床衝撃音, 防振, 衝撃吸収 | `/ja/creator/gaming-floor-impact-noise-fix/` | false |
 | ja | creator | `home-vocal-recording-soundproofing` |  | 宅録の防音は何から？歌ってみたの声漏れを確かめる順番 | 宅録, 歌ってみた, 防音対策, 音漏れ | `/ja/creator/home-vocal-recording-soundproofing/` | false |
+| ja | creator | `mic-soundproof-cover` |  | マイクの防音カバーは効果ある？家で歌いたいけど、声がどこまで小さくなるか不安なら | マイク, 防音カバー, カラオケ, 声漏れ, 防音マイク | `/ja/creator/mic-soundproof-cover/` | false |
 | ja | creator | `microphone-echo-background-noise` |  | マイクの反響を抑えるには？声の響きと生活音の聞き分け方 | 配信・実況, マイク, 反響, 生活音, VRChat | `/ja/creator/microphone-echo-background-noise/` | false |
 | ja | creator | `microphone-noise-causes` |  | マイクのノイズの原因は？ブーン・サー・ガリッの直し方 | マイクノイズ, 配信・実況, 録音環境 | `/ja/creator/microphone-noise-causes/` | false |
 | ja | creator | `podcast-remote-recording-delay-echo` |  | ポッドキャストを遠隔で2人収録するには？遅延とエコーを防ぐ設定と各自録り | 配信・実況, ポッドキャスト, コラボ配信, 遠隔収録, マイク設定, 防音室 | `/ja/creator/podcast-remote-recording-delay-echo/` | false |
