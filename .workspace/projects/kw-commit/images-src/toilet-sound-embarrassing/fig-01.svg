@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1100" viewBox="0 0 1080 1100" role="img" aria-labelledby="heading">
+  <rect width="1080" height="1100" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="129" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+
+  <g fill="#241c15" stroke="#4a3b2a" stroke-width="3">
+    <rect x="48" y="207" width="984" height="238" rx="28"/>
+    <rect x="48" y="513" width="984" height="238" rx="28"/>
+    <rect x="48" y="819" width="984" height="238" rx="28"/>
+  </g>
+
+  <g stroke="#d4af37" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 463v30m-12-12 12 12 12-12M540 769v30m-12-12 12 12 12-12"/>
+  </g>
+
+  <g fill="#2e241b">
+    <circle cx="165" cy="326" r="76"/>
+    <circle cx="165" cy="632" r="76"/>
+    <circle cx="165" cy="938" r="76"/>
+    <rect x="846" y="230" width="158" height="54" rx="15"/>
+    <rect x="914" y="536" width="90" height="54" rx="15"/>
+    <rect x="914" y="842" width="90" height="54" rx="15"/>
+  </g>
+
+  <g fill="none" stroke="#e8d070" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Side view of the toilet, with a sheet at the bowl's water surface. -->
+    <g transform="translate(107 268)">
+      <rect x="6" y="7" width="30" height="47" rx="5"/>
+      <path d="M18 54v19l-5 39h62v-10l-12-13c24-4 39-18 45-37H36M35 52h76"/>
+      <path d="M44 68h42" stroke="#d4af37"/>
+      <path d="m48 67 7-6h26l-6 6Z" fill="#f4ecdc" stroke="#f4ecdc" stroke-width="2"/>
+    </g>
+    <!-- Front view of the door and the ventilation gap below the leaf. -->
+    <g transform="translate(107 574)">
+      <path d="M16 112V6h84v106M24 102V14h68v88ZM7 113h102"/>
+      <path d="M74 64h9M33 107h50" stroke="#d4af37" stroke-width="4"/>
+    </g>
+    <!-- TV screen and stand. -->
+    <g transform="translate(107 880)">
+      <rect x="5" y="22" width="106" height="68" rx="6"/>
+      <path d="M58 90v17m-23 0h46"/>
+    </g>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <text id="heading" x="540" y="129" text-anchor="middle" font-size="62" fill="#e8d070">トイレの音を減らす順番</text>
+    <g text-anchor="middle" font-size="39" fill="#e8d070">
+      <text x="925" y="271">家・外</text>
+      <text x="959" y="577">家</text>
+      <text x="959" y="883">家</text>
+    </g>
+    <g font-size="53" fill="#e8d070">
+      <text x="265" y="297">1 出る音を小さくする</text>
+      <text x="265" y="603">2 漏れる音を減らす</text>
+      <text x="265" y="909">3 目立たなくする</text>
+    </g>
+    <g font-size="46">
+      <text x="265" y="360">紙を敷く・便器の壁に当てる・<tspan x="265" y="413">ゆっくり出す</tspan></text>
+      <text x="265" y="666">ドアの横と上に隙間テープ</text>
+      <text x="265" y="719">下は換気のため残す</text>
+      <text x="265" y="977">リビング側でテレビや音楽を流す</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1130" viewBox="0 0 1080 1130" role="img" aria-labelledby="heading note">
+  <rect width="1080" height="1130" fill="#17120e"/>
+  <rect x="48" y="42" width="984" height="162" rx="28" fill="#241c15" stroke="#d4af37" stroke-width="3"/>
+
+  <g fill="#241c15" stroke="#4a3b2a" stroke-width="3">
+    <rect x="48" y="234" width="984" height="196" rx="28"/>
+    <rect x="48" y="506" width="984" height="196" rx="28"/>
+    <rect x="48" y="778" width="984" height="196" rx="28"/>
+  </g>
+  <g fill="none" stroke="#d4af37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 450v36m-13-13 13 13 13-13M540 722v36m-13-13 13 13 13-13"/>
+  </g>
+
+  <g fill="#2e241b">
+    <circle cx="151" cy="332" r="69"/>
+    <circle cx="151" cy="604" r="69"/>
+    <circle cx="151" cy="876" r="69"/>
+  </g>
+  <g fill="none" stroke="#e8d070" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Three floors with the upper level highlighted. -->
+    <g transform="translate(101 280)">
+      <path d="M9 98V5h82v93M2 98h96M9 37h82M9 68h82"/>
+      <path d="M12 8h76v26H12z" fill="#4a3b2a" stroke="none"/>
+      <path d="M27 21h10m13 0h10m13 0h5M27 52h10m13 0h10m13 0h5M27 83h10m13 0h10m13 0h5"/>
+    </g>
+    <!-- Side view of a toilet, with a sheet above the water line. -->
+    <g transform="translate(96 553)">
+      <rect x="5" y="6" width="29" height="39" rx="5"/>
+      <path d="M15 45v16l-5 38h59v-11L59 76c22-4 39-16 45-33H34m0 0h73"/>
+      <path d="M43 60h42" stroke="#d4af37"/>
+      <path d="m46 55 7-7h28l-7 7Z" fill="#f4ecdc" stroke="#f4ecdc" stroke-width="2"/>
+    </g>
+    <!-- Wall-mounted hand dryer and its downward airflow. -->
+    <g transform="translate(101 829)">
+      <path d="M16 52V19a10 10 0 0 1 10-10h48a10 10 0 0 1 10 10v33c0 7-9 13-18 13H34c-9 0-18-6-18-13Z"/>
+      <path d="M36 56h28M42 25h16"/>
+      <path d="M33 78v12m17-12v19m17-19v12" stroke="#d4af37"/>
+    </g>
+  </g>
+
+  <g font-family="BIZ UDPGothic, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" font-weight="700" fill="#f4ecdc" xml:lang="ja">
+    <text id="heading" x="540" y="109" text-anchor="middle" font-size="58">会社・学校のトイレ<tspan x="540" y="171" font-size="53" fill="#e8d070"> 気づかれにくくする順番</tspan></text>
+    <g font-size="54" fill="#e8d070">
+      <text x="245" y="319">1 場所と時間を選ぶ</text>
+      <text x="245" y="591">2 出る音を小さくする</text>
+      <text x="245" y="863">3 残りを周りの音で隠す</text>
+    </g>
+    <g font-size="46">
+      <text x="245" y="380">人の少ない階・混む前後の時間</text>
+      <text x="245" y="652">水面に紙を敷く・ゆっくり出す</text>
+      <text x="245" y="924">装置・流す音・手を乾かす機械</text>
+    </g>
+    <path d="M48 1004h984" stroke="#4a3b2a" stroke-width="3"/>
+    <text id="note" x="540" y="1054" text-anchor="middle" font-size="41" font-weight="400">お腹をこわした日は、<tspan x="540" y="1103">隠すより間に合うことを優先</tspan></text>
+  </g>
+</svg>
