@@ -6,4 +6,4 @@
 
 | ID | 日付 | 書いた人 | 内容（1〜2行） | 処置 |
 |---|---|---|---|---|
-| I-87 | 12/17 | hq | 費用記事の残り: ①施工会社6社の公表価格は knowledge に表にした（12/25、`knowledge/places/soundproof-construction-public-prices.md`）②照合で見つけた記事2本（`money/soundproof-reform-cost-by-tatami`・`money/custom-home-soundproof-price-guide`）の直し: 6畳の管楽器は防音工事の匠・D.S.P も公表している（今は1社だけ）、6畳のドラムは D.S.P も公表、「どの会社も〜万円から」はリブテック・創和防音に当てはまらない、バドシーンの税の表記は公式の中で食い違う ③費用一覧の改修案 `.workspace/_draft/ready-2026-12-17/`（未公開。テンプレートの変更で承認が要る） | 未処置（①は済み。②③はユーザーの承認待ち） |
+| I-87 | 12/17 | hq | 費用記事の残り: 費用一覧の改修案 `.workspace/_draft/ready-2026-12-17/`（未公開。テンプレートの変更で承認が要る）。公表価格の表と、記事2本の直しは 12/25 に済み（→ `records/2026-12-25-I-87-reform-price-fix.md`） | 未処置（改修案はユーザーの承認待ち） |
