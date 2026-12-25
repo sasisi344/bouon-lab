@@ -6,4 +6,4 @@
 
 | ID | 日付 | 書いた人 | 内容（1〜2行） | 処置 |
 |---|---|---|---|---|
-| I-87 | 12/17 | hq | 費用4記事は 12/17 に公開。旅館の記事（T-132）も 12/17 に公開。費用一覧の改修案は `.workspace/_draft/ready-2026-12-17/` にある（未公開。手順は同じ場所の README）。残り: ①by-tatami・custom-home が頼る施工会社6社の公表価格（2026年10月確認）を knowledge の表にする（期限 2027-01）②出典のない「＋20万円前後」を `soundproof-room/million-yen-soundproof-room-professional`・`buy-home-with-soundproof-room` から外すか出典を付ける ③カード `danbocchi-standard` の価格欄（¥96,100〜、公式は 83,500円・送料別）を見直す。旧ブランチ `hq/money-publish-1207` の I-67 から移した | 未処置。**12/23: ②③は修正して公開（`.workspace/codex/reports/2026-12-22-I-87.md`）。残りは①の6社の価格表だけ** |
+| I-87 | 12/17 | hq | 費用記事の残り: ①施工会社6社の公表価格は knowledge に表にした（12/25、`knowledge/places/soundproof-construction-public-prices.md`）②照合で見つけた記事2本（`money/soundproof-reform-cost-by-tatami`・`money/custom-home-soundproof-price-guide`）の直し: 6畳の管楽器は防音工事の匠・D.S.P も公表している（今は1社だけ）、6畳のドラムは D.S.P も公表、「どの会社も〜万円から」はリブテック・創和防音に当てはまらない、バドシーンの税の表記は公式の中で食い違う ③費用一覧の改修案 `.workspace/_draft/ready-2026-12-17/`（未公開。テンプレートの変更で承認が要る） | 未処置（①は済み。②③はユーザーの承認待ち） |

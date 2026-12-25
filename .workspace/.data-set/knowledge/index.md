@@ -1,18 +1,18 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-23）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-25）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 27 | 13 |
-| methods | 22 | 17 |
-| places | 13 | 13 |
-| products | 35 | 29 |
+| methods | 26 | 21 |
+| places | 15 | 15 |
+| products | 38 | 32 |
 | reviews | 9 | 9 |
-| rules | 15 | 15 |
-| serp | 16 | 0 |
+| rules | 16 | 16 |
+| serp | 17 | 0 |
 
 期限切れの事実: 9件
 
@@ -38,7 +38,7 @@
 | bl-data-db-familiar-sound-scale | `data/db-familiar-sound-scale.md` | dBの大きさを身近な空間で例える基準（正本） |  | 旧メモ（出典URLあり・表なし） | 未確認 |
 | bl-data-hamamatsu-rental-2026-12 | `data/hamamatsu-rental-2026-12.md` | 静岡県浜松市の「防音」の賃貸の掲載件数・区ごとの家賃相場・2024年の区の再編（ニフティ不動産・LIFULL HOME'S・浜松市、2026-12-15 確認） | 浜松市 防音 物件, 浜松市 防音 賃貸, 浜松 楽器可 賃貸, 浜松 防音室 賃貸, 浜松市 家賃相場, 浜松市中央区 家賃相場, 浜松市浜名区 家賃相場, 浜松市 区 再編, 浜北区 浜名区 | 事実の表（7行） | 2026-12-15 |
 | bl-data-instrument-unit-guideline | `data/instrument-unit-guideline.md` | 楽器別の防音室（ユニット）の目安 — 記事で使う数字の正本 |  | 旧メモ（出典URLあり・表なし） | 未確認 |
-| bl-data-musision-rent-props-2026-12 | `data/musision-rent-props-2026-12.md` | ミュージション公式の物件一覧の賃料レンジと、SUUMO の区市別の家賃相場（2026-12-14 確認） | ミュージション 家賃, ミュージション 川越, ミュージション 登戸, ミュージション 下北沢, 防音賃貸 家賃相場 一般賃貸, 防音プレミアム, SUUMO 家賃相場 | 事実の表（17行） | 2026-12-14 |
+| bl-data-musision-rent-props-2026-12 | `data/musision-rent-props-2026-12.md` | ミュージション公式の物件一覧の賃料レンジと、SUUMO の区市別の家賃相場（2026-12-14 確認） | ミュージション 家賃, ミュージション 川越, ミュージション 登戸, ミュージション 下北沢, 防音賃貸 家賃相場 一般賃貸, 防音プレミアム, SUUMO 家賃相場 | 事実の表（20行） | 2026-12-25 |
 | bl-data-noise-complaint-statistics | `data/noise-complaint-statistics.md` | 騒音の苦情件数の推移と発生源の内訳（環境省「騒音規制法等施行状況調査」令和元〜6年度） | 騒音 苦情件数, 騒音 苦情件数 推移, 騒音苦情 件数, 騒音 苦情件数 ランキング, 騒音規制法等施行状況調査, 騒音 苦情 発生源, 家庭生活 騒音 苦情 割合 | 事実の表（12行） | 2026-12-15 |
 | bl-data-regional-city-area-facts-2026-12 | `data/regional-city-area-facts-2026-12.md` | 地方都市の積雪・寒さ・震度と、新幹線などの所要時間（気象庁の平年値・過去の地震・JR の時刻表、2026-12-14 確認） | 金沢 積雪, 新潟 積雪, 札幌 積雪 最低気温, 熊本地震 震度7, 阪神淡路大震災 神戸 震度, 金沢 東京 新幹線 所要時間, 博多 熊本 新幹線 32分, 東京 新潟 1時間29分, 岡山 新大阪 新幹線 | 事実の表（8行） | 2026-12-14 |
 | bl-data-regional-city-portal-counts-2026-12 | `data/regional-city-portal-counts-2026-12.md` | 地方7都市の「防音」「楽器相談可」の賃貸の掲載件数（ニフティ不動産・エイブル、2026-12-14 確認） | 金沢 防音 賃貸 件数, 岡山 楽器相談可 件数, 熊本 楽器相談可, 広島 楽器可 賃貸 件数, 神戸 楽器相談可, 新潟 防音 賃貸 件数, 札幌 楽器相談可 賃貸, ニフティ不動産 防音, エイブル 楽器相談可 | 事実の表（15行） | 2026-12-14 |
@@ -62,6 +62,7 @@
 
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
+| bl-methods-alc-structure-sound-insulation | `methods/alc-structure-sound-insulation.md` | ALC（気泡コンクリート）の壁の透過損失と、構造別の遮音の目安 | ALC 防音, 気泡コン 防音, 鉄骨 ALC, 軽量気泡コンクリート 遮音, RC 鉄骨 違い 防音 | 事実の表（6行） | 2026-12-24 |
 | bl-methods-analysis-hometheater-karaoke-design | `methods/analysis-hometheater-karaoke-design.md` | ホームシアター×カラオケ 両立防音設計 統合データ |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-physics-diy-acoustics | `methods/analysis-physics-diy-acoustics.md` | Research Analysis: Physics of DIY Soundproofing & Scientific Misconceptions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-needs-infrastructure | `methods/analysis-streamer-needs-infrastructure.md` | Research Analysis: Streamer Needs & Strategic Infrastructure 2026 |  | 旧メモ（出典なし） | 未確認 |
@@ -69,6 +70,8 @@
 | bl-methods-co2-ventilation-calculation | `methods/co2-ventilation-calculation.md` | 防音室の CO2 試算に使う前提（外気の濃度・1人の呼出量・換気量の考え方） | CO2 試算, 呼出量, 0.022, 必要換気量 30㎥, 外気 420ppm, 防音室 酸欠 計算 | 事実の表（2行） | 2026-12-10 |
 | bl-methods-curtain-sound-terms-and-claims | `methods/curtain-sound-terms-and-claims.md` | カーテンの「遮音」「防音」の言葉と、遮音性能の表示（○dB・○％）の根拠・試験方法 | 遮音カーテン 防音カーテン 違い, 遮音 防音 吸音 違い, カーテン ○%カット, カーテン 遮音 試験方法, JIS L 1055, JIS A 1416 カーテン, 遮光1級 基準 | 事実の表（11行） | 2026-12-10 |
 | bl-methods-d-value-db-basics | `methods/d-value-db-basics.md` | D値（遮音等級）と dB（音圧レベル）の違い・室間音圧レベル差の決まり方 | D値 dB 違い, D値とは, 遮音等級, 室間音圧レベル差, 空気音遮断性能, 音圧レベル, デシベル, 音響透過損失 違い, Dr値 カタログ値 | 事実の表（5行） | 2026-12-15 |
+| bl-methods-dtm-home-monitoring-rental | `methods/dtm-home-monitoring-rental.md` | 自宅 DTM のスピーカー音量の目安と、賃貸の契約での扱い | DTM 防音, DTM 賃貸, モニタースピーカー 音量, 楽器不可 DTM, 宅録 賃貸 | 事実の表（6行） | 2026-12-24 |
+| bl-methods-ecocute-noise | `methods/ecocute-noise.md` | エコキュートの運転音（消費者事故調の19件・据付けガイドブック・運転音の仕様・昼間の沸き上げ） | エコキュート 騒音, エコキュート うるさい, エコキュート 低周波, エコキュート 距離, エコキュート 防音壁, ヒートポンプ給湯機, 据付けガイドブック, 参照値 | 事実の表（12行） | 2026-12-25 |
 | bl-methods-floor-impact-sound-rating | `methods/floor-impact-sound-rating.md` | 床材・マットの床衝撃音低減性能（ΔLL・ΔLH 等級）と軽い音・重い音 | ΔLL, ΔL等級, 軽量床衝撃音, 重量床衝撃音, 床材の遮音表示 | 事実の表（9行） | 2026-11-27 |
 | bl-methods-glass-wool-sound-insulation | `methods/glass-wool-sound-insulation.md` | グラスウールの吸音と間仕切り壁の遮音 | グラスウールの遮音性能, グラスウール32K, 透過損失, GW | 事実の表（7行） | 2026-11-29 |
 | bl-methods-key-noise-keyboard-piano | `methods/key-noise-keyboard-piano.md` | キーボード・電子ピアノの打鍵音と振動（静音スイッチの仕組み、メーカーが案内するマットと置き場所） | 打鍵音, キーボード カタカタ音, 静音赤軸, 電子ピアノ 打鍵音, 電子ピアノ マット, 固体伝播音, コトコト | 事実の表（8行） | 2026-12-15 |
@@ -80,14 +83,11 @@
 | bl-methods-silent-speech-interface-research | `methods/silent-speech-interface-research.md` | Research Analysis: Silent Speech Interface (SSI) & Next-Gen Streaming |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-small-soundproof-box | `methods/small-soundproof-box.md` | 小さな防音ボックス（機器を入れる箱）の仕組み・実例・隙間と熱の注意 | 防音ボックス, 防音箱, 防音ボックス 自作, 防音ボックス 小型, 防音ボックス 卓上, コンプレッサー 防音ボックス, 隙間 音漏れ, 側路伝搬 | 事実の表（5行） | 2026-12-15 |
 | bl-methods-streaming-audio-mic-level-placement | `methods/streaming-audio-mic-level-placement.md` | 配信の音質を上げる基本（マイクと口の距離・入力レベル・反響・ノイズ抑制・音声ビットレート） | 配信 音質 上げる, 配信 音質 悪い, マイク 距離, マイク 口 距離, OBS メーター 色, OBS ノイズ抑制, Windows マイク レベル, 音声ビットレート, ポップガード, マイク 後ろ 枕 | 事実の表（10行） | 2026-12-15 |
+| bl-methods-toilet-sound-privacy | `methods/toilet-sound-privacy.md` | トイレの音（気にする人の割合・擬音装置・ぽちゃん音の仕組み・ドアの隙間と換気） | トイレ 音 漏れ, トイレ 音 リビング, トイレ 音 恥ずかしい, 音姫 意味ない, 擬音装置, 排泄音, トイレ ドア 隙間, アンダーカット, 音配慮ドア | 事実の表（17行） | 2026-12-25 |
 | bl-methods-vibration-isolator-resonance | `methods/vibration-isolator-resonance.md` | 防振ゴムが効く条件（ばね定数・固有振動数・共振） | 防振ゴム 選び方, 振動伝達率, 固有振動数, 共振, 防振マット 効果, ばね定数 | 事実の表（3行） | 2026-12-15 |
 | bl-methods-vrchat-mic-settings | `methods/vrchat-mic-settings.md` | VRChat のマイク設定（ノイズ抑制・ミュート）と V睡 の Wiki、MuAuto | VRChat マイク, ノイズ抑制, 自動ミュート, V睡, VR睡眠, MuAuto, マイク 設定 | 事実の表（18行） | 2026-12-13 |
 | bl-methods-white-noise-sleep | `methods/white-noise-sleep.md` | ホワイトノイズ・ピンクノイズと睡眠（研究の結果、音量、乳幼児用マシンの測定、iPhone の純正機能） | ホワイトノイズ, ピンクノイズ, ブラウンノイズ, ホワイトノイズ 睡眠, ホワイトノイズ 音量, ホワイトノイズ 赤ちゃん, ホワイトノイズマシン, バックグラウンドサウンド, マスキング 睡眠 | 事実の表（8行） | 2026-12-23 |
 | bl-methods-window-sound-insulation | `methods/window-sound-insulation.md` | 窓・内窓の遮音（T等級・共鳴透過・コインシデンス・空気層・ガラスの種類） | 内窓 防音, 二重窓 防音, 遮音等級, T-1, T-2, T-3, T-4, T値, サッシ 遮音, 共鳴透過, コインシデンス効果, 複層ガラス 防音, 合わせガラス 防音 | 事実の表（19行） | 2026-11-30 |
-| bl-methods-dtm-home-monitoring-rental | `methods/dtm-home-monitoring-rental.md` | 自宅 DTM のスピーカー音量の目安と、賃貸の契約での扱い | DTM 防音, DTM 賃貸, モニタースピーカー 音量, 楽器不可 DTM, 宅録 賃貸 | 事実の表（4行） | 2026-12-24 |
-| bl-methods-alc-structure-sound-insulation | `methods/alc-structure-sound-insulation.md` | ALC（気泡コンクリート）の壁の透過損失と、構造別の遮音の目安 | ALC 防音, 気泡コン 防音, 鉄骨 ALC, RC 鉄骨 違い 防音 | 事実の表（6行） | 2026-12-24 |
-| bl-methods-toilet-sound-privacy | `methods/toilet-sound-privacy.md` | トイレの音（気にする人の割合・擬音装置・ぽちゃん音の仕組み・ドアの隙間と換気） | トイレ 音 漏れ, 音姫 意味ない, 排泄音, トイレ ドア 隙間 | 事実の表（17行） | 2026-12-25 |
-| bl-methods-ecocute-noise | `methods/ecocute-noise.md` | エコキュートの運転音（消費者事故調の19件・据付けガイドブック・運転音の仕様・昼間の沸き上げ） | エコキュート 騒音, エコキュート 低周波, エコキュート 距離, 防音壁 | 事実の表（12行） | 2026-12-25 |
 
 ## places
 
@@ -100,13 +100,14 @@
 | bl-places-net-cafe-noise | `places/net-cafe-noise.md` | ネットカフェの音（快活CLUB の席と部屋の種類・鍵付個室は完全防音ではない・席の移動） | ネットカフェ うるさい, ネットカフェ 隣 うるさい, ネットカフェ いびき, ネットカフェ いびき うるさい, ネットカフェ 個室 いびき, ネカフェ 隣 うるさい, 快活クラブ うるさい, 快活クラブ 鍵付き個室 うるさい, 快活クラブ 防音個室 うるさい, ネットカフェ 耳栓 | 事実の表（4行） | 2026-12-20 |
 | bl-places-office-sound-leakage | `places/office-sound-leakage.md` | オフィスと会議室の音（漏れる場所の調査例・工事の費用の目安・話し声の調査・事務所衛生基準規則） | 会議室 音漏れ, オフィス 話し声, 欄間, 天井裏, サウンドマスキング, スピーチプライバシー | 事実の表（9行） | 2026-12-16 |
 | bl-places-regional-city-music-spots-2026-12 | `places/regional-city-music-spots-2026-12.md` | 地方都市の音楽大学・練習場所・音楽イベント（広島・倉敷・札幌・金沢・新潟、2026-12-14 確認） | エリザベト音楽大学, くらしき作陽大学 音楽学部, 札幌大谷大学 音楽学科, 金沢市民芸術村 ミュージック工房, 島村楽器 かほく 練習室, 新潟ジャズストリート, 金沢 楽器 練習 24時間 | 事実の表（8行） | 2026-12-14 |
+| bl-places-shared-soundproof-room-rentals | `places/shared-soundproof-room-rentals.md` | 共用部に防音室・音楽スタジオがある賃貸の例（料金・時間・予約） | 共用 防音室, 共用部 防音室, スタジオ付き 賃貸, LUMIEC KAMEIDO, ルミークカメイド, 音楽マンション, OTOWA神戸元町 | 事実の表（7行） | 2026-12-24 |
 | bl-places-sharehouse-music-bouon | `places/sharehouse-music-bouon.md` | 防音室・楽器OKのシェアハウス（シェアクリップ東京の楽器OK特集・オークハウス・MUSIC HOUSE 鶴橋・otowa 小竹向原） | シェアハウス 防音室, 防音室付き シェアハウス, 楽器可 シェアハウス, MUSIC HOUSE, otowa, シェアクリップ, オークハウス 音楽 | 事実の表（16行） | 2026-12-10 |
+| bl-places-soundproof-construction-public-prices | `places/soundproof-construction-public-prices.md` | 防音工事の専門会社6社の公表価格（防音室リフォーム、畳数・用途別） | 防音室 リフォーム 費用, 防音工事 費用, 防音室 工事 6畳, D.S.Pコーポレーション, バドシーン, 環境スペース, リブテック, 防音工事の匠, 創和防音 | 事実の表（16行） | 2026-12-25 |
 | bl-places-soundproof-rental-brands-insulation | `places/soundproof-rental-brands-insulation.md` | 防音賃貸ブランド（ラシクラス・音楽マンション）の遮音性能の示し方 | ラシクラス 遮音, ラシクラス 80dB, ラシクラス うるさい, 音楽マンション 越野建設, 防音賃貸 ブランド 比較 遮音 | 事実の表（3行） | 2026-12-15 |
 | bl-places-soundproof-room-loan-terms | `places/soundproof-room-loan-terms.md` | 防音室のローン・分割払い（販売店のショッピングクレジット・残価設定型・カード分割・工事の提携ローン）の公開条件 | 防音室 ローン, 防音室 分割払い, 防音室 分割, 島村楽器 防音室 ローン, 島村楽器 無金利, ヤマハ 防音室 ローン, ヤマハ 防音室 分割払い, カワイ 防音室 分割払い, 防音室 リフォーム ローン, 残価設定型クレジット 防音室 | 事実の表（6行） | 2026-12-15 |
 | bl-places-train-earphone-sound-leak | `places/train-earphone-sound-leak.md` | 電車でのイヤホンの音漏れ（迷惑行為の調査・オープンイヤーの漏れ方・iPhone の音量の上限） | 電車 イヤホン 音漏れ, 音漏れ 心配, オープンイヤー 音漏れ, イヤーカフ 音漏れ, 骨伝導 音漏れ, ヘッドホン 音漏れ 迷惑, 大きな音量を低減, ヘッドフォン通知 | 事実の表（7行） | 2026-12-18 |
 | bl-places-train-plane-surrounding-noise | `places/train-plane-surrounding-noise.md` | 新幹線・電車・飛行機で周りの音が気になるとき（S Work車両・機内のワイヤレスイヤホン・ノイズキャンセリングの効く音・機内の音の大きさ） | 新幹線 うるさい, 新幹線 うるさい時, 飛行機 うるさい席, 新幹線 耳栓, 飛行機 耳栓 効果, S Work車両, 新幹線 通話, 機内 ワイヤレスイヤホン, ノイズキャンセリング 人の声, 機内 騒音 dB | 事実の表（8行） | 2026-12-20 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
-| bl-places-shared-soundproof-room-rentals | `places/shared-soundproof-room-rentals.md` | 共用部に防音室・音楽スタジオがある賃貸の例（料金・時間・予約） | 共用 防音室, スタジオ付き 賃貸, LUMIEC KAMEIDO, 音楽マンション | 事実の表（7行） | 2026-12-24 |
 
 ## products
 
@@ -118,6 +119,7 @@
 | bl-products-danbocchi-otodasu-price-shipping | `products/danbocchi-otodasu-price-shipping.md` | だんぼっち・OTODASU II の価格と送料・配送の条件 | だんぼっち 価格, だんぼっち 送料, OTODASU 価格, OTODASU 送料, オトダス 価格, 簡易防音室 値段, 階上げ配送 | 事実の表（12行） | 2026-12-07 |
 | bl-products-danbocchi-otodasu-size-ventilation | `products/danbocchi-otodasu-size-ventilation.md` | だんぼっち（スタンダード）・OTODASU II・DX110 の内寸・換気・価格 | だんぼっち 内寸, OTODASU 内寸, 簡易防音室 サイズ, 換気ファン, 簡易防音室 暑さ, だんぼっち 価格, OTODASU DX110, 簡易防音室 価格 | 事実の表（20行） | 2026-12-15 |
 | bl-products-diy-box-light-boards | `products/diy-box-light-boards.md` | 小さな防音ボックスに使う軽い板（プラダン・MDF）の重さと面密度 | プラダン 重さ, プラダン 面密度, MDF 重さ, MDF 面密度, 100均 MDF, 防音ボックス 材料, 防音ボックス 自作 100均 | 事実の表（4行） | 2026-12-15 |
+| bl-products-dog-soundproof-cage | `products/dog-soundproof-cage.md` | 犬の防音ケージ（音の減り方・換気・温度・犬の負担・利用者の声） | 犬 防音 ケージ, 犬 防音室, 防音ケージ 酸欠, 防音ケージ 効果, 防音ケージ レンタル, 犬小屋レンタくん, 犬小屋製作工房K, だんぼっちワン, 老犬 夜鳴き 防音 | 事実の表（8行） | 2026-12-24 |
 | bl-products-fifine-k688ct | `products/fifine-k688ct.md` | FIFINE AmpliTank K688CT（USB/XLR ダイナミックマイク・CS1 ブームアーム付き）の仕様 | K688CT, FIFINE K688CT, フィフィン K688CT, AmpliTank K688CT, FIFINE アーム付きマイク, K688, B0DNJGTMBK | 事実の表（18行） | 2026-12-15 |
 | bl-products-floor-soundproof-mat | `products/floor-soundproof-mat.md` | 床の防音マット（置き敷きのタイルカーペット・ラグ）の仕様と価格 | 静床ライト, 静床プレミア, MUTE 防音専科, 防音タイルカーペット, 床 防音マット | 事実の表（16行） | 2026-11-27 |
 | bl-products-gaming-soundproof-masks | `products/gaming-soundproof-masks.md` | ゲーミング防音マスク（Metadox VEKTA）の公表値と、検索上位が紹介する自作例 | ゲーミング防音マスク, 防音マスク ゲーム, VEKTA, Metadox, PHASMA, OMBRA, 防音マスク 自作 100均 | 事実の表（6行） | 2026-12-15 |
@@ -128,7 +130,7 @@
 | bl-products-logicool-m240-silent | `products/logicool-m240-silent.md` | ロジクール M240 Silent（静音マウス、SilentTouch）のクリック音の公表値と価格 | 静音マウス, M240, M240 Silent, SilentTouch, サイレントタッチ, ロジクール 静音マウス, クリック音 90% | 事実の表（2行） | 2026-12-15 |
 | bl-products-meta-quest-3-audio | `products/meta-quest-3-audio.md` | Meta Quest 3・3S の音の出口（スピーカー・イヤホン端子・Bluetooth）と外付けマイク | Quest 3 音漏れ, Quest3 スピーカー, Quest3 イヤホン, Quest 3S イヤホン, Quest3 外付けマイク, メタクエスト3 音 | 事実の表（9行） | 2026-12-13 |
 | bl-products-mic-shield-aokeo-halo | `products/mic-shield-aokeo-halo.md` | Aokeo のマイク用リフレクションフィルター（シールド） | リフレクションフィルター, マイクシールド, Aokeo Halo, マイク反射フィルター | 事実の表（1行） | 2026-12-06 |
-| bl-products-mic-soundproof-cover | `products/mic-soundproof-cover.md` | マイクの防音カバー・カップ型の防音マイク（ヴォイシーズ、ミュートマイク2 Plus、一人deカラオケ、ホリの Switch 用） | マイク 防音カバー, 防音マイク カラオケ, ヴォイシーズ, Voicease, ミュートマイク2 Plus, 一人deカラオケDX, マイクカバー for Nintendo Switch |
+| bl-products-mic-soundproof-cover | `products/mic-soundproof-cover.md` | マイクの防音カバー・カップ型の防音マイク（ヴォイシーズ、ミュートマイク2 Plus、一人deカラオケ、ホリの Switch 用） | マイク 防音カバー, 防音マイク カラオケ, ヴォイシーズ, Voicease, ミュートマイク2 Plus, 一人deカラオケDX, マイクカバー for Nintendo Switch | 事実の表（8行） | 2026-12-24 |
 | bl-products-nitori-soundproof-curtain | `products/nitori-soundproof-curtain.md` | ニトリの遮音カーテン3商品（コーティング77・RD-002・隙間ブロック RD120）の表示価格・重さ・遮音の説明 | ニトリ 防音カーテン, ニトリ 遮音カーテン, コーティング77, RD-002, 隙間ブロック, RD120, 遮光1級 遮音 カーテン | 事実の表（16行） | 2026-12-16 |
 | bl-products-podcast-two-input-audio-interfaces | `products/podcast-two-input-audio-interfaces.md` | 2人収録に使う2入力のオーディオインターフェース（Focusrite Scarlett 2i2 4th Gen・Behringer UMC202HD・Steinberg UR22C・Audient EVO 4）の公式仕様 | オーディオインターフェース 2入力, Scarlett 2i2, スカーレット 2i2, UMC202HD, UR22C, URX22C, EVO 4, ポッドキャスト オーディオインターフェース, 2人収録 機材 | 事実の表（24行） | 2026-12-15 |
 | bl-products-product_specifications | `products/product_specifications.md` | Technical Specifications for Soundproofing Products |  | 旧メモ（出典なし） | 未確認 |
@@ -149,7 +151,6 @@
 | bl-products-vr-floor-mat-candidates | `products/vr-floor-mat-candidates.md` | VR のプレイエリアに敷くマットの候補（防振ゴムマット・防音マット・VR 用プレイマット） | VR マット, 防振ゴムマット, ゴムマット 10mm, 防音マットZS, VR プレイマット, DEVASO VR マット | 事実の表（9行） | 2026-12-06 |
 | bl-products-window-work-scope | `products/window-work-scope.md` | 窓の工事の3種類（内窓を足す・ガラスだけ交換・外窓交換のカバー工法）の呼び方・工事の範囲・工期の目安（YKK AP・LIXIL 公式） | 内窓 ガラス交換 外窓交換 違い, カバー工法, かんたんマドリモ, リプラス, インプラス, ウチリモ, アタッチメント付複層ガラス, 窓リフォーム 工事 範囲, 窓 工期 | 事実の表（11行） | 2026-12-14 |
 | bl-products-yamaha-avitecs-cefine-ns-price | `products/yamaha-avitecs-cefine-ns-price.md` | ヤマハ防音室アビテックス セフィーネNSの価格（新品・カスタムベース・組立費・中古・レンタル） | セフィーネNS, アビテックス, AVITECS, ヤマハ 防音室 価格, ヤマハ防音室 値段, 音レント | 事実の表（79行）・期限切れ3 | 2026-12-17 |
-| bl-products-dog-soundproof-cage | `products/dog-soundproof-cage.md` | 犬の防音ケージ（音の減り方・換気・温度・犬の負担・利用者の声） | 犬 防音 ケージ, 防音ケージ 酸欠, 防音ケージ レンタル, 老犬 夜鳴き 防音 | 事実の表（8行）＋試算 | 2026-12-24 |
 
 ## reviews
 
@@ -170,6 +171,7 @@
 | ID | ファイル | 題 | 別名 | 状態 | 確認日 |
 |---|---|---|---|---|---|
 | bl-rules-co2-oxygen-standards | `rules/co2-oxygen-standards.md` | 二酸化炭素・一酸化炭素・酸素の基準（建築物衛生法・事務所衛生基準規則・酸素欠乏症等防止規則・許容濃度） | CO2 1000ppm, 二酸化炭素 基準, 建築物衛生法 管理基準, 事務所衛生基準規則, 一酸化炭素 50ppm, 酸素欠乏 18%, 許容濃度 5000ppm, 防音室 酸欠 基準 | 事実の表（7行） | 2026-12-10 |
+| bl-rules-defense-airfield-house-soundproofing | `rules/defense-airfield-house-soundproofing.md` | 防衛省の住宅防音工事（厚木飛行場の区域見直しと、ほかの飛行場の対象時期） | 厚木基地 防音工事, 住宅防音工事, 住宅防音工事 希望届, 基地 騒音 補助金, 第一種区域, 横田基地 防音工事, 岩国 防音工事 | 事実の表（13行） | 2026-12-24 |
 | bl-rules-floor-live-load-180kg | `rules/floor-live-load-180kg.md` | 住宅の居室の床の積載荷重（建築基準法施行令 第85条。「180kg/㎡」の根拠） | 積載荷重, 180kg, 床の耐荷重, 令85条, 1800N | 事実の表（3行） | 2026-12-10 |
 | bl-rules-google-search-operators-2026-12 | `rules/google-search-operators-2026-12.md` | Google 検索の演算子（OR・-・site:・after:・intitle:・数値の範囲 ..・loc: ほか）の公式の説明 | Google 検索演算子, 検索演算子 OR 大文字, -site: 書き方, after: 日付, intitle:, 数値範囲 .., loc: location:, ウェブ検索の精度を高める, Google 検索の結果を絞り込む | 事実の表（11行） | 2026-12-14 |
 | bl-rules-living-noise-accused | `rules/living-noise-accused.md` | 生活騒音を言われた側が使う公的な資料（規制の有無・生活音の大きさ・騒音計の貸し出し） | 生活騒音 規制, 騒音計 貸出, 生活音 dB, うるさいと言われた, 言われた側 | 事実の表（6行） | 2026-12-16 |
@@ -184,7 +186,6 @@
 | bl-rules-soundproof-room-fire-alarm | `rules/soundproof-room-fire-alarm.md` | 防音室と住宅用火災警報器（義務の範囲・メーカーの案内・単独型と連動型・マンションの自動火災報知設備） | 防音室 火災報知器, 防音室 火災警報器, 住宅用火災警報器 防音室, 連動型 火災警報器, 住警器, 防音室 消防法 | 事実の表（18行） | 2026-12-10 |
 | bl-rules-window-renovation-2026 | `rules/window-renovation-2026.md` | 先進的窓リノベ2026事業（内窓の補助額・対象者・期限） | 窓リノベ, 先進的窓リノベ2026, 住宅省エネ2026キャンペーン, 内窓 補助金, 窓 補助金 賃貸 | 事実の表（10行） | 2026-12-07 |
 | bl-rules-zone-based-soundproof-subsidy-examples | `rules/zone-based-soundproof-subsidy-examples.md` | 空港・道路沿いの防音工事助成の例（大田区の羽田空港周辺、世田谷区・東京都の環七・環八沿道） | 羽田空港 防音工事 助成, 大田区 防音工事, 環七 環八 防音工事, 沿道整備 防音, 世田谷区 防音助成, 防音工事 補助金 空港 道路 | 事実の表（10行） | 2026-12-07 |
-| bl-rules-defense-airfield-house-soundproofing | `rules/defense-airfield-house-soundproofing.md` | 防衛省の住宅防音工事（厚木飛行場の区域見直しと、ほかの飛行場の対象時期） | 厚木基地 防音工事, 住宅防音工事, 基地 騒音 補助金, 横田基地 防音工事, 岩国 防音工事 | 事実の表（13行） | 2026-12-24 |
 
 ## serp
 
@@ -195,9 +196,9 @@
 | bl-serp-refrigerator-vibration-mat-intent-2026-12-15 | `serp/refrigerator-vibration-mat-intent-2026-12-15.md` | 「冷蔵庫 振動音」「冷蔵庫 防振マット」のサジェストと検索上位の意図 | 冷蔵庫 振動音, 冷蔵庫 防振マット, 冷蔵庫 振動, 冷蔵庫マット | 旧メモ（出典URLあり・表なし） | 2026-12-15 |
 | bl-serp-room-sharing-intent-2026-12-14 | `serp/room-sharing-intent-2026-12-14.md` | 「間借り」「防音室 貸す」「レンタルスペース 副業・開業・自宅」のサジェストと検索上位の意図（貸す側） | 間借り 防音, 防音室 貸す, 防音室 貸し出し, レンタルスペース 副業, レンタルスペース 開業, 自宅 レンタルスペース 許可, 空き部屋 貸す, 音楽スタジオ 開業 | 旧メモ（出典なし） | 2026-12-14 |
 | — | `serp/search-console-20260315.csv` | search-console-20260315.csv |  | 生データ |  |
+| bl-serp-shared-room-dtm-intent-2026-12-24 | `serp/shared-room-dtm-intent-2026-12-24.md` | 「共用の防音室がある賃貸」と「DTM の防音・防音室・賃貸」の検索候補と表示実績 | 共用 防音室, スタジオ付き 賃貸, マンション シアタールーム, DTM 防音室, DTM 賃貸, 宅録 防音 | 旧メモ（出典URLあり・表なし） | 2026-12-24 |
 | bl-serp-soundproof-rental-user-needs | `serp/soundproof-rental-user-needs.md` | 防音賃貸：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research |  | 旧メモ（出典なし） | 未確認 |
 | bl-serp-soundproof-room-user-needs | `serp/soundproof-room-user-needs.md` | 防音室：ユーザー潜在ニーズ・意思決定阻害要因のDeep Research |  | 旧メモ（出典なし） | 未確認 |
-| bl-serp-shared-room-dtm-intent-2026-12-24 | `serp/shared-room-dtm-intent-2026-12-24.md` | 共用の防音室がある賃貸と、DTM の防音・防音室・賃貸の検索候補と表示実績 | 共用 防音室, DTM 防音室, DTM 賃貸, 宅録 防音 | 検索の観察 | 2026-12-24 |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_イヤーマフ 子供_2026-11-14_14-07-09.csv` | rakkokeyword_suggestKeywords_イヤーマフ 子供_2026-11-14_14-07-09.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_ドア 防音_2026-11-14_14-06-57.csv` | rakkokeyword_suggestKeywords_ドア 防音_2026-11-14_14-06-57.csv |  | 生データ |  |
 | — | `serp/suggest/2026-11-14/rakkokeyword_suggestKeywords_ホワイトノイズ 睡眠_2026-11-14_14-06-40.csv` | rakkokeyword_suggestKeywords_ホワイトノイズ 睡眠_2026-11-14_14-06-40.csv |  | 生データ |  |
