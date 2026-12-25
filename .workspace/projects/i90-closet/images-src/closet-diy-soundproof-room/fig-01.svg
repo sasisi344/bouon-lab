@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1000" viewBox="0 0 1080 1000" lang="ja">
+  <defs>
+    <pattern id="wall" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#554438"/>
+      <path d="M-3 3 3-3 M0 12 12 0 M9 15 15 9" stroke="#766051" stroke-width="2"/>
+    </pattern>
+    <pattern id="fabric" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#3e6554"/>
+      <circle cx="8" cy="8" r="2.4" fill="#8fc9a0"/>
+    </pattern>
+    <g id="shirt">
+      <path d="M-8-23-25-16-33-1-20 7-15 0V22H15V0L20 7 33-1 25-16 8-23Q0-14-8-23Z"
+        fill="#8fc9a0" stroke="#241c15" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <marker id="leak" viewBox="0 0 38 42" markerWidth="38" markerHeight="42" markerUnits="userSpaceOnUse" refX="24" refY="21" orient="auto">
+      <path d="M0 0 38 21 0 42Z" fill="#e6a56a"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="1000" fill="#17120e"/>
+  <g fill="#f8eee2" font-family="'BIZ UDPGothic','BIZ UDPゴシック','Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="49" font-weight="700">
+    <rect x="76" y="60" width="928" height="164" rx="22" fill="#241c15"/>
+    <rect x="103" y="86" width="43" height="34" rx="6" fill="url(#fabric)" stroke="#8fc9a0" stroke-width="3"/>
+    <text x="172" y="121">服・吸音材：響きを減らす</text>
+    <rect x="103" y="160" width="43" height="34" rx="5" fill="#d4af37"/>
+    <text x="172" y="195">重いパネル：壁へ抜ける声を減らす</text>
+    <rect x="76" y="899" width="928" height="76" rx="20" fill="#241c15"/>
+    <path d="M107 938H141" stroke="#e6a56a" stroke-width="9" marker-end="url(#leak)"/>
+    <text x="172" y="954">扉のすき間：声が出ていく</text>
+  </g>
+
+  <!-- Plan, from the existing wall to the fabric-lined interior. -->
+  <rect x="126" y="330" width="828" height="369" fill="#241c15"/>
+  <path d="M126 700V330H954V700" fill="none" stroke="url(#wall)" stroke-width="42"/>
+  <path d="M166 650V370H914V650" fill="none" stroke="#d4af37" stroke-width="29"/>
+  <path d="M204 626V408H876V626" fill="none" stroke="url(#fabric)" stroke-width="38"/>
+  <g>
+    <use href="#shirt" transform="translate(303 424) rotate(-11)"/>
+    <use href="#shirt" transform="translate(377 424) rotate(7)"/>
+    <use href="#shirt" transform="translate(700 424) rotate(-7)"/>
+    <use href="#shirt" transform="translate(774 424) rotate(11)"/>
+  </g>
+
+  <!-- Wall paths taper where they cross the gold panel. -->
+  <g fill="#d4af37">
+    <path d="M483 507V384L488 355V283H478L491 260 504 283H494V355L499 384V507Z"/>
+    <path d="M369 492Q298 494 181 531L152 538 79 541 80 551 55 539 78 525 79 535 151 532 179 515Q295 478 369 476Z"/>
+    <path d="M369 492Q298 494 181 531L152 538 79 541 80 551 55 539 78 525 79 535 151 532 179 515Q295 478 369 476Z" transform="translate(1080 0) scale(-1 1)"/>
+  </g>
+
+  <!-- Two leaves with a gap at the meeting point and at both jambs. -->
+  <g fill="#805f46" stroke="#bc9873" stroke-width="3">
+    <rect x="190" y="683" width="328" height="31" rx="4"/>
+    <rect x="562" y="683" width="328" height="31" rx="4"/>
+  </g>
+  <path d="M474 700H501 M579 700H606" stroke="#f4d3a1" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#e6a56a" stroke-width="16" marker-end="url(#leak)">
+    <path d="M397 558C305 563 169 592 169 671V724Q169 779 121 813"/>
+    <path d="M540 624V828"/>
+    <path d="M683 558C775 563 911 592 911 671V724Q911 779 959 813"/>
+  </g>
+
+  <!-- Face-free top view: shoulders sit behind the head, facing the mic. -->
+  <path d="M458 619Q458 579 497 568H583Q622 579 622 619Q540 647 458 619Z" fill="#695752" stroke="#f2ddcb" stroke-width="4"/>
+  <circle cx="540" cy="561" r="34" fill="#f2ddcb" stroke="#241c15" stroke-width="4"/>
+  <g stroke="#f2ddcb" stroke-width="4" stroke-linecap="round">
+    <path d="M540 496V514M528 514H552" fill="none"/>
+    <rect x="527" y="463" width="26" height="36" rx="13" fill="#695752"/>
+    <path d="M535 476H545M535 484H545"/>
+  </g>
+</svg>

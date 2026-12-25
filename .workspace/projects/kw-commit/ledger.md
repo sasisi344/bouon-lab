@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | K-01 | 防音室 価格 | ヤマハ・kanade・ユニット・プレハブ・レンタル | 24 | 33/1 | 61/8 | `money/soundproof-room-moving`（18.7）。本来の受け皿は `money/soundproof-room-price-market` | 保留 | 価格相場は 11/28 改稿を 12/11 に読まれた。ヤマハは T-71 N3。H-78（12/24）で着地を見る（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-71・H-78 |
 | K-02 | 防音室 おすすめ | 比較・メーカー・用途別 | 3 | 18/0 | 7/0 | `housing-builder-soundproof-comparison`（43.4）。本来は `soundproof-room/bouon-osusume-hikaku` | 保留 | 本来の受け皿は `assembly-type-comparison`（bouon-osusume-hikaku は「防音室とは」）。12/02 改稿の着地を H-79（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | H-79 |
-| K-03 | 防音室 自作・DIY | 段ボール・費用・失敗 | 1 | 22/0 | 31/6 | `diy/closet-diy-soundproof-room`（19.2） | 加筆 | 材料費の計算し直し | T-89 |
+| K-03 | 防音室 自作・DIY | 段ボール・費用・失敗 | 1 | 22/0 | 31/6 | `diy/closet-diy-soundproof-room`（19.2） | 新規 | 12/25 にクローゼットの記事を絞って書き直した。「防音室 自作」全体は新規 `diy/soundproof-room-diy-how-to` で受ける（アウトライン済み） | I-90 |
 | K-04 | 防音室を賃貸に置く | 床の耐荷重・原状回復 | 32 | 1/0 | 43/10 | `diy/closet-diy-soundproof-room`（18.0） | 保留 | 受け皿の候補は `apartment-weight-limit-500kg`。m11 で表示を見てから | — |
 | K-05 | 防音室 結露・換気 | d-room・暑い | 2 | 0/0 | 7/1 | — | 保留 | `proofroom-humidity-airconditionlist` で受ける | — |
 | K-06 | 防音 リフォーム 費用 | 部位別・マンション・トイレ | 15 | 51/1 | 3/0 | `money/custom-home-soundproof-price-guide`（2.6） | 新規 | 部位別の費用は T-72。トレンド 12/22（`daily-post-2026-11/suggest/google-trends-2026-12-22/`）: 「防音 工事」人気度21（候補で最大）・「防音 工事 費用」+50%・「マンション 防音 工事」+50%・「防音 室 リフォーム」+30%。部位別の費用（T-72）を先に進める根拠 | T-72 |
