@@ -5,6 +5,7 @@ import {
   JA_TOP_CATEGORIES,
   TOP_CATEGORY_LABELS,
 } from '../../../data/contentCategories';
+import { CATEGORY_GROUPS } from '../../../data/categoryGroups';
 import { resolvePostCover } from '../../../data/categoryDefaultCover';
 import { resolvePostSlugSegment } from '../../../utils/resolvePostSlugSegment';
 import AdUnit from '../../../components/AdUnit.astro';
@@ -22,6 +23,7 @@ export async function getStaticPaths() {
 const { lang: paramLang, category: paramCategory } = Astro.params;
 const lang = paramLang === 'en' ? 'en' : 'ja';
 const category = paramCategory || '';
+const groupConfig = CATEGORY_GROUPS[category];
 const locale = lang === 'ja' ? 'ja-JP' : 'en-US';
 
 const allContent = (await getCollection('posts')).filter((p) => p.data.draft !== true);
@@ -33,9 +35,9 @@ const label =
 const pageTitle =
   lang === 'ja' ? `${label}｜記事一覧` : `${label} | Articles`;
 const pageDescription =
-  lang === 'ja'
+  groupConfig?.metaDescription ?? (lang === 'ja'
     ? `「${label}」カテゴリの防音Lab記事一覧です。`
-    : `Browse BouonLab articles in the ${label} category.`;
+    : `Browse BouonLab articles in the ${label} category.`);
 
 function resolveSlug(post: (typeof allContent)[number]) {
   return resolvePostSlugSegment(post) ?? '';
@@ -71,6 +73,31 @@ const categoryPosts = allContent
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const starterSetPosts = categoryPosts.slice(0, 3);
+
+type PostList = {
+  group: { id: string; title: string; lead?: string };
+  posts: typeof categoryPosts;
+};
+
+let postLists: PostList[] = [];
+if (groupConfig) {
+  const postsBySlug = new Map(categoryPosts.map((post) => [resolveSlug(post), post]));
+  const groupedSlugs = new Set(groupConfig.groups.flatMap((group) => group.slugs));
+  postLists = groupConfig.groups.map((group) => ({
+    group,
+    posts: group.slugs.flatMap((slug) => {
+      const post = postsBySlug.get(slug);
+      if (post) return [post];
+      console.warn(`[categoryGroups] /${lang}/${category}/ #${group.id}: article "${slug}" not found`);
+      return [];
+    }),
+  }));
+
+  const otherPosts = categoryPosts.filter((post) => !groupedSlugs.has(resolveSlug(post)));
+  if (otherPosts.length > 0) {
+    postLists.push({ group: { id: 'other-articles', title: 'そのほかの記事' }, posts: otherPosts });
+  }
+}
 ---
 
 <StarlightPage frontmatter={{ title: pageTitle, description: pageDescription, tableOfContents: false }} hasSidebar={true}>
@@ -87,10 +114,51 @@ const starterSetPosts = categoryPosts.slice(0, 3);
           <span class="lang-tag">{lang.toUpperCase()}</span>
         </div>
         <h1 id="_top">{label}</h1>
-        <p class="description">{pageDescription}</p>
+        <p class="description">{groupConfig?.intro ?? pageDescription}</p>
       </header>
 
-      <AdUnit placement="rectangleList" class="ad-placement--page-top" />
+      <AdUnit placement="rectangleList" class="ad-placement--page-top" />{groupConfig ? (
+      <section class="category-posts-list">
+        <nav class="starter-set group-nav" aria-label="記事一覧の目次">
+          <ul class="posts-list">
+            {postLists.map(({ group }) => (
+              <li class="post-list-item">
+                <a class="post-list-link" href={`#${group.id}`}>{group.title}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {postLists.map(({ group, posts }) => (
+          <section class="category-posts-list" aria-labelledby={group.id}>
+            <h2 id={group.id}>{group.title}</h2>
+            {group.lead && <p class="description group-lead">{group.lead}</p>}
+            <ul class="posts-list">
+              {posts.map((item) => (
+                <li class="post-list-item">
+                  <a href={getUrl(item)} class="post-list-link">
+                    <span class="starter-body">
+                      <span class="post-list-title">{item.data.title}</span>
+                      <span class="starter-desc">{item.data.description}</span>
+                    </span>
+                    <span class="post-list-meta">
+                      <span class="post-list-date">
+                        {item.data.date.toLocaleDateString(locale)}
+                      </span>
+                      <span class="post-list-readtime">
+                        {lang === 'ja'
+                          ? `${getRecommendedReadMinutes(item)}分`
+                          : `${getRecommendedReadMinutes(item)} min`}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </section>
+      ) : <Fragment>
 
       <section class="category-posts-list">
 
@@ -166,7 +234,7 @@ const starterSetPosts = categoryPosts.slice(0, 3);
             </button>
           </div>
         )}
-      </section>
+      </section></Fragment>}
     </article>
   </div>
 </StarlightPage>
@@ -287,6 +355,8 @@ const starterSetPosts = categoryPosts.slice(0, 3);
   }
 
   .category-posts-list { margin-top: 2rem; }
+  .group-lead { margin: 0.75rem 0; }
+  .group-nav .post-list-link { color: var(--sl-color-accent); }
 
   .empty-hint {
     color: var(--sl-color-gray-3);
