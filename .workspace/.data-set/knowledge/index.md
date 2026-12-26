@@ -1,14 +1,14 @@
 # knowledge の索引（bouon-lab）
 
-自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-25）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
+自動生成: `node C:/Users/sasis/344blog/.claude/skills/knowledge/scripts/build-index.mjs --site bouon-lab`（2026-12-26）。ローカルで作り直す。remote のセッションで事実を足したときは、該当カテゴリの表に1行足す（次の作り直しで上書きされても中身は同じになる）。
 
 書き方と使い方は同じフォルダの `CLAUDE.md`。探すときは `rg -n "<語>" .workspace/.data-set/knowledge`。
 
 | カテゴリ | ファイル数 | 事実の表があるもの |
 |---|---:|---:|
 | data | 27 | 13 |
-| methods | 26 | 21 |
-| places | 15 | 15 |
+| methods | 27 | 22 |
+| places | 16 | 16 |
 | products | 38 | 32 |
 | reviews | 9 | 9 |
 | rules | 16 | 16 |
@@ -67,6 +67,7 @@
 | bl-methods-analysis-physics-diy-acoustics | `methods/analysis-physics-diy-acoustics.md` | Research Analysis: Physics of DIY Soundproofing & Scientific Misconceptions |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-needs-infrastructure | `methods/analysis-streamer-needs-infrastructure.md` | Research Analysis: Streamer Needs & Strategic Infrastructure 2026 |  | 旧メモ（出典なし） | 未確認 |
 | bl-methods-analysis-streamer-solutions-expert | `methods/analysis-streamer-solutions-expert.md` | Research Analysis: Streamer & VTuber Soundproofing Solutions |  | 旧メモ（出典なし） | 未確認 |
+| bl-methods-closet-recording-booth | `methods/closet-recording-booth.md` | クローゼットで録音・防音するときの響きと声漏れ | クローゼット 防音室, クローゼット 録音, クローゼット 録音ブース, 押入れ 防音室, 箱鳴り, 折れ戸 すき間 | 事実の表（6行） | 2026-12-25 |
 | bl-methods-co2-ventilation-calculation | `methods/co2-ventilation-calculation.md` | 防音室の CO2 試算に使う前提（外気の濃度・1人の呼出量・換気量の考え方） | CO2 試算, 呼出量, 0.022, 必要換気量 30㎥, 外気 420ppm, 防音室 酸欠 計算 | 事実の表（2行） | 2026-12-10 |
 | bl-methods-curtain-sound-terms-and-claims | `methods/curtain-sound-terms-and-claims.md` | カーテンの「遮音」「防音」の言葉と、遮音性能の表示（○dB・○％）の根拠・試験方法 | 遮音カーテン 防音カーテン 違い, 遮音 防音 吸音 違い, カーテン ○%カット, カーテン 遮音 試験方法, JIS L 1055, JIS A 1416 カーテン, 遮光1級 基準 | 事実の表（11行） | 2026-12-10 |
 | bl-methods-d-value-db-basics | `methods/d-value-db-basics.md` | D値（遮音等級）と dB（音圧レベル）の違い・室間音圧レベル差の決まり方 | D値 dB 違い, D値とは, 遮音等級, 室間音圧レベル差, 空気音遮断性能, 音圧レベル, デシベル, 音響透過損失 違い, Dr値 カタログ値 | 事実の表（5行） | 2026-12-15 |
@@ -105,6 +106,7 @@
 | bl-places-soundproof-construction-public-prices | `places/soundproof-construction-public-prices.md` | 防音工事の専門会社6社の公表価格（防音室リフォーム、畳数・用途別） | 防音室 リフォーム 費用, 防音工事 費用, 防音室 工事 6畳, D.S.Pコーポレーション, バドシーン, 環境スペース, リブテック, 防音工事の匠, 創和防音 | 事実の表（16行） | 2026-12-25 |
 | bl-places-soundproof-rental-brands-insulation | `places/soundproof-rental-brands-insulation.md` | 防音賃貸ブランド（ラシクラス・音楽マンション）の遮音性能の示し方 | ラシクラス 遮音, ラシクラス 80dB, ラシクラス うるさい, 音楽マンション 越野建設, 防音賃貸 ブランド 比較 遮音 | 事実の表（3行） | 2026-12-15 |
 | bl-places-soundproof-room-loan-terms | `places/soundproof-room-loan-terms.md` | 防音室のローン・分割払い（販売店のショッピングクレジット・残価設定型・カード分割・工事の提携ローン）の公開条件 | 防音室 ローン, 防音室 分割払い, 防音室 分割, 島村楽器 防音室 ローン, 島村楽器 無金利, ヤマハ 防音室 ローン, ヤマハ 防音室 分割払い, カワイ 防音室 分割払い, 防音室 リフォーム ローン, 残価設定型クレジット 防音室 | 事実の表（6行） | 2026-12-15 |
+| bl-places-soundproof-room-showrooms | `places/soundproof-room-showrooms.md` | 防音室を体験できる場所（簡易型・工事の部屋・楽器店・エディオン） | 防音室 ショールーム, 防音室 体験, 防音室 展示, OTODASU 展示場, ダイケン 防音室 ショールーム, エディオン 防音室, 三木楽器 防音室 | 事実の表（7行） | 2026-12-25 |
 | bl-places-train-earphone-sound-leak | `places/train-earphone-sound-leak.md` | 電車でのイヤホンの音漏れ（迷惑行為の調査・オープンイヤーの漏れ方・iPhone の音量の上限） | 電車 イヤホン 音漏れ, 音漏れ 心配, オープンイヤー 音漏れ, イヤーカフ 音漏れ, 骨伝導 音漏れ, ヘッドホン 音漏れ 迷惑, 大きな音量を低減, ヘッドフォン通知 | 事実の表（7行） | 2026-12-18 |
 | bl-places-train-plane-surrounding-noise | `places/train-plane-surrounding-noise.md` | 新幹線・電車・飛行機で周りの音が気になるとき（S Work車両・機内のワイヤレスイヤホン・ノイズキャンセリングの効く音・機内の音の大きさ） | 新幹線 うるさい, 新幹線 うるさい時, 飛行機 うるさい席, 新幹線 耳栓, 飛行機 耳栓 効果, S Work車両, 新幹線 通話, 機内 ワイヤレスイヤホン, ノイズキャンセリング 人の声, 機内 騒音 dB | 事実の表（8行） | 2026-12-20 |
 | bl-places-yamaha-kawai-showroom-warranty | `places/yamaha-kawai-showroom-warranty.md` | ヤマハ・カワイの防音室を見られる場所（直営店・ショールーム・特約店）と保証・移設の公式の案内 | ヤマハ 防音室 ショールーム, アビテックス 展示, ヤマハ 防音室 体験, カワイ 防音室 ショールーム, 神田 防音ショールーム, ナサール 展示, 防音室 保証, 防音室 保証期間 2年, 防音室 移設 公式 | 事実の表（13行） | 2026-12-10 |
