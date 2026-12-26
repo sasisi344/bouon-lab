@@ -6,7 +6,8 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
-| I-90 | 2026-12-25 | 施策 | クローゼット, 防音室 自作, 声漏れ, 役割分け | `diy/closet-diy-soundproof-room`・「防音室 自作」「クローゼット 防音室」 | 自作全般からクローゼットに絞って全面書き直し。自作全般は新規で受ける予定 | knowledge `methods/closet-recording-booth.md` | [記録](2026-12-25-I-90-closet-rewrite.md) |
+| K-52 | 2026-12-26 | 施策 | ショールーム, 防音室 体験, エディオン | `soundproof-room/yamaha-kawai-showroom`・「防音室 ショールーム」 | 簡易型・工事の部屋・楽器店まで広げて書き直し。エディオンは展示店が未確認なので相談先として記載 | knowledge `places/soundproof-room-showrooms.md` | [記録](2026-12-26-K-52-showroom.md) |
+| I-90 | 2026-12-25 | 施策 | クローゼット, 防音室 自作, 声漏れ, 役割分け | `diy/closet-diy-soundproof-room`・「防音室 自作」「クローゼット 防音室」 | 自作全般からクローゼットに絞って全面書き直し。自作全般は新規 `diy/soundproof-room-diy-how-to`（12/26 公開）で受ける | knowledge `methods/closet-recording-booth.md` | [記録](2026-12-25-I-90-closet-rewrite.md) |
 | I-87 | 2026-12-25 | 施策 | 費用の一覧, 問い別, 目次, テンプレート | `/ja/money/` | 新着順の一覧を4つの問い＋そのほかに分けて公開 | `src/data/categoryGroups.ts` | [記録](2026-12-25-I-87-money-list-groups.md) |
 | I-87 | 2026-12-25 | 施策 | 費用・施工会社の公表価格 | `money/soundproof-reform-cost-by-tatami`・`money/custom-home-soundproof-price-guide` | 6畳の管楽器を約160万〜455万円（3社）に修正、坪単価・ドラムの社数・税の説明も直した | `knowledge/places/soundproof-construction-public-prices.md` | [記録](2026-12-25-I-87-reform-price-fix.md) |
 | I-89 | 2026-12-25 | 施策 | 防音賃貸, 家賃, 上乗せ率, ミュージション, 出典, 301 | `soundproof-rental/report-japan-soundproof-rental-market-needs` ほか数字4記事 | 再現できない上乗せ率を外して書き直し、タイトル変更。音楽家向けオーナー記事は削除し防音賃貸の一覧へ301。基準 46表示・3クリック・62.1位 | `.workspace/projects/i89-rent-premium/plan.md` | [2026-12-25-I-89-rent-premium-fix.md](2026-12-25-I-89-rent-premium-fix.md) |

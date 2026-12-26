@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1000" viewBox="0 0 1080 1000" lang="ja">
+  <style>
+    text { font-family: "BIZ UDPGothic", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif; dominant-baseline: central; font-size: 47px; font-weight: 700; }
+    .title { fill: #f4ecdc; font-size: 65px; }
+    .goal { fill: #e8d070; }
+    .step { fill: #f4ecdc; }
+    .card { fill: #241c15; stroke: #4a3b2a; stroke-width: 2; }
+    .arrow { fill: none; stroke: #d4af37; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect width="1080" height="1000" fill="#17120e"/>
+  <path d="M56 62h52" stroke="#d4af37" stroke-width="6" stroke-linecap="round"/>
+  <text class="title" x="54" y="119">減らしたいのは？</text>
+
+  <rect class="card" x="54" y="188" width="972" height="194" rx="26"/>
+  <text class="goal" x="91" y="285">録音の響き</text>
+  <path class="arrow" d="M448 285h50m-13-12 13 12-13 12"/>
+  <text class="step" x="534" y="255">机の上の囲い・<tspan x="534" y="315">クローゼット</tspan></text>
+
+  <rect class="card" x="54" y="408" width="972" height="310" rx="26"/>
+  <text class="goal" x="91" y="506">話し声の音漏れ</text>
+  <path class="arrow" d="M448 506h50m-13-12 13 12-13 12"/>
+  <text class="step" x="534" y="506">まず部屋の隙間を直す</text>
+  <path class="arrow" d="M554 550v46m-12-13 12 13 12-13"/>
+  <text class="step" x="534" y="645">足りなければ箱を作る</text>
+
+  <rect class="card" x="54" y="744" width="972" height="200" rx="26"/>
+  <text class="goal" x="91" y="844">夜の歌・楽器</text>
+  <path class="arrow" d="M448 844h50m-13-12 13 12-13 12"/>
+  <text class="step" x="534" y="814">自作では足りない。<tspan x="534" y="874">ユニット型・スタジオ</tspan></text>
+</svg>
+

@@ -89,7 +89,8 @@ English content is not a translation layer. It is published selectively, reframi
 
 ### DIY防音
 - [ベーストラップ設置ガイド](https://bouon-lab.com/ja/diy/bass-trap-installation-guide/): 低音のこもりを解消するベーストラップ設置法
-- [クローゼット防音室DIY](https://bouon-lab.com/ja/diy/closet-diy-soundproof-room/): クローゼットを使ったDIY防音室の作り方
+- [防音室の自作の選び方](https://bouon-lab.com/ja/diy/soundproof-room-diy-how-to/): 5つの作り方を材料費と減らせる音で比較
+- [クローゼットの防音室](https://bouon-lab.com/ja/diy/closet-diy-soundproof-room/): 録音の響きと、扉から漏れる声の減らし方
 - [DIY防音マスクの作り方](https://bouon-lab.com/ja/diy/diy-vocal-soundproof-mask/): 自作できる防音マスクの作成手順
 
 ---

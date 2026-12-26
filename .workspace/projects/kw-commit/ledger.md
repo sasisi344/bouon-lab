@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | K-01 | 防音室 価格 | ヤマハ・kanade・ユニット・プレハブ・レンタル | 24 | 33/1 | 61/8 | `money/soundproof-room-moving`（18.7）。本来の受け皿は `money/soundproof-room-price-market` | 保留 | 価格相場は 11/28 改稿を 12/11 に読まれた。ヤマハは T-71 N3。H-78（12/24）で着地を見る（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | T-71・H-78 |
 | K-02 | 防音室 おすすめ | 比較・メーカー・用途別 | 3 | 18/0 | 7/0 | `housing-builder-soundproof-comparison`（43.4）。本来は `soundproof-room/bouon-osusume-hikaku` | 保留 | 本来の受け皿は `assembly-type-comparison`（bouon-osusume-hikaku は「防音室とは」）。12/02 改稿の着地を H-79（T-104 点検 12/13: hq `seo/analysis/2026-12-13-bouon-lab-t104-no-impression-groups.md`） | H-79 |
-| K-03 | 防音室 自作・DIY | 段ボール・費用・失敗 | 1 | 22/0 | 31/6 | `diy/closet-diy-soundproof-room`（19.2） | 新規 | 12/25 にクローゼットの記事を絞って書き直した。「防音室 自作」全体は新規 `diy/soundproof-room-diy-how-to` で受ける（アウトライン済み） | I-90 |
+| K-03 | 防音室 自作・DIY | 段ボール・費用・失敗 | 1 | 22/0 | 31/6 | `diy/soundproof-room-diy-how-to` | 公開済み | 12/26 公開。クローゼットは `diy/closet-diy-soundproof-room`（12/25 書き直し）、費用は `diy/soundproof-room-diy-cost` | I-90 |
 | K-04 | 防音室を賃貸に置く | 床の耐荷重・原状回復 | 32 | 1/0 | 43/10 | `diy/closet-diy-soundproof-room`（18.0） | 保留 | 受け皿の候補は `apartment-weight-limit-500kg`。m11 で表示を見てから | — |
 | K-05 | 防音室 結露・換気 | d-room・暑い | 2 | 0/0 | 7/1 | — | 保留 | `proofroom-humidity-airconditionlist` で受ける | — |
 | K-06 | 防音 リフォーム 費用 | 部位別・マンション・トイレ | 15 | 51/1 | 3/0 | `money/custom-home-soundproof-price-guide`（2.6） | 新規 | 部位別の費用は T-72。トレンド 12/22（`daily-post-2026-11/suggest/google-trends-2026-12-22/`）: 「防音 工事」人気度21（候補で最大）・「防音 工事 費用」+50%・「マンション 防音 工事」+50%・「防音 室 リフォーム」+30%。部位別の費用（T-72）を先に進める根拠 | T-72 |
@@ -33,7 +33,7 @@
 | K-21 | ルームチューニング・ベーストラップ | 自作・低音・定在波 | 9 | 178/10 | 30/8 | `diy/bass-trap-installation-guide`（4.0） | 足りる | — | — |
 | K-22 | 遮音の知識（dB・質量則・等級） | コインシデンス・透過損失・D値・T等級 | 21 | 9/0 | 156/48 | knowledge の各記事（4.0） | 足りる | データ記事は T-73、数値の不揃いは T-96 | T-73・T-96 |
 | K-51 | 防音室とは（仕組み・種類） | 無響室との違い | — | 70（旧 article-ideas B10） | — | 「防音室の仕組み」1.0位のページ | 保留 | 1位のページを特定して加筆（旧 T-68） | T-68 |
-| K-52 | 防音室を体験できる場所 | 島村楽器・ヤマハ | — | 0 | — | `shimamura-music-soundproof-room-guide` | 保留 | アウトライン `article-ideas/outlines/C01-*` | — |
+| K-52 | 防音室を体験できる場所 | 島村楽器・ヤマハ | — | 0 | — | `soundproof-room/yamaha-kawai-showroom` | 公開済み | 12/26 に書き直し。島村楽器の詳しい話は `shimamura-music-soundproof-room-guide` | — |
 | K-53 | 防音室の電源・照明・コンセント | LAN | — | 9 | — | `soundproof-room/wifi-connection-guide` | 保留 | `outlines/C02-*` | — |
 | K-54 | 防音室の虫・湿気・手入れ | | — | 0 | — | `proofroom-humidity-airconditionlist` | 保留 | `outlines/C03-*` | — |
 | K-55 | 防音賃貸はなぜ高い | ペット可×防音賃貸 | — | 0 | — | `rental-price-index-13cities-soundproof` | 保留 | `outlines/C06-*`・`C07-*` | — |
