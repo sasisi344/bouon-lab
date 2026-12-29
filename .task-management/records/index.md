@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| hq:H-80 | 2026-12-29 | 施策 | リライト, アース, グランドループ | `knowledge/ground-loop-noise-basics`・「ノイズ アース」 | T-102 の改稿で外した対策の表と無料で試せる手順を、公式資料で根拠を取り直して戻した。測定は HQ H-80 | `.workspace/projects/rewrite-priority/2026-12-29-ground-loop-restore-proposal.md` | [記録](2026-12-29-H-80-ground-loop-restore.md) |
 | K-52 | 2026-12-26 | 施策 | ショールーム, 防音室 体験, エディオン | `soundproof-room/yamaha-kawai-showroom`・「防音室 ショールーム」 | 簡易型・工事の部屋・楽器店まで広げて書き直し。エディオンは展示店が未確認なので相談先として記載 | knowledge `places/soundproof-room-showrooms.md` | [記録](2026-12-26-K-52-showroom.md) |
 | I-90 | 2026-12-25 | 施策 | クローゼット, 防音室 自作, 声漏れ, 役割分け | `diy/closet-diy-soundproof-room`・「防音室 自作」「クローゼット 防音室」 | 自作全般からクローゼットに絞って全面書き直し。自作全般は新規 `diy/soundproof-room-diy-how-to`（12/26 公開）で受ける | knowledge `methods/closet-recording-booth.md` | [記録](2026-12-25-I-90-closet-rewrite.md) |
 | I-87 | 2026-12-25 | 施策 | 費用の一覧, 問い別, 目次, テンプレート | `/ja/money/` | 新着順の一覧を4つの問い＋そのほかに分けて公開 | `src/data/categoryGroups.ts` | [記録](2026-12-25-I-87-money-list-groups.md) |
