@@ -65,7 +65,7 @@
 | ja | creator | `yamaha-kawai-soundproof-room-streamer` |  | 配信者は防音室をどう使う？ヤマハとカワイの導入事例 | 配信者, ゲーム配信, アビテックス, ナサール | `/ja/creator/yamaha-kawai-soundproof-room-streamer/` | false |
 | ja | creator | `young-streamer-smartphone-monetization-roadmap` |  | 防音室なしで配信を始める｜スマホ1台から収益化につなげる若年層のロードマップ | 配信・実況, 若年層, 収益化, スマホ配信, 防音室 | `/ja/creator/young-streamer-smartphone-monetization-roadmap/` | false |
 | ja | diy | `bass-trap-installation-guide` |  | ベーストラップ自作・設置ガイド｜材料と寸法、配置・測定の手順 | ベーストラップ, 低音, 音響補正, 吸音材, 防音室 | `/ja/diy/bass-trap-installation-guide/` | false |
-| ja | diy | `closet-diy-soundproof-room` |  | 防音室を自作する方法｜クローゼットDIYで3万円から作れる録音ブース | 防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI | `/ja/diy/closet-diy-soundproof-room/` | false |
+| ja | diy | `closet-diy-soundproof-room` |  | クローゼットを防音室にできる？録音の響きと、扉から漏れる声の減らし方 | 防音室 自作, クローゼット改造, DIY防音, 宅録, 歌ってみた, ROI | `/ja/diy/closet-diy-soundproof-room/` | false |
 | ja | diy | `diy-internal-window-road-noise-reduction` |  | 窓の防音DIYは内窓と隙間から｜ポリカ内窓・隙間テープ・換気口の対策と効果 | 内窓, DIY防音, 補助金, インプラス | `/ja/diy/diy-internal-window-road-noise-reduction/` | false |
 | ja | diy | `diy-refrigeration-noise-reduction` |  | 冷蔵庫の振動音を減らすには？静音モデル選びと防振マット、囲うときの放熱の条件 | 冷蔵庫, 家電騒音, 防振, 生活音, 騒音対策, 換気扇 | `/ja/diy/diy-refrigeration-noise-reduction/` | false |
 | ja | diy | `diy-soundproofing-tips` |  | DIY防音のコツ｜安価で効果的な遮音・吸音テクニックを仕組みから整理 | DIY防音, 遮音シート, 吸音材, 防音賃貸, 音響設計 | `/ja/diy/diy-soundproofing-tips/` | false |
@@ -102,6 +102,7 @@
 | ja | diy | `soundproof-curtain-recommend` |  | 防音カーテンのおすすめは？「最強」を選ぶ基準と、試験値のある商品の比較 | 防音カーテン, 遮音性能, 騒音対策, DIY防音, 内窓 | `/ja/diy/soundproof-curtain-recommend/` | false |
 | ja | diy | `soundproof-curtain-store` |  | 防音カーテンはどこで売ってる？ニトリ・カインズなど店舗での選び方 | 防音カーテン, ニトリ, 遮音性能, 騒音対策, DIY防音, 隙間対策 | `/ja/diy/soundproof-curtain-store/` | false |
 | ja | diy | `soundproof-room-diy-cost` |  | 自作防音室の費用内訳｜1.5畳の材料費は約8.7万円（ドア別） | DIY防音, 費用 | `/ja/diy/soundproof-room-diy-cost/` | false |
+| ja | diy | `soundproof-room-diy-how-to` |  | 防音室を自作するならどの作り方？費用と止まる音で選ぶ5つの方法 | 防音室 自作, DIY防音, 自作防音室, 賃貸, 費用 | `/ja/diy/soundproof-room-diy-how-to/` | false |
 | ja | diy | `soundproof-sheet-heavy-diy-tips` |  | 遮音シートの重さで自作ブースが歪まないフレームの組み方｜総重量の計算・木材・固定 | 遮音シート, DIY防音, フレーム補強, 失敗しないコツ | `/ja/diy/soundproof-sheet-heavy-diy-tips/` | false |
 | ja | diy | `three-tatami-booth-100k` |  | 3畳の防音室を10万円で自作できる？材料費の試算と、できること・できないこと | 防音室 自作, DIY防音, 費用, 遮音シート, 質量則, 吸音材 | `/ja/diy/three-tatami-booth-100k/` | false |
 | ja | diy | `toilet-sound-embarrassing` |  | トイレの音がリビングに聞こえるのが恥ずかしいけど、同棲や彼氏の家で音を小さくしたいなら | トイレ, 生活音, 音漏れ, 同棲, 賃貸 | `/ja/diy/toilet-sound-embarrassing/` | false |
@@ -112,7 +113,7 @@
 | ja | diy | `window-soundproof-gap-tape` |  | 窓の防音に隙間テープは効く？貼る場所と厚みの選び方 | 窓の防音, 隙間テープ, DIY防音, 賃貸 | `/ja/diy/window-soundproof-gap-tape/` | false |
 | ja | diy | `window-soundproof-sheet` |  | 窓の防音シートは効果がある？ガラス・窓枠・レールで選ぶ使い方 | 窓の防音, 防音シート, 遮音シート, 賃貸, DIY防音 | `/ja/diy/window-soundproof-sheet/` | false |
 | ja | diy | `wooden-apartment-soundproof-guide` |  | 木造アパートの防音は無理？苦情ゼロまで音を減らす3つの現実的対策 | 木造アパート, 防音賃貸, 隙間テープ, 生活音, 家具配置 | `/ja/diy/wooden-apartment-soundproof-guide/` | false |
-| ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と遮音材の違いは？防音材との関係と、音漏れ・響きで選ぶ順番 | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
+| ja | knowledge | `absorption-vs-soundproofing-materials` |  | 吸音材と防音材の違いは？隣への音漏れを減らしたいけど、遮音材とどちらを先に買うか迷ったら | 吸音材, 遮音材, 騒音対策, DIY防音, 吸音と遮音の違い | `/ja/knowledge/absorption-vs-soundproofing-materials/` | false |
 | ja | knowledge | `biophilic-acoustics` |  | 苔の吸音効果はどのくらい？研究データで見る防音との違いと壁への取り入れ方 | 吸音材, 苔, 吸音パネル, インテリア, メンタルヘルス | `/ja/knowledge/biophilic-acoustics/` | false |
 | ja | knowledge | `building-fire-law-soundproof-room` |  | 防音室は建築基準法や消防法に違反する？部屋に置くだけでも、誰の許可がいるのか不安なら | 防音室, 建築基準法, 消防法, 火災警報器, 賃貸, 固定資産税 | `/ja/knowledge/building-fire-law-soundproof-room/` | false |
 | ja | knowledge | `cafe-library-noise` |  | カフェや図書館で隣がうるさいときは？静かな席の選び方と、店員・職員への伝え方（自分が言われたときも） | 耳栓, ノイズキャンセリング, 図書館, カフェ, 騒音対策 | `/ja/knowledge/cafe-library-noise/` | false |
@@ -164,7 +165,7 @@
 | ja | local | `regional-city-soundproof-rental-guide` |  | 地方都市の防音賃貸ガイド｜都市別の選び方と、共通の確認点 | 防音賃貸, 地方都市, 金沢, 岡山, 熊本, 新潟, 家賃相場 | `/ja/local/regional-city-soundproof-rental-guide/` | false |
 | ja | local | `saitama-soundproof-rental-guide` |  | 防音室 賃貸 埼玉の相場・人気エリア・選び方【2025年最新】 | 防音賃貸, 埼玉, さいたま, 川口, 家賃相場 | `/ja/local/saitama-soundproof-rental-guide/` | false |
 | ja | local | `sapporo-soundproof-rental-guide-selection` |  | 札幌の防音賃貸の選び方｜二重窓の遮音と、暖房の方式を契約前に確かめる | 防音賃貸, 札幌, 楽器相談可, 二重窓, 家賃相場 | `/ja/local/sapporo-soundproof-rental-guide-selection/` | false |
-| ja | local | `tokyo-soundproof-rental-summary` |  | 東京の防音賃貸相場2026｜エリア別の家賃目安・失敗しない選び方 | 防音賃貸, 東京, 家賃相場, 不動産投資 | `/ja/local/tokyo-soundproof-rental-summary/` | false |
+| ja | local | `tokyo-soundproof-rental-summary` |  | 東京の防音賃貸は1Kでいくら？家賃を抑えたいけど、10万円以下で探せる沿線が知りたいなら | 防音賃貸, 東京, 家賃相場, 不動産投資 | `/ja/local/tokyo-soundproof-rental-summary/` | false |
 | ja | money | `atsugi-base-soundproof-subsidy` |  | 厚木基地の騒音がつらいけど、防音工事の補助は出る？対象が縮む前に確かめたい区域と期限 | 防音工事, 補助金, 自衛隊, 空港, 対象エリア | `/ja/money/atsugi-base-soundproof-subsidy/` | false |
 | ja | money | `basement-soundproof-room-retrofit-cost` |  | 地下室は後から作れる？防音室にする費用を新築時と後付けで比べる | 地下室, 防音室, 費用, 増築, 注文住宅, 防音工事 | `/ja/money/basement-soundproof-room-retrofit-cost/` | false |
 | ja | money | `custom-home-soundproof-price-guide` |  | 防音室の費用はいくら？ユニット・既存の部屋の工事・新築の3通りで比べる | 注文住宅, 坪単価, 防音工事, 費用相場, 防音室, 資金計画, 新築 | `/ja/money/custom-home-soundproof-price-guide/` | false |
@@ -245,7 +246,7 @@
 | ja | soundproof-room | `custom-home-soundproof-consultation-prep` |  | 注文住宅の家づくり相談で防音の要望を伝える方法｜防音室がなくても整理する5項目 | 注文住宅, 防音室, 家づくり, 相談窓口, 要望整理, 新築 | `/ja/soundproof-room/custom-home-soundproof-consultation-prep/` | false |
 | ja | soundproof-room | `custom-home-soundproof-room-layout` |  | 注文住宅で防音室を作る間取りのポイント｜位置・広さ・窓・換気・搬入経路 | 注文住宅, 間取り, 防音室, 新築, 戸建て, 換気 | `/ja/soundproof-room/custom-home-soundproof-room-layout/` | false |
 | ja | soundproof-room | `custom-home-soundproof-room-quote-check` |  | 注文住宅の防音室の見積もりはどこを比べる？工事と測定の確認表 | 注文住宅, 防音室, 防音工事, 見積もり, 遮音性能 | `/ja/soundproof-room/custom-home-soundproof-room-quote-check/` | false |
-| ja | soundproof-room | `custom-home-study-soundproofing` |  | 注文住宅の書斎を防音するには？Web会議の声と家族の生活音 | 注文住宅, 書斎, 在宅ワーク, 間取り, 防音 | `/ja/soundproof-room/custom-home-study-soundproofing/` | false |
+| ja | soundproof-room | `custom-home-study-soundproofing` |  | 書斎の防音はドアだけで足りる？新築で声漏れを減らす位置と換気 | 注文住宅, 書斎, 在宅ワーク, 間取り, 防音 | `/ja/soundproof-room/custom-home-study-soundproofing/` | false |
 | ja | soundproof-room | `daiwa-house-jiyuku-soundproof-review` |  | 大和ハウスの防音室「私の自由区」とは｜音の自由区との違いと契約前の確認点 | 注文住宅, 大和ハウス, 防音室, ハウスメーカー, 家づくり | `/ja/soundproof-room/daiwa-house-jiyuku-soundproof-review/` | false |
 | ja | soundproof-room | `door-type-swing-or-sliding` |  | 防音室のドアは開き戸と引き戸のどちら？締付け式・ドアノブまわりの音漏れ | 防音室, 防音ドア, 引き戸, 開き戸, 隙間対策 | `/ja/soundproof-room/door-type-swing-or-sliding/` | false |
 | ja | soundproof-room | `door-window-weak-points` |  | 防音室の窓とドアは音漏れの弱点｜窓なし・二重窓・引き戸の選び方 | 防音室, 防音ドア, 防音窓, 遮音性能, 隙間対策 | `/ja/soundproof-room/door-window-weak-points/` | false |
@@ -262,7 +263,7 @@
 | ja | soundproof-room | `maker-comparison-daiken-panasonic-others` |  | 防音室メーカー比較｜ヤマハ・カワイとダイケンほか他社の違いと選び方 | 防音室選び, ヤマハ, カワイ, 組み立て式, 遮音性能, スペック比較 | `/ja/soundproof-room/maker-comparison-daiken-panasonic-others/` | false |
 | ja | soundproof-room | `million-yen-soundproof-room-professional` |  | 100万円クラス防音室の到達レベル｜プロ用途で選ぶべき基準と投資対効果 | 防音室, プロ向け, ヤマハ, カワイ, 遮音性能, ROI | `/ja/soundproof-room/million-yen-soundproof-room-professional/` | false |
 | ja | soundproof-room | `new-build-karaoke-room` |  | 一戸建てのカラオケルームを新築で作るには？位置と防音の決め方 | 戸建て, 新築, 防音室, カラオケ, 換気 | `/ja/soundproof-room/new-build-karaoke-room/` | false |
-| ja | soundproof-room | `new-build-piano-room-floor-selection` |  | 新築のピアノ室は1階と2階どちら？搬入・床・音の確かめ方 | ピアノ, グランドピアノ, 防音室, 新築, 間取り | `/ja/soundproof-room/new-build-piano-room-floor-selection/` | false |
+| ja | soundproof-room | `new-build-piano-room-floor-selection` |  | グランドピアノは2階に置ける？新築で先に確かめる搬入経路と床 | ピアノ, グランドピアノ, 防音室, 新築, 間取り | `/ja/soundproof-room/new-build-piano-room-floor-selection/` | false |
 | ja | soundproof-room | `night-practice-soundproof-guide` |  | 夜間練習はどこまで許される？深夜でも楽器を弾くための防音室選びと「振動」の罠 | 夜間練習, D値, 振動対策, ヤマハ, カワイ, サイレント楽器 | `/ja/soundproof-room/night-practice-soundproof-guide/` | false |
 | ja | soundproof-room | `nitori-soundproof-acoustic-guide` |  | ニトリ防音は壁に効果ある？反響は減るが音漏れは止まらない理由を部位別に解説 | ニトリ, 吸音材, 騒音対策, 防音賃貸, 配信部屋 | `/ja/soundproof-room/nitori-soundproof-acoustic-guide/` | false |
 | ja | soundproof-room | `noise-solutions-relocate-retrofit-custom-home` |  | 音の悩みの解決策は3つ｜防音賃貸への引っ越し・後付け・注文住宅の設計段階で伝える道 | 防音, 引っ越し, 後付け, 注文住宅, 建売, 睡眠 | `/ja/soundproof-room/noise-solutions-relocate-retrofit-custom-home/` | false |
@@ -275,7 +276,7 @@
 | ja | soundproof-room | `proofroom-aircondition-select` |  | 防音室のエアコン選びと静音化の極意｜2026年最新の空調・換気戦略 | 防音室, 空調設備, 換気, スポットクーラー, 騒音対策 | `/ja/soundproof-room/proofroom-aircondition-select/` | false |
 | ja | soundproof-room | `proofroom-humidity-airconditionlist` |  | 防音室の温湿度管理ガイド2026｜暑さ・結露・乾燥を物理的に防ぐ改善術 | 防音室, 温湿度管理, 加湿器, 楽器メンテナンス, 結露 | `/ja/soundproof-room/proofroom-humidity-airconditionlist/` | false |
 | ja | soundproof-room | `proofroom-soudmore-manual` |  | 防音室の音漏れ対策ガイド2026｜原因特定から段階的改善のマニュアル | 防音室, 騒音対策, DIY防音, メンテナンス | `/ja/soundproof-room/proofroom-soudmore-manual/` | false |
-| ja | soundproof-room | `roadside-custom-home-bedroom-noise` |  | 道路沿いの注文住宅で寝室を静かにするには？窓と部屋の位置 | 注文住宅, 寝室, 窓, 間取り, 騒音 | `/ja/soundproof-room/roadside-custom-home-bedroom-noise/` | false |
+| ja | soundproof-room | `roadside-custom-home-bedroom-noise` |  | 大通り沿いの家はうるさい？新築の寝室を決める前に見る窓と給気口 | 注文住宅, 寝室, 窓, 間取り, 騒音 | `/ja/soundproof-room/roadside-custom-home-bedroom-noise/` | false |
 | ja | soundproof-room | `saxophone-small-soundproof-room` |  | サックスに1畳の防音室は使える？立奏と音漏れの確かめ方 | サックス, 防音室, 管楽器 | `/ja/soundproof-room/saxophone-small-soundproof-room/` | false |
 | ja | soundproof-room | `shanon-vs-bouon-window` |  | 内窓の防音効果｜下がる音・残る音と、ガラス・メーカー・費用の選び方 | 内窓, 防音リノベ, 防音室選び, 賃貸, 戸建て | `/ja/soundproof-room/shanon-vs-bouon-window/` | false |
 | ja | soundproof-room | `sleep-quality-soundproof-room` |  | 防音室で眠ると睡眠の質が変わる理由｜超静寂環境がもたらす疲労回復効果 | 睡眠, 健康, 疲労回復, 防音室, バイオハック | `/ja/soundproof-room/sleep-quality-soundproof-room/` | false |
@@ -304,7 +305,7 @@
 | ja | soundproof-room | `wind-string-instrument-booth-selection` |  | 防音室でトランペットは吹ける？管楽器・バイオリンの必要Dr値と広さ | 防音室, トランペット, 管楽器, バイオリン, フルート, 楽器可物件, OTODASU | `/ja/soundproof-room/wind-string-instrument-booth-selection/` | false |
 | ja | soundproof-room | `window-glass-selection` |  | 防音室の窓はどんなガラスがよい？厚さ・合わせガラス・二重窓・ユニット窓パネル | 防音室, 防音窓, 合わせガラス, 二重窓, 遮音性能 | `/ja/soundproof-room/window-glass-selection/` | false |
 | ja | soundproof-room | `windowless-or-window` |  | 防音室は窓なしがよい？窓あり・窓なしの判断表と基準 | 防音室, 窓なし, 防音窓, 遮音性能, 無窓居室 | `/ja/soundproof-room/windowless-or-window/` | false |
-| ja | soundproof-room | `yamaha-kawai-showroom` |  | ヤマハ・カワイの防音室を体験できる場所は？展示店の探し方と予約前の確認 | 防音室, ヤマハ, カワイ | `/ja/soundproof-room/yamaha-kawai-showroom/` | false |
+| ja | soundproof-room | `yamaha-kawai-showroom` |  | 防音室のショールームはどこ？ヤマハ・カワイ・簡易型を体験できる場所 | 防音室, ヤマハ, カワイ, ショールーム, OTODASU | `/ja/soundproof-room/yamaha-kawai-showroom/` | false |
 | ja | soundproof-room | `yamaha-kawai-soundproof-room-musician` |  | 楽器練習に防音室を選ぶなら？ヤマハとカワイの演奏者事例 | 楽器練習, アビテックス, ナサール, ユニット型防音室 | `/ja/soundproof-room/yamaha-kawai-soundproof-room-musician/` | false |
 | ja | soundproof-room | `yamaha-soundproof-room-price` |  | ヤマハ防音室の価格｜セフィーネNSの2畳・3畳などサイズ別・Dr値別の本体価格 | ヤマハ, アビテックス, セフィーネNS, 防音室価格, Dr値 | `/ja/soundproof-room/yamaha-soundproof-room-price/` | false |
 | ja | soundproof-room | `yamaha-tabisuru-bouon-room` |  | ヤマハ「旅する防音室」とは｜移動体験プログラムの設計思想と活用の視点 | ヤマハ, 防音室体験, 移動展示, 防音室選び | `/ja/soundproof-room/yamaha-tabisuru-bouon-room/` | false |
