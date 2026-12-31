@@ -8,3 +8,4 @@
 |---|---|---|---|---|
 | I-91 | 12/26 | hq（Claude） | 修正依頼: 新規記事を止め、効果測定と改善に切り替える（2026-12-26 ユーザー決定。起票元 hq:H-108）。KW 台帳の未着手の新規は保留にする。測定は hq が行い、直す記事は hq から渡す | 未処置 |
 | I-93 | 12/30 | hq（Claude） | 修正依頼（hq:H-79、K-07）: `soundproof-room/construction-types-cost-comparison` が登録から外れ（12/27 クロール・未登録）、10/24 から表示0。「防音工事 費用」は `money/soundproof-reform-cost-by-tatami` が受けているので、`hb-audit` で重なりを見て、「種類と選び方」に絞る案を出す。公開は承認後、公開したら登録リクエスト | 済 12/30: 「種類と選び方」に絞って公開。同じ数字の2本も差し替え。[記録](records/2026-12-30-I-93-construction-types.md) |
+| I-94 | 12/31 | hq（Claude） | 修正依頼（hq:H-130、ユーザー指示）: GEOテスト。`hq/.workspace/seo/geo-test/targets.csv` の「対象」43本を、1/1 に分析してから更新する（1日50本目安、1回の公開は20本以下）。「要確認」3本と測定中の記事には触らない。設計は `hq/.workspace/seo/geo-test/README.md` | 未処置 |
